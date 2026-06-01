@@ -1,0 +1,2778 @@
+Season,Week,Name,Status,Total_Judge_Score,Num_Judges,Raw_Result_Text
+1,1,John O'Hurley,Safe,20.0,3,2nd Place
+1,1,Kelly Monaco,Safe,13.0,3,1st Place
+1,1,Evander Holyfield,Safe,18.0,3,Eliminated Week 3
+1,1,Rachel Hunter,Safe,20.0,3,Eliminated Week 4
+1,1,Joey McIntyre,Safe,20.0,3,3rd Place
+1,1,Trista Sutter,Safe,18.0,3,Eliminated Week 2
+1,2,John O'Hurley,Safe,26.0,3,2nd Place
+1,2,Kelly Monaco,Safe,17.0,3,1st Place
+1,2,Evander Holyfield,Safe,14.0,3,Eliminated Week 3
+1,2,Rachel Hunter,Safe,24.0,3,Eliminated Week 4
+1,2,Joey McIntyre,Safe,21.0,3,3rd Place
+1,2,Trista Sutter,Eliminated,19.0,3,Eliminated Week 2
+1,3,John O'Hurley,Safe,24.0,3,2nd Place
+1,3,Kelly Monaco,Safe,21.0,3,1st Place
+1,3,Evander Holyfield,Eliminated,13.0,3,Eliminated Week 3
+1,3,Rachel Hunter,Safe,26.0,3,Eliminated Week 4
+1,3,Joey McIntyre,Safe,22.0,3,3rd Place
+1,4,John O'Hurley,Safe,21.0,3,2nd Place
+1,4,Kelly Monaco,Safe,26.0,3,1st Place
+1,4,Rachel Hunter,Eliminated,25.0,3,Eliminated Week 4
+1,4,Joey McIntyre,Safe,20.0,3,3rd Place
+1,5,John O'Hurley,Safe,27.0,3,2nd Place
+1,5,Kelly Monaco,Safe,23.5,3,1st Place
+1,5,Joey McIntyre,Safe,22.5,3,3rd Place
+1,6,John O'Hurley,Safe,27.0,3,2nd Place
+1,6,Kelly Monaco,Safe,27.5,3,1st Place
+2,1,Tatum O'Neal,Safe,23.0,3,Eliminated Week 2
+2,1,Tia Carrere,Safe,20.0,3,Eliminated Week 5
+2,1,George Hamilton,Safe,18.0,3,Eliminated Week 6
+2,1,Lisa Rinna,Safe,19.0,3,Eliminated Week 7
+2,1,Stacy Keibler,Safe,22.0,3,3rd Place
+2,1,Jerry Rice,Safe,21.0,3,2nd Place
+2,1,Giselle Fernandez,Safe,23.0,3,Eliminated Week 3
+2,1,Master P,Safe,12.0,3,Eliminated Week 4
+2,1,Drew Lachey,Safe,24.0,3,1st Place
+2,1,Kenny Mayne,Eliminated,13.0,3,Eliminated Week 1
+2,2,Tatum O'Neal,Eliminated,17.0,3,Eliminated Week 2
+2,2,Tia Carrere,Safe,22.0,3,Eliminated Week 5
+2,2,George Hamilton,Safe,22.0,3,Eliminated Week 6
+2,2,Lisa Rinna,Safe,20.0,3,Eliminated Week 7
+2,2,Stacy Keibler,Safe,29.0,3,3rd Place
+2,2,Jerry Rice,Safe,23.0,3,2nd Place
+2,2,Giselle Fernandez,Safe,24.0,3,Eliminated Week 3
+2,2,Master P,Safe,16.0,3,Eliminated Week 4
+2,2,Drew Lachey,Safe,27.0,3,1st Place
+2,3,Tia Carrere,Safe,26.0,3,Eliminated Week 5
+2,3,George Hamilton,Safe,22.0,3,Eliminated Week 6
+2,3,Lisa Rinna,Safe,25.0,3,Eliminated Week 7
+2,3,Stacy Keibler,Safe,27.0,3,3rd Place
+2,3,Jerry Rice,Safe,19.0,3,2nd Place
+2,3,Giselle Fernandez,Eliminated,22.0,3,Eliminated Week 3
+2,3,Master P,Safe,14.0,3,Eliminated Week 4
+2,3,Drew Lachey,Safe,27.0,3,1st Place
+2,4,Tia Carrere,Safe,25.0,3,Eliminated Week 5
+2,4,George Hamilton,Safe,21.0,3,Eliminated Week 6
+2,4,Lisa Rinna,Safe,26.0,3,Eliminated Week 7
+2,4,Stacy Keibler,Safe,26.0,3,3rd Place
+2,4,Jerry Rice,Safe,24.0,3,2nd Place
+2,4,Master P,Eliminated,8.0,3,Eliminated Week 4
+2,4,Drew Lachey,Safe,28.0,3,1st Place
+2,5,Tia Carrere,Eliminated,22.0,3,Eliminated Week 5
+2,5,George Hamilton,Safe,24.0,3,Eliminated Week 6
+2,5,Lisa Rinna,Safe,25.0,3,Eliminated Week 7
+2,5,Stacy Keibler,Safe,30.0,3,3rd Place
+2,5,Jerry Rice,Safe,23.0,3,2nd Place
+2,5,Drew Lachey,Safe,27.0,3,1st Place
+2,6,George Hamilton,Eliminated,23.0,3,Eliminated Week 6
+2,6,Lisa Rinna,Safe,27.0,3,Eliminated Week 7
+2,6,Stacy Keibler,Safe,30.0,3,3rd Place
+2,6,Jerry Rice,Safe,23.0,3,2nd Place
+2,6,Drew Lachey,Safe,30.0,3,1st Place
+2,7,Lisa Rinna,Eliminated,26.5,3,Eliminated Week 7
+2,7,Stacy Keibler,Safe,27.5,3,3rd Place
+2,7,Jerry Rice,Safe,20.5,3,2nd Place
+2,7,Drew Lachey,Safe,27.5,3,1st Place
+2,8,Stacy Keibler,Safe,28.6665,3,3rd Place
+2,8,Jerry Rice,Safe,26.666600000000003,3,2nd Place
+2,8,Drew Lachey,Safe,28.9998,3,1st Place
+3,1,Harry Hamlin,Safe,17.0,3,Eliminated Week 3
+3,1,Vivica A. Fox,Safe,22.0,3,Eliminated Week 4
+3,1,Monique Coleman,Safe,19.0,3,Eliminated Week 8
+3,1,Joey Lawrence,Safe,21.0,3,3rd Place
+3,1,Mario Lopez,Safe,26.0,3,2nd Place
+3,1,Emmitt Smith,Safe,24.0,3,1st Place
+3,1,Shanna Moakler,Safe,18.0,3,Eliminated Week 2
+3,1,Willa Ford,Safe,22.0,3,Eliminated Week 5
+3,1,Sara Evans,Safe,15.0,3,Withdrew
+3,1,Jerry Springer,Safe,16.0,3,Eliminated Week 7
+3,1,Tucker Carlson,Eliminated,12.0,3,Eliminated Week 1
+3,2,Harry Hamlin,Safe,21.0,3,Eliminated Week 3
+3,2,Vivica A. Fox,Safe,24.0,3,Eliminated Week 4
+3,2,Monique Coleman,Safe,26.0,3,Eliminated Week 8
+3,2,Joey Lawrence,Safe,29.0,3,3rd Place
+3,2,Mario Lopez,Safe,21.0,3,2nd Place
+3,2,Emmitt Smith,Safe,24.0,3,1st Place
+3,2,Shanna Moakler,Eliminated,22.0,3,Eliminated Week 2
+3,2,Willa Ford,Safe,23.0,3,Eliminated Week 5
+3,2,Sara Evans,Safe,21.0,3,Withdrew
+3,2,Jerry Springer,Safe,19.0,3,Eliminated Week 7
+3,3,Harry Hamlin,Eliminated,22.0,3,Eliminated Week 3
+3,3,Vivica A. Fox,Safe,27.0,3,Eliminated Week 4
+3,3,Monique Coleman,Safe,27.0,3,Eliminated Week 8
+3,3,Joey Lawrence,Safe,22.0,3,3rd Place
+3,3,Mario Lopez,Safe,22.0,3,2nd Place
+3,3,Emmitt Smith,Safe,19.0,3,1st Place
+3,3,Willa Ford,Safe,22.0,3,Eliminated Week 5
+3,3,Sara Evans,Safe,25.0,3,Withdrew
+3,3,Jerry Springer,Safe,21.0,3,Eliminated Week 7
+3,4,Vivica A. Fox,Eliminated,24.0,3,Eliminated Week 4
+3,4,Monique Coleman,Safe,24.0,3,Eliminated Week 8
+3,4,Joey Lawrence,Safe,27.0,3,3rd Place
+3,4,Mario Lopez,Safe,29.0,3,2nd Place
+3,4,Emmitt Smith,Safe,24.0,3,1st Place
+3,4,Willa Ford,Safe,28.0,3,Eliminated Week 5
+3,4,Sara Evans,Safe,20.0,3,Withdrew
+3,4,Jerry Springer,Safe,22.0,3,Eliminated Week 7
+3,5,Monique Coleman,Safe,27.0,3,Eliminated Week 8
+3,5,Joey Lawrence,Safe,25.0,3,3rd Place
+3,5,Mario Lopez,Safe,27.0,3,2nd Place
+3,5,Emmitt Smith,Safe,27.0,3,1st Place
+3,5,Willa Ford,Eliminated,27.0,3,Eliminated Week 5
+3,5,Sara Evans,Safe,24.0,3,Withdrew
+3,5,Jerry Springer,Safe,24.0,3,Eliminated Week 7
+3,6,Monique Coleman,Safe,23.0,3,Eliminated Week 8
+3,6,Joey Lawrence,Safe,24.0,3,3rd Place
+3,6,Mario Lopez,Safe,28.0,3,2nd Place
+3,6,Emmitt Smith,Safe,25.0,3,1st Place
+3,6,Jerry Springer,Safe,18.0,3,Eliminated Week 7
+3,7,Monique Coleman,Safe,27.0,3,Eliminated Week 8
+3,7,Joey Lawrence,Safe,28.5,3,3rd Place
+3,7,Mario Lopez,Safe,28.0,3,2nd Place
+3,7,Emmitt Smith,Safe,28.5,3,1st Place
+3,7,Jerry Springer,Eliminated,23.0,3,Eliminated Week 7
+3,8,Monique Coleman,Eliminated,26.5,3,Eliminated Week 8
+3,8,Joey Lawrence,Safe,27.0,3,3rd Place
+3,8,Mario Lopez,Safe,28.5,3,2nd Place
+3,8,Emmitt Smith,Safe,27.0,3,1st Place
+3,9,Joey Lawrence,Safe,29.5,3,3rd Place
+3,9,Mario Lopez,Safe,29.5,3,2nd Place
+3,9,Emmitt Smith,Safe,29.5,3,1st Place
+3,10,Mario Lopez,Safe,29.666600000000003,3,2nd Place
+3,10,Emmitt Smith,Safe,29.666600000000003,3,1st Place
+4,1,John Ratzenberger,Safe,17.0,3,Eliminated Week 7
+4,1,Ian Ziering,Safe,21.0,3,Eliminated Week 9
+4,1,Clyde Drexler,Safe,16.0,3,Eliminated Week 5
+4,1,Laila Ali,Safe,23.0,3,3rd Place
+4,1,Apolo Anton Ohno,Safe,21.0,3,1st Place
+4,1,Shandi Finnessey,Safe,19.0,3,Eliminated Week 3
+4,1,Paulina Porizkova,Safe,19.0,3,Eliminated Week 2
+4,1,Heather Mills,Safe,18.0,3,Eliminated Week 6
+4,1,Billy Ray Cyrus,Safe,13.0,3,Eliminated Week 8
+4,1,Joey Fatone,Safe,24.0,3,2nd Place
+4,1,Leeza Gibbons,Safe,15.0,3,Eliminated Week 4
+4,2,John Ratzenberger,Safe,21.0,3,Eliminated Week 7
+4,2,Ian Ziering,Safe,22.0,3,Eliminated Week 9
+4,2,Clyde Drexler,Safe,18.0,3,Eliminated Week 5
+4,2,Laila Ali,Safe,27.0,3,3rd Place
+4,2,Apolo Anton Ohno,Safe,26.0,3,1st Place
+4,2,Shandi Finnessey,Safe,20.0,3,Eliminated Week 3
+4,2,Paulina Porizkova,Eliminated,21.0,3,Eliminated Week 2
+4,2,Heather Mills,Safe,24.0,3,Eliminated Week 6
+4,2,Billy Ray Cyrus,Safe,21.0,3,Eliminated Week 8
+4,2,Joey Fatone,Safe,24.0,3,2nd Place
+4,2,Leeza Gibbons,Safe,21.0,3,Eliminated Week 4
+4,3,John Ratzenberger,Safe,20.0,3,Eliminated Week 7
+4,3,Ian Ziering,Safe,24.0,3,Eliminated Week 9
+4,3,Clyde Drexler,Safe,16.0,3,Eliminated Week 5
+4,3,Laila Ali,Safe,21.0,3,3rd Place
+4,3,Apolo Anton Ohno,Safe,23.0,3,1st Place
+4,3,Shandi Finnessey,Eliminated,21.0,3,Eliminated Week 3
+4,3,Heather Mills,Safe,24.0,3,Eliminated Week 6
+4,3,Billy Ray Cyrus,Safe,21.0,3,Eliminated Week 8
+4,3,Joey Fatone,Safe,24.0,3,2nd Place
+4,3,Leeza Gibbons,Safe,24.0,3,Eliminated Week 4
+4,4,John Ratzenberger,Safe,16.0,3,Eliminated Week 7
+4,4,Ian Ziering,Safe,24.0,3,Eliminated Week 9
+4,4,Clyde Drexler,Safe,15.0,3,Eliminated Week 5
+4,4,Laila Ali,Safe,21.0,3,3rd Place
+4,4,Apolo Anton Ohno,Safe,26.0,3,1st Place
+4,4,Heather Mills,Safe,23.0,3,Eliminated Week 6
+4,4,Billy Ray Cyrus,Safe,21.0,3,Eliminated Week 8
+4,4,Joey Fatone,Safe,28.0,3,2nd Place
+4,4,Leeza Gibbons,Eliminated,16.0,3,Eliminated Week 4
+4,5,John Ratzenberger,Safe,18.0,3,Eliminated Week 7
+4,5,Ian Ziering,Safe,24.0,3,Eliminated Week 9
+4,5,Clyde Drexler,Eliminated,13.0,3,Eliminated Week 5
+4,5,Laila Ali,Safe,28.0,3,3rd Place
+4,5,Apolo Anton Ohno,Safe,30.0,3,1st Place
+4,5,Heather Mills,Safe,21.0,3,Eliminated Week 6
+4,5,Billy Ray Cyrus,Safe,17.0,3,Eliminated Week 8
+4,5,Joey Fatone,Safe,25.0,3,2nd Place
+4,6,John Ratzenberger,Safe,19.0,3,Eliminated Week 7
+4,6,Ian Ziering,Safe,24.0,3,Eliminated Week 9
+4,6,Laila Ali,Safe,28.0,3,3rd Place
+4,6,Apolo Anton Ohno,Safe,28.0,3,1st Place
+4,6,Heather Mills,Eliminated,23.0,3,Eliminated Week 6
+4,6,Billy Ray Cyrus,Safe,21.0,3,Eliminated Week 8
+4,6,Joey Fatone,Safe,27.0,3,2nd Place
+4,7,John Ratzenberger,Eliminated,22.5,3,Eliminated Week 7
+4,7,Ian Ziering,Safe,27.0,3,Eliminated Week 9
+4,7,Laila Ali,Safe,29.5,3,3rd Place
+4,7,Apolo Anton Ohno,Safe,27.0,3,1st Place
+4,7,Billy Ray Cyrus,Safe,19.0,3,Eliminated Week 8
+4,7,Joey Fatone,Safe,29.5,3,2nd Place
+4,8,Ian Ziering,Safe,23.5,3,Eliminated Week 9
+4,8,Laila Ali,Safe,26.5,3,3rd Place
+4,8,Apolo Anton Ohno,Safe,29.0,3,1st Place
+4,8,Billy Ray Cyrus,Eliminated,19.0,3,Eliminated Week 8
+4,8,Joey Fatone,Safe,27.5,3,2nd Place
+4,9,Ian Ziering,Eliminated,29.0,3,Eliminated Week 9
+4,9,Laila Ali,Safe,30.0,3,3rd Place
+4,9,Apolo Anton Ohno,Safe,29.5,3,1st Place
+4,9,Joey Fatone,Safe,30.0,3,2nd Place
+4,10,Laila Ali,Safe,28.333200000000005,3,3rd Place
+4,10,Apolo Anton Ohno,Safe,29.3332,3,1st Place
+4,10,Joey Fatone,Safe,28.6665,3,2nd Place
+5,1,Cameron Mathison,Safe,21.0,3,Eliminated Week 8
+5,1,Jane Seymour,Safe,24.0,3,Eliminated Week 7
+5,1,Sabrina Bryan,Safe,26.0,3,Eliminated Week 6
+5,1,Jennie Garth,Safe,21.0,3,Eliminated Week 9
+5,1,Floyd Mayweather Jr. ,Safe,18.0,3,Eliminated Week 4
+5,1,Josie Maran,Eliminated,16.0,3,Eliminated Week 1
+5,1,Albert Reed,Safe,21.0,3,Eliminated Week 2
+5,1,Helio Castroneves,Safe,25.0,3,1st Place
+5,1,Mel B,Safe,24.0,3,2nd Place
+5,1,Wayne Newton,Safe,19.0,3,Eliminated Week 3
+5,1,Marie Osmond,Safe,21.0,3,3rd Place
+5,1,Mark Cuban,Safe,21.0,3,Eliminated Week 5
+5,2,Cameron Mathison,Safe,21.0,3,Eliminated Week 8
+5,2,Jane Seymour,Safe,21.0,3,Eliminated Week 7
+5,2,Sabrina Bryan,Safe,26.0,3,Eliminated Week 6
+5,2,Jennie Garth,Safe,21.0,3,Eliminated Week 9
+5,2,Floyd Mayweather Jr. ,Safe,21.0,3,Eliminated Week 4
+5,2,Albert Reed,Eliminated,21.0,3,Eliminated Week 2
+5,2,Helio Castroneves,Safe,27.0,3,1st Place
+5,2,Mel B,Safe,23.0,3,2nd Place
+5,2,Wayne Newton,Safe,15.0,3,Eliminated Week 3
+5,2,Marie Osmond,Safe,24.0,3,3rd Place
+5,2,Mark Cuban,Safe,18.0,3,Eliminated Week 5
+5,3,Cameron Mathison,Safe,23.0,3,Eliminated Week 8
+5,3,Jane Seymour,Safe,27.0,3,Eliminated Week 7
+5,3,Sabrina Bryan,Safe,27.0,3,Eliminated Week 6
+5,3,Jennie Garth,Safe,26.0,3,Eliminated Week 9
+5,3,Floyd Mayweather Jr. ,Safe,21.0,3,Eliminated Week 4
+5,3,Helio Castroneves,Safe,24.0,3,1st Place
+5,3,Mel B,Safe,27.0,3,2nd Place
+5,3,Wayne Newton,Eliminated,18.0,3,Eliminated Week 3
+5,3,Marie Osmond,Safe,26.0,3,3rd Place
+5,3,Mark Cuban,Safe,20.0,3,Eliminated Week 5
+5,4,Cameron Mathison,Safe,27.0,3,Eliminated Week 8
+5,4,Jane Seymour,Safe,26.0,3,Eliminated Week 7
+5,4,Sabrina Bryan,Safe,30.0,3,Eliminated Week 6
+5,4,Jennie Garth,Safe,27.0,3,Eliminated Week 9
+5,4,Floyd Mayweather Jr. ,Eliminated,23.0,3,Eliminated Week 4
+5,4,Helio Castroneves,Safe,27.0,3,1st Place
+5,4,Mel B,Safe,26.0,3,2nd Place
+5,4,Marie Osmond,Safe,26.0,3,3rd Place
+5,4,Mark Cuban,Safe,22.0,3,Eliminated Week 5
+5,5,Cameron Mathison,Safe,26.0,3,Eliminated Week 8
+5,5,Jane Seymour,Safe,26.0,3,Eliminated Week 7
+5,5,Sabrina Bryan,Safe,28.0,3,Eliminated Week 6
+5,5,Jennie Garth,Safe,25.0,3,Eliminated Week 9
+5,5,Helio Castroneves,Safe,23.0,3,1st Place
+5,5,Mel B,Safe,29.0,3,2nd Place
+5,5,Marie Osmond,Safe,21.0,3,3rd Place
+5,5,Mark Cuban,Eliminated,21.0,3,Eliminated Week 5
+5,6,Cameron Mathison,Safe,25.0,3,Eliminated Week 8
+5,6,Jane Seymour,Safe,22.0,3,Eliminated Week 7
+5,6,Sabrina Bryan,Eliminated,25.0,3,Eliminated Week 6
+5,6,Jennie Garth,Safe,27.0,3,Eliminated Week 9
+5,6,Helio Castroneves,Safe,28.0,3,1st Place
+5,6,Mel B,Safe,30.0,3,2nd Place
+5,6,Marie Osmond,Safe,23.0,3,3rd Place
+5,7,Cameron Mathison,Safe,25.5,3,Eliminated Week 8
+5,7,Jane Seymour,Eliminated,25.0,3,Eliminated Week 7
+5,7,Jennie Garth,Safe,26.5,3,Eliminated Week 9
+5,7,Helio Castroneves,Safe,26.0,3,1st Place
+5,7,Mel B,Safe,27.0,3,2nd Place
+5,7,Marie Osmond,Safe,26.0,3,3rd Place
+5,8,Cameron Mathison,Eliminated,25.5,3,Eliminated Week 8
+5,8,Jennie Garth,Safe,25.0,3,Eliminated Week 9
+5,8,Helio Castroneves,Safe,28.5,3,1st Place
+5,8,Mel B,Safe,28.0,3,2nd Place
+5,8,Marie Osmond,Safe,24.5,3,3rd Place
+5,9,Jennie Garth,Eliminated,29.0,3,Eliminated Week 9
+5,9,Helio Castroneves,Safe,30.0,3,1st Place
+5,9,Mel B,Safe,30.0,3,2nd Place
+5,9,Marie Osmond,Safe,28.0,3,3rd Place
+5,10,Helio Castroneves,Safe,27.999900000000004,3,1st Place
+5,10,Mel B,Safe,28.333199999999998,3,2nd Place
+5,10,Marie Osmond,Safe,23.0,3,3rd Place
+6,1,Cristian de la Fuente,Safe,21.0,3,3rd Place
+6,1,Steve Guttenberg,Safe,18.0,3,Eliminated Week 3
+6,1,Priscilla Presley,Safe,24.0,3,Eliminated Week 5
+6,1,Marlee Matlin,Safe,22.0,3,Eliminated Week 6
+6,1,Shannon Elizabeth,Safe,21.0,3,Eliminated Week 7
+6,1,Marissa Jaret Winokur,Safe,18.0,3,Eliminated Week 9
+6,1,Jason Taylor,Safe,22.0,3,2nd Place
+6,1,Kristi Yamaguchi,Safe,27.0,3,1st Place
+6,1,Monica Seles,Safe,15.0,3,Eliminated Week 2
+6,1,Penn Jillette,Safe,16.0,3,Eliminated Week 2
+6,1,Adam Carolla,Safe,15.0,3,Eliminated Week 4
+6,1,Mario,Safe,24.0,3,Eliminated Week 8
+6,2,Cristian de la Fuente,Safe,20.0,3,3rd Place
+6,2,Steve Guttenberg,Safe,16.0,3,Eliminated Week 3
+6,2,Priscilla Presley,Safe,21.0,3,Eliminated Week 5
+6,2,Marlee Matlin,Safe,24.0,3,Eliminated Week 6
+6,2,Shannon Elizabeth,Safe,24.0,3,Eliminated Week 7
+6,2,Marissa Jaret Winokur,Safe,21.0,3,Eliminated Week 9
+6,2,Jason Taylor,Safe,27.0,3,2nd Place
+6,2,Kristi Yamaguchi,Safe,27.0,3,1st Place
+6,2,Monica Seles,Eliminated,15.0,3,Eliminated Week 2
+6,2,Penn Jillette,Eliminated,17.0,3,Eliminated Week 2
+6,2,Adam Carolla,Safe,19.0,3,Eliminated Week 4
+6,2,Mario,Safe,26.0,3,Eliminated Week 8
+6,3,Cristian de la Fuente,Safe,25.0,3,3rd Place
+6,3,Steve Guttenberg,Eliminated,21.0,3,Eliminated Week 3
+6,3,Priscilla Presley,Safe,26.0,3,Eliminated Week 5
+6,3,Marlee Matlin,Safe,21.0,3,Eliminated Week 6
+6,3,Shannon Elizabeth,Safe,24.0,3,Eliminated Week 7
+6,3,Marissa Jaret Winokur,Safe,19.0,3,Eliminated Week 9
+6,3,Jason Taylor,Safe,23.0,3,2nd Place
+6,3,Kristi Yamaguchi,Safe,27.0,3,1st Place
+6,3,Adam Carolla,Safe,21.0,3,Eliminated Week 4
+6,3,Mario,Safe,21.0,3,Eliminated Week 8
+6,4,Cristian de la Fuente,Safe,26.0,3,3rd Place
+6,4,Priscilla Presley,Safe,22.0,3,Eliminated Week 5
+6,4,Marlee Matlin,Safe,24.0,3,Eliminated Week 6
+6,4,Shannon Elizabeth,Safe,28.0,3,Eliminated Week 7
+6,4,Marissa Jaret Winokur,Safe,24.0,3,Eliminated Week 9
+6,4,Jason Taylor,Safe,29.0,3,2nd Place
+6,4,Kristi Yamaguchi,Safe,29.0,3,1st Place
+6,4,Adam Carolla,Eliminated,19.0,3,Eliminated Week 4
+6,4,Mario,Safe,24.0,3,Eliminated Week 8
+6,5,Cristian de la Fuente,Safe,23.0,3,3rd Place
+6,5,Priscilla Presley,Eliminated,21.0,3,Eliminated Week 5
+6,5,Marlee Matlin,Safe,22.0,3,Eliminated Week 6
+6,5,Shannon Elizabeth,Safe,23.0,3,Eliminated Week 7
+6,5,Marissa Jaret Winokur,Safe,24.0,3,Eliminated Week 9
+6,5,Jason Taylor,Safe,27.0,3,2nd Place
+6,5,Kristi Yamaguchi,Safe,29.0,3,1st Place
+6,5,Mario,Safe,27.0,3,Eliminated Week 8
+6,6,Cristian de la Fuente,Safe,27.0,3,3rd Place
+6,6,Marlee Matlin,Eliminated,21.0,3,Eliminated Week 6
+6,6,Shannon Elizabeth,Safe,24.0,3,Eliminated Week 7
+6,6,Marissa Jaret Winokur,Safe,26.0,3,Eliminated Week 9
+6,6,Jason Taylor,Safe,24.0,3,2nd Place
+6,6,Kristi Yamaguchi,Safe,30.0,3,1st Place
+6,6,Mario,Safe,28.0,3,Eliminated Week 8
+6,7,Cristian de la Fuente,Safe,23.0,3,3rd Place
+6,7,Shannon Elizabeth,Eliminated,25.5,3,Eliminated Week 7
+6,7,Marissa Jaret Winokur,Safe,26.0,3,Eliminated Week 9
+6,7,Jason Taylor,Safe,27.5,3,2nd Place
+6,7,Kristi Yamaguchi,Safe,27.0,3,1st Place
+6,7,Mario,Safe,25.5,3,Eliminated Week 8
+6,8,Cristian de la Fuente,Safe,28.5,3,3rd Place
+6,8,Marissa Jaret Winokur,Safe,25.0,3,Eliminated Week 9
+6,8,Jason Taylor,Safe,26.0,3,2nd Place
+6,8,Kristi Yamaguchi,Safe,27.5,3,1st Place
+6,8,Mario,Eliminated,26.5,3,Eliminated Week 8
+6,9,Cristian de la Fuente,Safe,28.0,3,3rd Place
+6,9,Marissa Jaret Winokur,Eliminated,26.0,3,Eliminated Week 9
+6,9,Jason Taylor,Safe,27.5,3,2nd Place
+6,9,Kristi Yamaguchi,Safe,28.5,3,1st Place
+6,10,Cristian de la Fuente,Safe,26.0,3,3rd Place
+6,10,Jason Taylor,Safe,28.5,3,2nd Place
+6,10,Kristi Yamaguchi,Safe,30.0,3,1st Place
+7,1,Ted McGinley,Eliminated,18.5,3,Eliminated Week 1
+7,1,Cloris Leachman,Safe,16.0,3,Eliminated Week 6
+7,1,Susan Lucci,Safe,18.5,3,Eliminated Week 7
+7,1,Cody Linley,Safe,20.5,3,Eliminated Week 9
+7,1,Misty May-Treanor,Safe,21.0,3,Withdrew
+7,1,Maurice Greene,Safe,19.5,3,Eliminated Week 8
+7,1,Warren Sapp,Safe,21.5,3,2nd Place
+7,1,Jeffrey Ross,Eliminated,12.0,3,Eliminated Week 1
+7,1,Toni Braxton,Safe,22.5,3,Eliminated Week 5
+7,1,Lance Bass,Safe,21.5,3,3rd Place
+7,1,Kim Kardashian,Safe,18.5,3,Eliminated Week 2
+7,1,Rocco DiSpirito,Safe,17.5,3,Eliminated Week 4
+7,1,Brooke Burke,Safe,24.5,3,1st Place
+7,2,Cloris Leachman,Safe,15.0,3,Eliminated Week 6
+7,2,Susan Lucci,Safe,21.0,3,Eliminated Week 7
+7,2,Cody Linley,Safe,21.0,3,Eliminated Week 9
+7,2,Misty May-Treanor,Safe,21.0,3,Withdrew
+7,2,Maurice Greene,Safe,19.0,3,Eliminated Week 8
+7,2,Warren Sapp,Safe,24.0,3,2nd Place
+7,2,Toni Braxton,Safe,23.0,3,Eliminated Week 5
+7,2,Lance Bass,Safe,20.0,3,3rd Place
+7,2,Kim Kardashian,Eliminated,17.0,3,Eliminated Week 2
+7,2,Rocco DiSpirito,Safe,16.0,3,Eliminated Week 4
+7,2,Brooke Burke,Safe,24.0,3,1st Place
+7,3,Cloris Leachman,Safe,16.0,3,Eliminated Week 6
+7,3,Susan Lucci,Safe,21.0,3,Eliminated Week 7
+7,3,Cody Linley,Safe,21.0,3,Eliminated Week 9
+7,3,Maurice Greene,Safe,24.0,3,Eliminated Week 8
+7,3,Warren Sapp,Safe,25.0,3,2nd Place
+7,3,Toni Braxton,Safe,22.0,3,Eliminated Week 5
+7,3,Lance Bass,Safe,22.0,3,3rd Place
+7,3,Rocco DiSpirito,Safe,20.0,3,Eliminated Week 4
+7,3,Brooke Burke,Safe,28.0,3,1st Place
+7,4,Cloris Leachman,Safe,22.0,3,Eliminated Week 6
+7,4,Susan Lucci,Safe,24.0,3,Eliminated Week 7
+7,4,Cody Linley,Safe,23.0,3,Eliminated Week 9
+7,4,Maurice Greene,Safe,20.0,3,Eliminated Week 8
+7,4,Warren Sapp,Safe,22.0,3,2nd Place
+7,4,Toni Braxton,Safe,22.0,3,Eliminated Week 5
+7,4,Lance Bass,Safe,26.0,3,3rd Place
+7,4,Rocco DiSpirito,Eliminated,18.0,3,Eliminated Week 4
+7,4,Brooke Burke,Safe,26.0,3,1st Place
+7,5,Cloris Leachman,Safe,21.0,3,Eliminated Week 6
+7,5,Susan Lucci,Safe,22.0,3,Eliminated Week 7
+7,5,Cody Linley,Safe,28.0,3,Eliminated Week 9
+7,5,Maurice Greene,Safe,27.0,3,Eliminated Week 8
+7,5,Warren Sapp,Safe,25.0,3,2nd Place
+7,5,Toni Braxton,Eliminated,22.0,3,Eliminated Week 5
+7,5,Lance Bass,Safe,21.0,3,3rd Place
+7,5,Brooke Burke,Safe,29.0,3,1st Place
+7,6,Cloris Leachman,Eliminated,15.0,3,Eliminated Week 6
+7,6,Susan Lucci,Safe,23.0,3,Eliminated Week 7
+7,6,Cody Linley,Safe,23.0,3,Eliminated Week 9
+7,6,Maurice Greene,Safe,21.0,3,Eliminated Week 8
+7,6,Warren Sapp,Safe,25.0,3,2nd Place
+7,6,Lance Bass,Safe,27.0,3,3rd Place
+7,6,Brooke Burke,Safe,26.0,3,1st Place
+7,7,Susan Lucci,Eliminated,24.0,3,Eliminated Week 7
+7,7,Cody Linley,Safe,22.0,3,Eliminated Week 9
+7,7,Maurice Greene,Safe,25.0,3,Eliminated Week 8
+7,7,Warren Sapp,Safe,21.0,3,2nd Place
+7,7,Lance Bass,Safe,25.0,3,3rd Place
+7,7,Brooke Burke,Safe,30.0,3,1st Place
+7,8,Cody Linley,Safe,24.0,3,Eliminated Week 9
+7,8,Maurice Greene,Eliminated,24.0,3,Eliminated Week 8
+7,8,Warren Sapp,Safe,27.0,3,2nd Place
+7,8,Lance Bass,Safe,25.0,3,3rd Place
+7,8,Brooke Burke,Safe,27.5,3,1st Place
+7,9,Cody Linley,Eliminated,23.0,3,Eliminated Week 9
+7,9,Warren Sapp,Safe,24.5,3,2nd Place
+7,9,Lance Bass,Safe,28.5,3,3rd Place
+7,9,Brooke Burke,Safe,24.5,3,1st Place
+7,10,Warren Sapp,Safe,27.5,3,2nd Place
+7,10,Lance Bass,Safe,27.5,3,3rd Place
+7,10,Brooke Burke,Safe,30.0,3,1st Place
+8,1,Gilles Marini,Safe,24.0,3,2nd Place
+8,1,Denise Richards,Safe,18.0,3,Eliminated Week 3
+8,1,David Alan Grier,Safe,19.0,3,Eliminated Week 5
+8,1,Lawrence Taylor,Safe,16.0,3,Eliminated Week 7
+8,1,Ty Murray,Safe,14.0,3,Eliminated Week 10
+8,1,Shawn Johnson,Safe,23.0,3,1st Place
+8,1,Steve Wozniak,Safe,13.0,3,Eliminated Week 4
+8,1,Belinda Carlisle,Safe,17.0,3,Eliminated Week 2
+8,1,Chuck Wicks,Safe,20.0,3,Eliminated Week 8
+8,1,Lil' Kim,Safe,21.0,3,Eliminated Week 9
+8,1,Steve-O,Safe,17.0,3,Eliminated Week 6
+8,1,Holly Madison,Safe,18.0,3,Eliminated Week 4
+8,1,Melissa Rycroft,Safe,23.0,3,3rd Place
+8,2,Gilles Marini,Safe,27.0,3,2nd Place
+8,2,Denise Richards,Safe,21.0,3,Eliminated Week 3
+8,2,David Alan Grier,Safe,17.0,3,Eliminated Week 5
+8,2,Lawrence Taylor,Safe,20.0,3,Eliminated Week 7
+8,2,Ty Murray,Safe,20.0,3,Eliminated Week 10
+8,2,Shawn Johnson,Safe,24.0,3,1st Place
+8,2,Steve Wozniak,Safe,17.0,3,Eliminated Week 4
+8,2,Belinda Carlisle,Eliminated,18.0,3,Eliminated Week 2
+8,2,Chuck Wicks,Safe,20.0,3,Eliminated Week 8
+8,2,Lil' Kim,Safe,23.0,3,Eliminated Week 9
+8,2,Steve-O,Safe,14.0,3,Eliminated Week 6
+8,2,Holly Madison,Safe,18.0,3,Eliminated Week 4
+8,2,Melissa Rycroft,Safe,26.0,3,3rd Place
+8,3,Gilles Marini,Safe,27.0,3,2nd Place
+8,3,Denise Richards,Eliminated,16.0,3,Eliminated Week 3
+8,3,David Alan Grier,Safe,24.0,3,Eliminated Week 5
+8,3,Lawrence Taylor,Safe,20.0,3,Eliminated Week 7
+8,3,Ty Murray,Safe,23.0,3,Eliminated Week 10
+8,3,Shawn Johnson,Safe,27.0,3,1st Place
+8,3,Steve Wozniak,Safe,10.0,3,Eliminated Week 4
+8,3,Chuck Wicks,Safe,23.0,3,Eliminated Week 8
+8,3,Lil' Kim,Safe,25.0,3,Eliminated Week 9
+8,3,Steve-O,Safe,15.0,3,Eliminated Week 6
+8,3,Holly Madison,Safe,17.0,3,Eliminated Week 4
+8,3,Melissa Rycroft,Safe,27.0,3,3rd Place
+8,4,Gilles Marini,Safe,30.0,3,2nd Place
+8,4,David Alan Grier,Safe,22.0,3,Eliminated Week 5
+8,4,Lawrence Taylor,Safe,19.0,3,Eliminated Week 7
+8,4,Ty Murray,Safe,25.0,3,Eliminated Week 10
+8,4,Shawn Johnson,Safe,25.0,3,1st Place
+8,4,Steve Wozniak,Eliminated,12.0,3,Eliminated Week 4
+8,4,Chuck Wicks,Safe,22.0,3,Eliminated Week 8
+8,4,Lil' Kim,Safe,27.0,3,Eliminated Week 9
+8,4,Steve-O,Safe,15.0,3,Eliminated Week 6
+8,4,Holly Madison,Eliminated,16.0,3,Eliminated Week 4
+8,4,Melissa Rycroft,Safe,29.0,3,3rd Place
+8,5,Gilles Marini,Safe,29.0,3,2nd Place
+8,5,David Alan Grier,Eliminated,22.0,3,Eliminated Week 5
+8,5,Lawrence Taylor,Safe,20.0,3,Eliminated Week 7
+8,5,Ty Murray,Safe,21.0,3,Eliminated Week 10
+8,5,Shawn Johnson,Safe,26.0,3,1st Place
+8,5,Chuck Wicks,Safe,23.0,3,Eliminated Week 8
+8,5,Lil' Kim,Safe,26.0,3,Eliminated Week 9
+8,5,Steve-O,Safe,18.0,3,Eliminated Week 6
+8,5,Melissa Rycroft,Safe,25.0,3,3rd Place
+8,6,Gilles Marini,Safe,26.0,3,2nd Place
+8,6,Lawrence Taylor,Safe,22.0,3,Eliminated Week 7
+8,6,Ty Murray,Safe,18.0,3,Eliminated Week 10
+8,6,Shawn Johnson,Safe,26.0,3,1st Place
+8,6,Chuck Wicks,Safe,23.0,3,Eliminated Week 8
+8,6,Lil' Kim,Safe,28.0,3,Eliminated Week 9
+8,6,Steve-O,Eliminated,16.0,3,Eliminated Week 6
+8,6,Melissa Rycroft,Safe,27.0,3,3rd Place
+8,7,Gilles Marini,Safe,27.0,3,2nd Place
+8,7,Lawrence Taylor,Eliminated,21.0,3,Eliminated Week 7
+8,7,Ty Murray,Safe,24.0,3,Eliminated Week 10
+8,7,Shawn Johnson,Safe,28.0,3,1st Place
+8,7,Chuck Wicks,Safe,27.0,3,Eliminated Week 8
+8,7,Lil' Kim,Safe,26.0,3,Eliminated Week 9
+8,7,Melissa Rycroft,Safe,29.0,3,3rd Place
+8,8,Gilles Marini,Safe,27.5,3,2nd Place
+8,8,Ty Murray,Safe,26.0,3,Eliminated Week 10
+8,8,Shawn Johnson,Safe,26.0,3,1st Place
+8,8,Chuck Wicks,Eliminated,25.5,3,Eliminated Week 8
+8,8,Lil' Kim,Safe,28.0,3,Eliminated Week 9
+8,8,Melissa Rycroft,Safe,23.0,3,3rd Place
+8,9,Gilles Marini,Safe,28.0,3,2nd Place
+8,9,Ty Murray,Safe,23.0,3,Eliminated Week 10
+8,9,Shawn Johnson,Safe,28.0,3,1st Place
+8,9,Lil' Kim,Eliminated,26.0,3,Eliminated Week 9
+8,9,Melissa Rycroft,Safe,28.5,3,3rd Place
+8,10,Gilles Marini,Safe,30.0,3,2nd Place
+8,10,Ty Murray,Eliminated,24.0,3,Eliminated Week 10
+8,10,Shawn Johnson,Safe,28.0,3,1st Place
+8,10,Melissa Rycroft,Safe,27.5,3,3rd Place
+8,11,Gilles Marini,Safe,29.0,3,2nd Place
+8,11,Shawn Johnson,Safe,30.0,3,1st Place
+8,11,Melissa Rycroft,Safe,28.5,3,3rd Place
+9,1,Ashley Hamiliton,Eliminated,18.9999,3,Eliminated Week 1
+9,1,Debi Mazar,Safe,22.0,3,Eliminated Week 3
+9,1,Melissa Joan Hart,Safe,24.0,3,Eliminated Week 6
+9,1,Mark Dacascos,Safe,28.9998,3,Eliminated Week 7
+9,1,Chuck Liddell,Safe,22.0,3,Eliminated Week 4
+9,1,Natalie Coughlin,Safe,26.9998,3,Eliminated Week 5
+9,1,Louie Vito,Safe,26.9998,3,Eliminated Week 6
+9,1,Michael Irvin,Safe,19.0,3,Eliminated Week 7
+9,1,Joanna Krupa,Safe,33.9999,3,Eliminated Week 9
+9,1,Kathy Ireland,Safe,19.9999,3,Eliminated Week 2
+9,1,Tom DeLay,Safe,19.9999,3,Withdrew
+9,1,Macy Gray,Eliminated,18.9999,3,Eliminated Week 1
+9,1,Aaron Carter,Safe,31.999899999999997,3,Eliminated Week 8
+9,1,Mya,Safe,30.999899999999997,3,2nd Place
+9,1,Donny Osmond,Safe,29.999899999999997,3,1st Place
+9,1,Kelly Osbourne,Safe,30.9998,3,3rd Place
+9,2,Debi Mazar,Safe,21.0,3,Eliminated Week 3
+9,2,Melissa Joan Hart,Safe,19.0,3,Eliminated Week 6
+9,2,Mark Dacascos,Safe,21.0,3,Eliminated Week 7
+9,2,Chuck Liddell,Safe,19.0,3,Eliminated Week 4
+9,2,Natalie Coughlin,Safe,21.0,3,Eliminated Week 5
+9,2,Louie Vito,Safe,19.0,3,Eliminated Week 6
+9,2,Michael Irvin,Safe,20.0,3,Eliminated Week 7
+9,2,Joanna Krupa,Safe,20.0,3,Eliminated Week 9
+9,2,Kathy Ireland,Eliminated,18.0,3,Eliminated Week 2
+9,2,Tom DeLay,Safe,18.0,3,Withdrew
+9,2,Aaron Carter,Safe,27.0,3,Eliminated Week 8
+9,2,Mya,Safe,27.0,3,2nd Place
+9,2,Donny Osmond,Safe,25.0,3,1st Place
+9,2,Kelly Osbourne,Safe,19.0,3,3rd Place
+9,3,Debi Mazar,Eliminated,17.0,3,Eliminated Week 3
+9,3,Melissa Joan Hart,Safe,19.0,3,Eliminated Week 6
+9,3,Mark Dacascos,Safe,18.0,3,Eliminated Week 7
+9,3,Chuck Liddell,Safe,17.0,3,Eliminated Week 4
+9,3,Natalie Coughlin,Safe,26.0,3,Eliminated Week 5
+9,3,Louie Vito,Safe,20.0,3,Eliminated Week 6
+9,3,Michael Irvin,Safe,14.0,3,Eliminated Week 7
+9,3,Joanna Krupa,Safe,23.0,3,Eliminated Week 9
+9,3,Tom DeLay,Safe,15.0,3,Withdrew
+9,3,Aaron Carter,Safe,21.0,3,Eliminated Week 8
+9,3,Mya,Safe,27.0,3,2nd Place
+9,3,Donny Osmond,Safe,21.0,3,1st Place
+9,3,Kelly Osbourne,Safe,20.0,3,3rd Place
+9,4,Melissa Joan Hart,Safe,28.0,3,Eliminated Week 6
+9,4,Mark Dacascos,Safe,22.0,3,Eliminated Week 7
+9,4,Chuck Liddell,Eliminated,17.0,3,Eliminated Week 4
+9,4,Natalie Coughlin,Safe,24.0,3,Eliminated Week 5
+9,4,Louie Vito,Safe,16.0,3,Eliminated Week 6
+9,4,Michael Irvin,Safe,16.0,3,Eliminated Week 7
+9,4,Joanna Krupa,Safe,26.0,3,Eliminated Week 9
+9,4,Aaron Carter,Safe,18.0,3,Eliminated Week 8
+9,4,Mya,Safe,28.0,3,2nd Place
+9,4,Donny Osmond,Safe,24.0,3,1st Place
+9,4,Kelly Osbourne,Safe,23.0,3,3rd Place
+9,5,Melissa Joan Hart,Safe,23.0,3,Eliminated Week 6
+9,5,Mark Dacascos,Safe,26.0,3,Eliminated Week 7
+9,5,Natalie Coughlin,Eliminated,22.0,3,Eliminated Week 5
+9,5,Louie Vito,Safe,22.0,3,Eliminated Week 6
+9,5,Michael Irvin,Safe,21.0,3,Eliminated Week 7
+9,5,Joanna Krupa,Safe,24.0,3,Eliminated Week 9
+9,5,Aaron Carter,Safe,24.0,3,Eliminated Week 8
+9,5,Mya,Safe,27.0,3,2nd Place
+9,5,Donny Osmond,Safe,29.0,3,1st Place
+9,5,Kelly Osbourne,Safe,24.0,3,3rd Place
+9,6,Melissa Joan Hart,Eliminated,23.9999,3,Eliminated Week 6
+9,6,Mark Dacascos,Safe,32.0,3,Eliminated Week 7
+9,6,Louie Vito,Eliminated,24.0,3,Eliminated Week 6
+9,6,Michael Irvin,Safe,21.9998,3,Eliminated Week 7
+9,6,Joanna Krupa,Safe,35.9999,3,Eliminated Week 9
+9,6,Aaron Carter,Safe,32.9998,3,Eliminated Week 8
+9,6,Mya,Safe,33.0,3,2nd Place
+9,6,Donny Osmond,Safe,30.999899999999997,3,1st Place
+9,6,Kelly Osbourne,Safe,24.9998,3,3rd Place
+9,7,Mark Dacascos,Eliminated,21.5,3,Eliminated Week 7
+9,7,Michael Irvin,Eliminated,23.5,3,Eliminated Week 7
+9,7,Joanna Krupa,Safe,27.5,3,Eliminated Week 9
+9,7,Aaron Carter,Safe,26.5,3,Eliminated Week 8
+9,7,Mya,Safe,24.5,3,2nd Place
+9,7,Donny Osmond,Safe,26.0,3,1st Place
+9,7,Kelly Osbourne,Safe,26.0,3,3rd Place
+9,8,Joanna Krupa,Safe,26.0,3,Eliminated Week 9
+9,8,Aaron Carter,Eliminated,25.0,3,Eliminated Week 8
+9,8,Mya,Safe,29.5,3,2nd Place
+9,8,Donny Osmond,Safe,25.0,3,1st Place
+9,8,Kelly Osbourne,Safe,25.5,3,3rd Place
+9,9,Joanna Krupa,Eliminated,27.0,3,Eliminated Week 9
+9,9,Mya,Safe,28.9999,3,2nd Place
+9,9,Donny Osmond,Safe,24.666600000000003,3,1st Place
+9,9,Kelly Osbourne,Safe,25.9998,3,3rd Place
+9,10,Mya,Safe,28.333199999999998,3,2nd Place
+9,10,Donny Osmond,Safe,28.9998,3,1st Place
+9,10,Kelly Osbourne,Safe,25.2222,3,3rd Place
+10,1,Aiden Turner,Safe,15.0,3,Eliminated Week 4
+10,1,Shannen Doherty,Safe,18.0,3,Eliminated Week 2
+10,1,Niecy Nash,Safe,18.0,3,Eliminated Week 8
+10,1,Buzz Aldrin,Safe,14.0,3,Eliminated Week 3
+10,1,Chad Ochocinco,Safe,18.0,3,Eliminated Week 9
+10,1,Evan Lysacek,Safe,23.0,3,2nd Place
+10,1,Pamela Anderson,Safe,21.0,3,Eliminated Week 7
+10,1,Nicole Scherzinger,Safe,25.0,3,1st Place
+10,1,Erin Andrews,Safe,21.0,3,3rd Place
+10,1,Kate Gosselin,Safe,16.0,3,Eliminated Week 5
+10,1,Jake Pavelka,Safe,20.0,3,Eliminated Week 6
+10,2,Aiden Turner,Safe,19.0,3,Eliminated Week 4
+10,2,Shannen Doherty,Eliminated,20.0,3,Eliminated Week 2
+10,2,Niecy Nash,Safe,21.0,3,Eliminated Week 8
+10,2,Buzz Aldrin,Safe,12.0,3,Eliminated Week 3
+10,2,Chad Ochocinco,Safe,16.0,3,Eliminated Week 9
+10,2,Evan Lysacek,Safe,24.0,3,2nd Place
+10,2,Pamela Anderson,Safe,22.0,3,Eliminated Week 7
+10,2,Nicole Scherzinger,Safe,28.0,3,1st Place
+10,2,Erin Andrews,Safe,23.0,3,3rd Place
+10,2,Kate Gosselin,Safe,15.0,3,Eliminated Week 5
+10,2,Jake Pavelka,Safe,20.0,3,Eliminated Week 6
+10,3,Aiden Turner,Safe,20.0,3,Eliminated Week 4
+10,3,Niecy Nash,Safe,21.0,3,Eliminated Week 8
+10,3,Buzz Aldrin,Eliminated,13.0,3,Eliminated Week 3
+10,3,Chad Ochocinco,Safe,20.0,3,Eliminated Week 9
+10,3,Evan Lysacek,Safe,26.0,3,2nd Place
+10,3,Pamela Anderson,Safe,21.0,3,Eliminated Week 7
+10,3,Nicole Scherzinger,Safe,23.0,3,1st Place
+10,3,Erin Andrews,Safe,23.0,3,3rd Place
+10,3,Kate Gosselin,Safe,15.0,3,Eliminated Week 5
+10,3,Jake Pavelka,Safe,21.0,3,Eliminated Week 6
+10,4,Aiden Turner,Eliminated,16.5,3,Eliminated Week 4
+10,4,Niecy Nash,Safe,18.0,3,Eliminated Week 8
+10,4,Chad Ochocinco,Safe,22.0,3,Eliminated Week 9
+10,4,Evan Lysacek,Safe,26.0,3,2nd Place
+10,4,Pamela Anderson,Safe,23.5,3,Eliminated Week 7
+10,4,Nicole Scherzinger,Safe,25.0,3,1st Place
+10,4,Erin Andrews,Safe,19.5,3,3rd Place
+10,4,Kate Gosselin,Safe,16.0,3,Eliminated Week 5
+10,4,Jake Pavelka,Safe,19.0,3,Eliminated Week 6
+10,5,Niecy Nash,Safe,18.0,3,Eliminated Week 8
+10,5,Chad Ochocinco,Safe,18.0,3,Eliminated Week 9
+10,5,Evan Lysacek,Safe,27.0,3,2nd Place
+10,5,Pamela Anderson,Safe,21.0,3,Eliminated Week 7
+10,5,Nicole Scherzinger,Safe,29.0,3,1st Place
+10,5,Erin Andrews,Safe,22.0,3,3rd Place
+10,5,Kate Gosselin,Eliminated,15.0,3,Eliminated Week 5
+10,5,Jake Pavelka,Safe,23.0,3,Eliminated Week 6
+10,6,Niecy Nash,Safe,25.9998,3,Eliminated Week 8
+10,6,Chad Ochocinco,Safe,30.999899999999997,3,Eliminated Week 9
+10,6,Evan Lysacek,Safe,27.0,3,2nd Place
+10,6,Pamela Anderson,Safe,29.9998,3,Eliminated Week 7
+10,6,Nicole Scherzinger,Safe,35.9999,3,1st Place
+10,6,Erin Andrews,Safe,34.0,3,3rd Place
+10,6,Jake Pavelka,Eliminated,24.999899999999997,3,Eliminated Week 6
+10,7,Niecy Nash,Safe,24.5,3,Eliminated Week 8
+10,7,Chad Ochocinco,Safe,26.0,3,Eliminated Week 9
+10,7,Evan Lysacek,Safe,27.0,3,2nd Place
+10,7,Pamela Anderson,Eliminated,25.5,3,Eliminated Week 7
+10,7,Nicole Scherzinger,Safe,27.0,3,1st Place
+10,7,Erin Andrews,Safe,25.5,3,3rd Place
+10,8,Niecy Nash,Eliminated,21.5,3,Eliminated Week 8
+10,8,Chad Ochocinco,Safe,22.5,3,Eliminated Week 9
+10,8,Evan Lysacek,Safe,26.5,3,2nd Place
+10,8,Nicole Scherzinger,Safe,29.5,3,1st Place
+10,8,Erin Andrews,Safe,26.5,3,3rd Place
+10,9,Chad Ochocinco,Eliminated,26.0,3,Eliminated Week 9
+10,9,Evan Lysacek,Safe,29.5,3,2nd Place
+10,9,Nicole Scherzinger,Safe,29.5,3,1st Place
+10,9,Erin Andrews,Safe,28.0,3,3rd Place
+10,10,Evan Lysacek,Safe,26.888699999999996,3,2nd Place
+10,10,Nicole Scherzinger,Safe,28.7777,3,1st Place
+10,10,Erin Andrews,Safe,26.9998,3,3rd Place
+11,1,David Hasselhoff,Eliminated,15.0,3,Eliminated Week 1
+11,1,Florence Henderson,Safe,18.0,3,Eliminated Week 5
+11,1,Kyle Massey,Safe,23.0,3,2nd Place
+11,1,Jennifer Grey,Safe,24.0,3,1st Place
+11,1,Rick Fox,Safe,22.0,3,Eliminated Week 7
+11,1,Kurt Warner,Safe,19.0,3,Eliminated Week 8
+11,1,Margaret Cho,Safe,15.0,3,Eliminated Week 3
+11,1,Michael Bolton,Safe,16.0,3,Eliminated Week 2
+11,1,Brandy,Safe,23.0,3,Eliminated Week 9
+11,1,The Situation,Safe,15.0,3,Eliminated Week 4
+11,1,Audrina Patridge,Safe,19.0,3,Eliminated Week 6
+11,1,Bristol Palin,Safe,18.0,3,3rd Place
+11,2,Florence Henderson,Safe,19.0,3,Eliminated Week 5
+11,2,Kyle Massey,Safe,22.0,3,2nd Place
+11,2,Jennifer Grey,Safe,24.0,3,1st Place
+11,2,Rick Fox,Safe,21.0,3,Eliminated Week 7
+11,2,Kurt Warner,Safe,21.0,3,Eliminated Week 8
+11,2,Margaret Cho,Safe,18.0,3,Eliminated Week 3
+11,2,Michael Bolton,Eliminated,12.0,3,Eliminated Week 2
+11,2,Brandy,Safe,21.0,3,Eliminated Week 9
+11,2,The Situation,Safe,18.0,3,Eliminated Week 4
+11,2,Audrina Patridge,Safe,23.0,3,Eliminated Week 6
+11,2,Bristol Palin,Safe,22.0,3,3rd Place
+11,3,Florence Henderson,Safe,20.0,3,Eliminated Week 5
+11,3,Kyle Massey,Safe,23.0,3,2nd Place
+11,3,Jennifer Grey,Safe,24.0,3,1st Place
+11,3,Rick Fox,Safe,24.0,3,Eliminated Week 7
+11,3,Kurt Warner,Safe,23.0,3,Eliminated Week 8
+11,3,Margaret Cho,Eliminated,18.0,3,Eliminated Week 3
+11,3,Brandy,Safe,24.0,3,Eliminated Week 9
+11,3,The Situation,Safe,20.0,3,Eliminated Week 4
+11,3,Audrina Patridge,Safe,26.0,3,Eliminated Week 6
+11,3,Bristol Palin,Safe,19.0,3,3rd Place
+11,4,Florence Henderson,Safe,17.5,3,Eliminated Week 5
+11,4,Kyle Massey,Safe,20.0,3,2nd Place
+11,4,Jennifer Grey,Safe,28.0,3,1st Place
+11,4,Rick Fox,Safe,19.5,3,Eliminated Week 7
+11,4,Kurt Warner,Safe,17.0,3,Eliminated Week 8
+11,4,Brandy,Safe,24.0,3,Eliminated Week 9
+11,4,The Situation,Eliminated,14.0,3,Eliminated Week 4
+11,4,Audrina Patridge,Safe,23.0,3,Eliminated Week 6
+11,4,Bristol Palin,Safe,16.0,3,3rd Place
+11,5,Florence Henderson,Eliminated,21.0,3,Eliminated Week 5
+11,5,Kyle Massey,Safe,20.0,3,2nd Place
+11,5,Jennifer Grey,Safe,25.0,3,1st Place
+11,5,Rick Fox,Safe,24.0,3,Eliminated Week 7
+11,5,Kurt Warner,Safe,24.0,3,Eliminated Week 8
+11,5,Brandy,Safe,27.0,3,Eliminated Week 9
+11,5,Audrina Patridge,Safe,23.0,3,Eliminated Week 6
+11,5,Bristol Palin,Safe,18.0,3,3rd Place
+11,6,Kyle Massey,Safe,29.999899999999997,3,2nd Place
+11,6,Jennifer Grey,Safe,29.0,3,1st Place
+11,6,Rick Fox,Safe,30.0,3,Eliminated Week 7
+11,6,Kurt Warner,Safe,21.9999,3,Eliminated Week 8
+11,6,Brandy,Safe,35.9999,3,Eliminated Week 9
+11,6,Audrina Patridge,Eliminated,31.9998,3,Eliminated Week 6
+11,6,Bristol Palin,Safe,27.9998,3,3rd Place
+11,7,Kyle Massey,Safe,33.5,4,2nd Place
+11,7,Jennifer Grey,Safe,36.5,4,1st Place
+11,7,Rick Fox,Eliminated,34.5,4,Eliminated Week 7
+11,7,Kurt Warner,Safe,35.0,4,Eliminated Week 8
+11,7,Brandy,Safe,36.5,4,Eliminated Week 9
+11,7,Bristol Palin,Safe,32.5,4,3rd Place
+11,8,Kyle Massey,Safe,28.0,3,2nd Place
+11,8,Jennifer Grey,Safe,28.5,3,1st Place
+11,8,Kurt Warner,Eliminated,24.0,3,Eliminated Week 8
+11,8,Brandy,Safe,28.5,3,Eliminated Week 9
+11,8,Bristol Palin,Safe,23.5,3,3rd Place
+11,9,Kyle Massey,Safe,29.0,3,2nd Place
+11,9,Jennifer Grey,Safe,30.0,3,1st Place
+11,9,Brandy,Eliminated,28.5,3,Eliminated Week 9
+11,9,Bristol Palin,Safe,26.5,3,3rd Place
+11,10,Kyle Massey,Safe,27.333199999999998,3,2nd Place
+11,10,Jennifer Grey,Safe,30.0,3,1st Place
+11,10,Bristol Palin,Safe,25.666600000000003,3,3rd Place
+12,1,Ralph Macchio,Safe,24.0,3,Eliminated Week 9
+12,1,Chelsea Kane,Safe,21.0,3,3rd Place
+12,1,Kirstie Alley,Safe,23.0,3,2nd Place
+12,1,Hines Ward,Safe,21.0,3,1st Place
+12,1,Sugar Ray Leonard,Safe,17.0,3,Eliminated Week 4
+12,1,Chris Jericho,Safe,19.0,3,Eliminated Week 6
+12,1,Petra Nemcova,Safe,18.0,3,Eliminated Week 5
+12,1,Mike Catherwood,Safe,13.0,3,Eliminated Week 2
+12,1,Romeo,Safe,19.0,3,Eliminated Week 8
+12,1,Wendy Williams,Safe,14.0,3,Eliminated Week 3
+12,1,Kendra Wilkinson,Safe,18.0,3,Eliminated Week 7
+12,2,Ralph Macchio,Safe,21.0,3,Eliminated Week 9
+12,2,Chelsea Kane,Safe,18.0,3,3rd Place
+12,2,Kirstie Alley,Safe,20.0,3,2nd Place
+12,2,Hines Ward,Safe,23.0,3,1st Place
+12,2,Sugar Ray Leonard,Safe,17.0,3,Eliminated Week 4
+12,2,Chris Jericho,Safe,23.0,3,Eliminated Week 6
+12,2,Petra Nemcova,Safe,18.0,3,Eliminated Week 5
+12,2,Mike Catherwood,Eliminated,17.0,3,Eliminated Week 2
+12,2,Romeo,Safe,23.0,3,Eliminated Week 8
+12,2,Wendy Williams,Safe,17.0,3,Eliminated Week 3
+12,2,Kendra Wilkinson,Safe,19.0,3,Eliminated Week 7
+12,3,Ralph Macchio,Safe,21.0,3,Eliminated Week 9
+12,3,Chelsea Kane,Safe,23.0,3,3rd Place
+12,3,Kirstie Alley,Safe,21.0,3,2nd Place
+12,3,Hines Ward,Safe,25.0,3,1st Place
+12,3,Sugar Ray Leonard,Safe,20.0,3,Eliminated Week 4
+12,3,Chris Jericho,Safe,21.0,3,Eliminated Week 6
+12,3,Petra Nemcova,Safe,25.0,3,Eliminated Week 5
+12,3,Romeo,Safe,20.0,3,Eliminated Week 8
+12,3,Wendy Williams,Eliminated,15.0,3,Eliminated Week 3
+12,3,Kendra Wilkinson,Safe,23.0,3,Eliminated Week 7
+12,4,Ralph Macchio,Safe,25.0,3,Eliminated Week 9
+12,4,Chelsea Kane,Safe,26.0,3,3rd Place
+12,4,Kirstie Alley,Safe,22.0,3,2nd Place
+12,4,Hines Ward,Safe,25.0,3,1st Place
+12,4,Sugar Ray Leonard,Eliminated,21.0,3,Eliminated Week 4
+12,4,Chris Jericho,Safe,23.0,3,Eliminated Week 6
+12,4,Petra Nemcova,Safe,23.0,3,Eliminated Week 5
+12,4,Romeo,Safe,23.0,3,Eliminated Week 8
+12,4,Kendra Wilkinson,Safe,18.0,3,Eliminated Week 7
+12,5,Ralph Macchio,Safe,22.0,3,Eliminated Week 9
+12,5,Chelsea Kane,Safe,26.0,3,3rd Place
+12,5,Kirstie Alley,Safe,23.0,3,2nd Place
+12,5,Hines Ward,Safe,27.0,3,1st Place
+12,5,Chris Jericho,Safe,26.0,3,Eliminated Week 6
+12,5,Petra Nemcova,Eliminated,22.0,3,Eliminated Week 5
+12,5,Romeo,Safe,26.0,3,Eliminated Week 8
+12,5,Kendra Wilkinson,Safe,22.0,3,Eliminated Week 7
+12,6,Ralph Macchio,Safe,24.0,3,Eliminated Week 9
+12,6,Chelsea Kane,Safe,28.0,3,3rd Place
+12,6,Kirstie Alley,Safe,26.0,3,2nd Place
+12,6,Hines Ward,Safe,27.0,3,1st Place
+12,6,Chris Jericho,Eliminated,22.0,3,Eliminated Week 6
+12,6,Romeo,Safe,28.0,3,Eliminated Week 8
+12,6,Kendra Wilkinson,Safe,25.0,3,Eliminated Week 7
+12,7,Ralph Macchio,Safe,33.0,4,Eliminated Week 9
+12,7,Chelsea Kane,Safe,32.0,4,3rd Place
+12,7,Kirstie Alley,Safe,30.0,4,2nd Place
+12,7,Hines Ward,Safe,33.0,4,1st Place
+12,7,Romeo,Safe,30.0,4,Eliminated Week 8
+12,7,Kendra Wilkinson,Eliminated,30.5,4,Eliminated Week 7
+12,8,Ralph Macchio,Safe,23.0,3,Eliminated Week 9
+12,8,Chelsea Kane,Safe,27.5,3,3rd Place
+12,8,Kirstie Alley,Safe,26.5,3,2nd Place
+12,8,Hines Ward,Safe,27.0,3,1st Place
+12,8,Romeo,Eliminated,26.0,3,Eliminated Week 8
+12,9,Ralph Macchio,Eliminated,24.0,3,Eliminated Week 9
+12,9,Chelsea Kane,Safe,36.5,3,3rd Place
+12,9,Kirstie Alley,Safe,27.0,3,2nd Place
+12,9,Hines Ward,Safe,30.0,3,1st Place
+12,10,Chelsea Kane,Safe,29.666600000000003,3,3rd Place
+12,10,Kirstie Alley,Safe,27.999899999999997,3,2nd Place
+12,10,Hines Ward,Safe,29.666600000000003,3,1st Place
+13,1,Elisabetta Canalis,Safe,15.0,3,Eliminated Week 2
+13,1,David Arquette,Safe,18.0,3,Eliminated Week 7
+13,1,Ricki Lake,Safe,20.0,3,3rd Place
+13,1,J.R. Martinez,Safe,22.0,3,1st Place
+13,1,Metta World Peace (Ron),Eliminated,14.0,3,Eliminated Week 1
+13,1,Hope Solo,Safe,21.0,3,Eliminated Week 9
+13,1,Chynna Phillips,Safe,22.0,3,Eliminated Week 4
+13,1,Kristin Cavallari,Safe,19.0,3,Eliminated Week 3
+13,1,Carson Kressley,Safe,17.0,3,Eliminated Week 5
+13,1,Chaz Bono,Safe,17.0,3,Eliminated Week 6
+13,1,Nancy Grace,Safe,16.0,3,Eliminated Week 8
+13,1,Rob Kardashian,Safe,16.0,3,2nd Place
+13,2,Elisabetta Canalis,Eliminated,21.0,3,Eliminated Week 2
+13,2,David Arquette,Safe,18.0,3,Eliminated Week 7
+13,2,Ricki Lake,Safe,23.0,3,3rd Place
+13,2,J.R. Martinez,Safe,22.0,3,1st Place
+13,2,Hope Solo,Safe,19.0,3,Eliminated Week 9
+13,2,Chynna Phillips,Safe,21.0,3,Eliminated Week 4
+13,2,Kristin Cavallari,Safe,22.0,3,Eliminated Week 3
+13,2,Carson Kressley,Safe,18.0,3,Eliminated Week 5
+13,2,Chaz Bono,Safe,17.0,3,Eliminated Week 6
+13,2,Nancy Grace,Safe,21.0,3,Eliminated Week 8
+13,2,Rob Kardashian,Safe,21.0,3,2nd Place
+13,3,David Arquette,Safe,24.0,3,Eliminated Week 7
+13,3,Ricki Lake,Safe,27.0,3,3rd Place
+13,3,J.R. Martinez,Safe,26.0,3,1st Place
+13,3,Hope Solo,Safe,24.0,3,Eliminated Week 9
+13,3,Chynna Phillips,Safe,26.0,3,Eliminated Week 4
+13,3,Kristin Cavallari,Eliminated,24.0,3,Eliminated Week 3
+13,3,Carson Kressley,Safe,23.0,3,Eliminated Week 5
+13,3,Chaz Bono,Safe,18.0,3,Eliminated Week 6
+13,3,Nancy Grace,Safe,21.0,3,Eliminated Week 8
+13,3,Rob Kardashian,Safe,24.0,3,2nd Place
+13,4,David Arquette,Safe,23.0,3,Eliminated Week 7
+13,4,Ricki Lake,Safe,29.0,3,3rd Place
+13,4,J.R. Martinez,Safe,26.0,3,1st Place
+13,4,Hope Solo,Safe,24.0,3,Eliminated Week 9
+13,4,Chynna Phillips,Eliminated,21.0,3,Eliminated Week 4
+13,4,Carson Kressley,Safe,20.0,3,Eliminated Week 5
+13,4,Chaz Bono,Safe,21.0,3,Eliminated Week 6
+13,4,Nancy Grace,Safe,21.0,3,Eliminated Week 8
+13,4,Rob Kardashian,Safe,24.0,3,2nd Place
+13,5,David Arquette,Safe,25.0,3,Eliminated Week 7
+13,5,Ricki Lake,Safe,24.0,3,3rd Place
+13,5,J.R. Martinez,Safe,28.0,3,1st Place
+13,5,Hope Solo,Safe,24.0,3,Eliminated Week 9
+13,5,Carson Kressley,Eliminated,19.0,3,Eliminated Week 5
+13,5,Chaz Bono,Safe,21.0,3,Eliminated Week 6
+13,5,Nancy Grace,Safe,22.0,3,Eliminated Week 8
+13,5,Rob Kardashian,Safe,25.0,3,2nd Place
+13,6,David Arquette,Safe,23.0,3,Eliminated Week 7
+13,6,Ricki Lake,Safe,29.0,3,3rd Place
+13,6,J.R. Martinez,Safe,29.0,3,1st Place
+13,6,Hope Solo,Safe,20.0,3,Eliminated Week 9
+13,6,Chaz Bono,Eliminated,19.0,3,Eliminated Week 6
+13,6,Nancy Grace,Safe,24.0,3,Eliminated Week 8
+13,6,Rob Kardashian,Safe,22.0,3,2nd Place
+13,7,David Arquette,Eliminated,23.5,3,Eliminated Week 7
+13,7,Ricki Lake,Safe,26.5,3,3rd Place
+13,7,J.R. Martinez,Safe,24.0,3,1st Place
+13,7,Hope Solo,Safe,25.0,3,Eliminated Week 9
+13,7,Nancy Grace,Safe,22.0,3,Eliminated Week 8
+13,7,Rob Kardashian,Safe,25.5,3,2nd Place
+13,8,Ricki Lake,Safe,26.0,3,3rd Place
+13,8,J.R. Martinez,Safe,30.0,3,1st Place
+13,8,Hope Solo,Safe,26.0,3,Eliminated Week 9
+13,8,Nancy Grace,Eliminated,22.0,3,Eliminated Week 8
+13,8,Rob Kardashian,Safe,25.5,3,2nd Place
+13,9,Ricki Lake,Safe,33.4999,3,3rd Place
+13,9,J.R. Martinez,Safe,28.0,3,1st Place
+13,9,Hope Solo,Eliminated,24.4998,3,Eliminated Week 9
+13,9,Rob Kardashian,Safe,32.4998,3,2nd Place
+13,10,Ricki Lake,Safe,27.999899999999997,3,3rd Place
+13,10,J.R. Martinez,Safe,28.1665,3,1st Place
+13,10,Rob Kardashian,Safe,28.333199999999998,3,2nd Place
+14,1,William Levy,Safe,24.0,3,3rd Place
+14,1,Jack Wagner,Safe,23.0,3,Eliminated Week 3
+14,1,Sherri Sheperd,Safe,23.0,3,Eliminated Week 4
+14,1,Jaleel White,Safe,26.0,3,Eliminated Week 7
+14,1,Roshon Fegan,Safe,23.0,3,Eliminated Week 8
+14,1,Melissa Gilbert,Safe,20.0,3,Eliminated Week 8
+14,1,Martina Navratilova,Safe,20.0,3,Eliminated Week 2
+14,1,Donald Driver,Safe,21.0,3,1st Place
+14,1,Gavin DeGraw,Safe,20.0,3,Eliminated Week 5
+14,1,Gladys Knight,Safe,23.0,3,Eliminated Week 6
+14,1,Katherine Jenkins,Safe,26.0,3,2nd Place
+14,1,Maria Menounos,Safe,21.0,3,Eliminated Week 9
+14,2,William Levy,Safe,25.0,3,3rd Place
+14,2,Jack Wagner,Safe,21.0,3,Eliminated Week 3
+14,2,Sherri Sheperd,Safe,23.0,3,Eliminated Week 4
+14,2,Jaleel White,Safe,22.0,3,Eliminated Week 7
+14,2,Roshon Fegan,Safe,26.0,3,Eliminated Week 8
+14,2,Melissa Gilbert,Safe,20.0,3,Eliminated Week 8
+14,2,Martina Navratilova,Eliminated,17.0,3,Eliminated Week 2
+14,2,Donald Driver,Safe,24.0,3,1st Place
+14,2,Gavin DeGraw,Safe,21.0,3,Eliminated Week 5
+14,2,Gladys Knight,Safe,19.0,3,Eliminated Week 6
+14,2,Katherine Jenkins,Safe,26.0,3,2nd Place
+14,2,Maria Menounos,Safe,25.0,3,Eliminated Week 9
+14,3,William Levy,Safe,28.0,3,3rd Place
+14,3,Jack Wagner,Eliminated,24.0,3,Eliminated Week 3
+14,3,Sherri Sheperd,Safe,24.0,3,Eliminated Week 4
+14,3,Jaleel White,Safe,25.0,3,Eliminated Week 7
+14,3,Roshon Fegan,Safe,25.0,3,Eliminated Week 8
+14,3,Melissa Gilbert,Safe,24.0,3,Eliminated Week 8
+14,3,Donald Driver,Safe,26.0,3,1st Place
+14,3,Gavin DeGraw,Safe,24.0,3,Eliminated Week 5
+14,3,Gladys Knight,Safe,24.0,3,Eliminated Week 6
+14,3,Katherine Jenkins,Safe,29.0,3,2nd Place
+14,3,Maria Menounos,Safe,27.0,3,Eliminated Week 9
+14,4,William Levy,Safe,22.0,3,3rd Place
+14,4,Sherri Sheperd,Eliminated,21.0,3,Eliminated Week 4
+14,4,Jaleel White,Safe,22.0,3,Eliminated Week 7
+14,4,Roshon Fegan,Safe,26.0,3,Eliminated Week 8
+14,4,Melissa Gilbert,Safe,22.0,3,Eliminated Week 8
+14,4,Donald Driver,Safe,27.0,3,1st Place
+14,4,Gavin DeGraw,Safe,23.0,3,Eliminated Week 5
+14,4,Gladys Knight,Safe,20.0,3,Eliminated Week 6
+14,4,Katherine Jenkins,Safe,24.0,3,2nd Place
+14,4,Maria Menounos,Safe,26.0,3,Eliminated Week 9
+14,5,William Levy,Safe,29.0,3,3rd Place
+14,5,Jaleel White,Safe,24.0,3,Eliminated Week 7
+14,5,Roshon Fegan,Safe,26.0,3,Eliminated Week 8
+14,5,Melissa Gilbert,Safe,21.0,3,Eliminated Week 8
+14,5,Donald Driver,Safe,27.0,3,1st Place
+14,5,Gavin DeGraw,Eliminated,19.0,3,Eliminated Week 5
+14,5,Gladys Knight,Safe,22.0,3,Eliminated Week 6
+14,5,Katherine Jenkins,Safe,29.0,3,2nd Place
+14,5,Maria Menounos,Safe,27.0,3,Eliminated Week 9
+14,6,William Levy,Safe,36.0,3,3rd Place
+14,6,Jaleel White,Safe,36.9998,3,Eliminated Week 7
+14,6,Roshon Fegan,Safe,27.9998,3,Eliminated Week 8
+14,6,Melissa Gilbert,Safe,30.0,3,Eliminated Week 8
+14,6,Donald Driver,Safe,33.9999,3,1st Place
+14,6,Gladys Knight,Eliminated,24.0,3,Eliminated Week 6
+14,6,Katherine Jenkins,Safe,38.9999,3,2nd Place
+14,6,Maria Menounos,Safe,29.999899999999997,3,Eliminated Week 9
+14,7,William Levy,Safe,26.5,3,3rd Place
+14,7,Jaleel White,Eliminated,25.5,3,Eliminated Week 7
+14,7,Roshon Fegan,Safe,26.0,3,Eliminated Week 8
+14,7,Melissa Gilbert,Safe,23.5,3,Eliminated Week 8
+14,7,Donald Driver,Safe,26.5,3,1st Place
+14,7,Katherine Jenkins,Safe,27.0,3,2nd Place
+14,7,Maria Menounos,Safe,28.5,3,Eliminated Week 9
+14,8,William Levy,Safe,28.5,3,3rd Place
+14,8,Roshon Fegan,Eliminated,28.0,3,Eliminated Week 8
+14,8,Melissa Gilbert,Eliminated,25.5,3,Eliminated Week 8
+14,8,Donald Driver,Safe,27.5,3,1st Place
+14,8,Katherine Jenkins,Safe,27.5,3,2nd Place
+14,8,Maria Menounos,Safe,26.5,3,Eliminated Week 9
+14,9,William Levy,Safe,29.0,3,3rd Place
+14,9,Donald Driver,Safe,28.5,3,1st Place
+14,9,Katherine Jenkins,Safe,28.0,3,2nd Place
+14,9,Maria Menounos,Eliminated,29.5,3,Eliminated Week 9
+14,10,William Levy,Safe,29.666600000000003,3,3rd Place
+14,10,Donald Driver,Safe,29.666600000000003,3,1st Place
+14,10,Katherine Jenkins,Safe,30.0,3,2nd Place
+15,1,Gilles Marini,Safe,24.0,3,Eliminated Week 8
+15,1,Sabrina Bryan,Safe,22.5,3,Eliminated Week 6
+15,1,Kirstie Alley,Safe,19.0,3,Eliminated Week 8
+15,1,Kelly Monaco,Safe,21.5,3,3rd Place
+15,1,Apolo Anton Ohno,Safe,22.0,3,Eliminated Week 9
+15,1,Emmitt Smith,Safe,24.5,3,Eliminated Week 9
+15,1,Shawn Johnson,Safe,22.0,3,2nd Place
+15,1,Pamela Anderson,Eliminated,17.0,3,Eliminated Week 1
+15,1,Helio Castroneves,Safe,21.5,3,Eliminated Week 3
+15,1,Joey Fatone,Safe,20.5,3,Eliminated Week 2
+15,1,Drew Lachey,Safe,21.5,3,Eliminated Week 3
+15,1,Bristol Palin,Safe,19.5,3,Eliminated Week 4
+15,1,Melissa Rycroft,Safe,21.0,3,1st Place
+15,2,Gilles Marini,Safe,25.5,3,Eliminated Week 8
+15,2,Sabrina Bryan,Safe,26.0,3,Eliminated Week 6
+15,2,Kirstie Alley,Safe,21.0,3,Eliminated Week 8
+15,2,Kelly Monaco,Safe,22.0,3,3rd Place
+15,2,Apolo Anton Ohno,Safe,24.5,3,Eliminated Week 9
+15,2,Emmitt Smith,Safe,22.5,3,Eliminated Week 9
+15,2,Shawn Johnson,Safe,25.0,3,2nd Place
+15,2,Helio Castroneves,Safe,23.0,3,Eliminated Week 3
+15,2,Joey Fatone,Eliminated,22.5,3,Eliminated Week 2
+15,2,Drew Lachey,Safe,22.5,3,Eliminated Week 3
+15,2,Bristol Palin,Safe,18.0,3,Eliminated Week 4
+15,2,Melissa Rycroft,Safe,23.5,3,1st Place
+15,3,Gilles Marini,Safe,25.5,3,Eliminated Week 8
+15,3,Sabrina Bryan,Safe,25.5,3,Eliminated Week 6
+15,3,Kirstie Alley,Safe,24.0,3,Eliminated Week 8
+15,3,Kelly Monaco,Safe,27.0,3,3rd Place
+15,3,Apolo Anton Ohno,Safe,25.5,3,Eliminated Week 9
+15,3,Emmitt Smith,Safe,25.0,3,Eliminated Week 9
+15,3,Shawn Johnson,Safe,26.5,3,2nd Place
+15,3,Helio Castroneves,Eliminated,25.5,3,Eliminated Week 3
+15,3,Drew Lachey,Eliminated,24.0,3,Eliminated Week 3
+15,3,Bristol Palin,Safe,22.5,3,Eliminated Week 4
+15,3,Melissa Rycroft,Safe,27.0,3,1st Place
+15,4,Gilles Marini,Safe,39.5,4,Eliminated Week 8
+15,4,Sabrina Bryan,Safe,35.5,4,Eliminated Week 6
+15,4,Kirstie Alley,Safe,30.0,4,Eliminated Week 8
+15,4,Kelly Monaco,Safe,37.5,4,3rd Place
+15,4,Apolo Anton Ohno,Safe,34.5,4,Eliminated Week 9
+15,4,Emmitt Smith,Safe,36.0,4,Eliminated Week 9
+15,4,Shawn Johnson,Safe,39.5,4,2nd Place
+15,4,Bristol Palin,Eliminated,32.0,4,Eliminated Week 4
+15,4,Melissa Rycroft,Safe,37.0,4,1st Place
+15,5,Gilles Marini,Safe,28.25,3,Eliminated Week 8
+15,5,Sabrina Bryan,Safe,29.25,3,Eliminated Week 6
+15,5,Kirstie Alley,Safe,26.25,3,Eliminated Week 8
+15,5,Kelly Monaco,Safe,25.75,3,3rd Place
+15,5,Apolo Anton Ohno,Safe,28.25,3,Eliminated Week 9
+15,5,Emmitt Smith,Safe,28.0,3,Eliminated Week 9
+15,5,Shawn Johnson,Safe,28.25,3,2nd Place
+15,5,Melissa Rycroft,Safe,28.25,3,1st Place
+15,6,Gilles Marini,Safe,27.5,3,Eliminated Week 8
+15,6,Sabrina Bryan,Eliminated,30.0,3,Eliminated Week 6
+15,6,Kirstie Alley,Safe,27.5,3,Eliminated Week 8
+15,6,Kelly Monaco,Safe,27.0,3,3rd Place
+15,6,Apolo Anton Ohno,Safe,30.0,3,Eliminated Week 9
+15,6,Emmitt Smith,Safe,26.5,3,Eliminated Week 9
+15,6,Shawn Johnson,Safe,28.0,3,2nd Place
+15,6,Melissa Rycroft,Safe,29.5,3,1st Place
+15,7,Gilles Marini,Safe,33.4998,3,Eliminated Week 8
+15,7,Kirstie Alley,Safe,27.999899999999997,3,Eliminated Week 8
+15,7,Kelly Monaco,Safe,36.0,3,3rd Place
+15,7,Apolo Anton Ohno,Safe,33.0,3,Eliminated Week 9
+15,7,Emmitt Smith,Safe,34.4999,3,Eliminated Week 9
+15,7,Shawn Johnson,Safe,37.9998,3,2nd Place
+15,7,Melissa Rycroft,Safe,38.9999,3,1st Place
+15,8,Gilles Marini,Eliminated,29.2777,3,Eliminated Week 8
+15,8,Kirstie Alley,Eliminated,25.5,3,Eliminated Week 8
+15,8,Kelly Monaco,Safe,28.3333,3,3rd Place
+15,8,Apolo Anton Ohno,Safe,29.2777,3,Eliminated Week 9
+15,8,Emmitt Smith,Safe,29.0554,3,Eliminated Week 9
+15,8,Shawn Johnson,Safe,27.8333,3,2nd Place
+15,8,Melissa Rycroft,Safe,30.0,3,1st Place
+15,9,Kelly Monaco,Safe,27.110999999999997,3,3rd Place
+15,9,Apolo Anton Ohno,Eliminated,28.611,3,Eliminated Week 9
+15,9,Emmitt Smith,Eliminated,27.0,3,Eliminated Week 9
+15,9,Shawn Johnson,Safe,29.5,3,2nd Place
+15,9,Melissa Rycroft,Safe,28.7777,3,1st Place
+15,10,Kelly Monaco,Safe,29.1109,3,3rd Place
+15,10,Shawn Johnson,Safe,28.944300000000002,3,2nd Place
+15,10,Melissa Rycroft,Safe,29.333099999999998,3,1st Place
+16,1,Ingo Rademacher,Safe,20.0,3,Eliminated Week 9
+16,1,Zendaya,Safe,24.0,3,2nd Place
+16,1,Dorothy Hamill,Safe,21.0,3,Withdrew
+16,1,Victor Ortiz,Safe,18.0,3,Eliminated Week 6
+16,1,Alexandra Raisman,Safe,21.0,3,Eliminated Week 10
+16,1,Jacoby Jones,Safe,20.0,3,3rd Place
+16,1,D. L. Hughley,Safe,12.0,3,Eliminated Week 5
+16,1,Andy Dick,Safe,17.0,3,Eliminated Week 7
+16,1,Wynonna Judd,Safe,18.0,3,Eliminated Week 3
+16,1,Kellie Pickler,Safe,21.0,3,1st Place
+16,1,Lisa Vanderpump,Safe,18.0,3,Eliminated Week 4
+16,1,Sean Lowe,Safe,19.0,3,Eliminated Week 8
+16,2,Ingo Rademacher,Safe,20.0,3,Eliminated Week 9
+16,2,Zendaya,Safe,26.0,3,2nd Place
+16,2,Dorothy Hamill,Safe,15.0,3,Withdrew
+16,2,Victor Ortiz,Safe,18.0,3,Eliminated Week 6
+16,2,Alexandra Raisman,Safe,24.0,3,Eliminated Week 10
+16,2,Jacoby Jones,Safe,23.0,3,3rd Place
+16,2,D. L. Hughley,Safe,16.0,3,Eliminated Week 5
+16,2,Andy Dick,Safe,20.0,3,Eliminated Week 7
+16,2,Wynonna Judd,Safe,18.0,3,Eliminated Week 3
+16,2,Kellie Pickler,Safe,26.0,3,1st Place
+16,2,Lisa Vanderpump,Safe,18.0,3,Eliminated Week 4
+16,2,Sean Lowe,Safe,20.0,3,Eliminated Week 8
+16,3,Ingo Rademacher,Safe,21.0,3,Eliminated Week 9
+16,3,Zendaya,Safe,25.9998,3,2nd Place
+16,3,Victor Ortiz,Safe,23.0,3,Eliminated Week 6
+16,3,Alexandra Raisman,Safe,23.0,3,Eliminated Week 10
+16,3,Jacoby Jones,Safe,25.9998,3,3rd Place
+16,3,D. L. Hughley,Safe,16.0,3,Eliminated Week 5
+16,3,Andy Dick,Safe,18.0,3,Eliminated Week 7
+16,3,Wynonna Judd,Eliminated,15.0,3,Eliminated Week 3
+16,3,Kellie Pickler,Safe,25.0,3,1st Place
+16,3,Lisa Vanderpump,Safe,21.0,3,Eliminated Week 4
+16,3,Sean Lowe,Safe,21.0,3,Eliminated Week 8
+16,4,Ingo Rademacher,Safe,23.0,3,Eliminated Week 9
+16,4,Zendaya,Safe,26.0,3,2nd Place
+16,4,Victor Ortiz,Safe,18.0,3,Eliminated Week 6
+16,4,Alexandra Raisman,Safe,27.0,3,Eliminated Week 10
+16,4,Jacoby Jones,Safe,24.0,3,3rd Place
+16,4,D. L. Hughley,Safe,21.0,3,Eliminated Week 5
+16,4,Andy Dick,Safe,21.0,3,Eliminated Week 7
+16,4,Kellie Pickler,Safe,26.0,3,1st Place
+16,4,Lisa Vanderpump,Eliminated,18.0,3,Eliminated Week 4
+16,4,Sean Lowe,Safe,20.0,3,Eliminated Week 8
+16,5,Ingo Rademacher,Safe,21.0,3,Eliminated Week 9
+16,5,Zendaya,Safe,29.0,3,2nd Place
+16,5,Victor Ortiz,Safe,21.0,3,Eliminated Week 6
+16,5,Alexandra Raisman,Safe,25.0,3,Eliminated Week 10
+16,5,Jacoby Jones,Safe,26.0,3,3rd Place
+16,5,D. L. Hughley,Eliminated,18.0,3,Eliminated Week 5
+16,5,Andy Dick,Safe,18.0,3,Eliminated Week 7
+16,5,Kellie Pickler,Safe,27.0,3,1st Place
+16,5,Sean Lowe,Safe,24.0,3,Eliminated Week 8
+16,6,Ingo Rademacher,Safe,23.0,3,Eliminated Week 9
+16,6,Zendaya,Safe,25.5,3,2nd Place
+16,6,Victor Ortiz,Eliminated,20.0,3,Eliminated Week 6
+16,6,Alexandra Raisman,Safe,26.0,3,Eliminated Week 10
+16,6,Jacoby Jones,Safe,22.5,3,3rd Place
+16,6,Andy Dick,Safe,21.5,3,Eliminated Week 7
+16,6,Kellie Pickler,Safe,27.0,3,1st Place
+16,6,Sean Lowe,Safe,23.0,3,Eliminated Week 8
+16,7,Ingo Rademacher,Safe,25.0,3,Eliminated Week 9
+16,7,Zendaya,Safe,30.0,3,2nd Place
+16,7,Alexandra Raisman,Safe,32.0,3,Eliminated Week 10
+16,7,Jacoby Jones,Safe,27.0,3,3rd Place
+16,7,Andy Dick,Eliminated,17.0,3,Eliminated Week 7
+16,7,Kellie Pickler,Safe,29.0,3,1st Place
+16,7,Sean Lowe,Safe,24.0,3,Eliminated Week 8
+16,8,Ingo Rademacher,Safe,24.0,3,Eliminated Week 9
+16,8,Zendaya,Safe,29.0,3,2nd Place
+16,8,Alexandra Raisman,Safe,28.0,3,Eliminated Week 10
+16,8,Jacoby Jones,Safe,26.0,3,3rd Place
+16,8,Kellie Pickler,Safe,27.5,3,1st Place
+16,8,Sean Lowe,Eliminated,21.0,3,Eliminated Week 8
+16,9,Ingo Rademacher,Eliminated,25.5,3,Eliminated Week 9
+16,9,Zendaya,Safe,27.5,3,2nd Place
+16,9,Alexandra Raisman,Safe,29.5,3,Eliminated Week 10
+16,9,Jacoby Jones,Safe,29.5,3,3rd Place
+16,9,Kellie Pickler,Safe,29.0,3,1st Place
+16,10,Zendaya,Safe,30.0,3,2nd Place
+16,10,Alexandra Raisman,Eliminated,29.0,3,Eliminated Week 10
+16,10,Jacoby Jones,Safe,27.999899999999997,3,3rd Place
+16,10,Kellie Pickler,Safe,30.0,3,1st Place
+17,1,Valerie Harper,Safe,21.0,3,Eliminated Week 4
+17,1,Brant Daugherty,Safe,22.0,3,Eliminated Week 8
+17,1,Elizabeth Berkley Lauren,Safe,24.0,3,Eliminated Week 9
+17,1,Leah Remini,Safe,21.0,3,Eliminated Week 10
+17,1,Corbin Bleu,Safe,24.0,3,2nd Place
+17,1,Amber Riley,Safe,27.0,3,1st Place
+17,1,Keyshawn Johnson,Safe,17.0,3,Eliminated Week 2
+17,1,Bill Engvall,Safe,18.0,3,Eliminated Week 11
+17,1,Christina Milian,Safe,22.0,3,Eliminated Week 5
+17,1,"Nicole ""Snooki"" Polizzi",Safe,23.0,3,Eliminated Week 7
+17,1,Jack Osbourne,Safe,23.0,3,3rd Place
+17,1,Bill Nye,Safe,14.0,3,Eliminated Week 3
+17,2,Valerie Harper,Safe,19.0,3,Eliminated Week 4
+17,2,Brant Daugherty,Safe,23.0,3,Eliminated Week 8
+17,2,Elizabeth Berkley Lauren,Safe,25.0,3,Eliminated Week 9
+17,2,Leah Remini,Safe,24.0,3,Eliminated Week 10
+17,2,Corbin Bleu,Safe,26.0,3,2nd Place
+17,2,Amber Riley,Safe,24.0,3,1st Place
+17,2,Keyshawn Johnson,Eliminated,18.0,3,Eliminated Week 2
+17,2,Bill Engvall,Safe,21.0,3,Eliminated Week 11
+17,2,Christina Milian,Safe,25.0,3,Eliminated Week 5
+17,2,"Nicole ""Snooki"" Polizzi",Safe,20.0,3,Eliminated Week 7
+17,2,Jack Osbourne,Safe,24.0,3,3rd Place
+17,2,Bill Nye,Safe,17.0,3,Eliminated Week 3
+17,3,Valerie Harper,Safe,16.0,3,Eliminated Week 4
+17,3,Brant Daugherty,Safe,27.0,3,Eliminated Week 8
+17,3,Elizabeth Berkley Lauren,Safe,25.0,3,Eliminated Week 9
+17,3,Leah Remini,Safe,24.0,3,Eliminated Week 10
+17,3,Corbin Bleu,Safe,26.0,3,2nd Place
+17,3,Amber Riley,Safe,24.0,3,1st Place
+17,3,Bill Engvall,Safe,24.0,3,Eliminated Week 11
+17,3,Christina Milian,Safe,26.0,3,Eliminated Week 5
+17,3,"Nicole ""Snooki"" Polizzi",Safe,25.0,3,Eliminated Week 7
+17,3,Jack Osbourne,Safe,22.0,3,3rd Place
+17,3,Bill Nye,Eliminated,16.0,3,Eliminated Week 3
+17,4,Valerie Harper,Eliminated,18.0,3,Eliminated Week 4
+17,4,Brant Daugherty,Safe,21.0,3,Eliminated Week 8
+17,4,Elizabeth Berkley Lauren,Safe,27.0,3,Eliminated Week 9
+17,4,Leah Remini,Safe,24.0,3,Eliminated Week 10
+17,4,Corbin Bleu,Safe,27.0,3,2nd Place
+17,4,Amber Riley,Safe,27.0,3,1st Place
+17,4,Bill Engvall,Safe,21.0,3,Eliminated Week 11
+17,4,Christina Milian,Safe,24.0,3,Eliminated Week 5
+17,4,"Nicole ""Snooki"" Polizzi",Safe,24.0,3,Eliminated Week 7
+17,4,Jack Osbourne,Safe,24.0,3,3rd Place
+17,5,Brant Daugherty,Safe,27.0,3,Eliminated Week 8
+17,5,Elizabeth Berkley Lauren,Safe,26.0,3,Eliminated Week 9
+17,5,Leah Remini,Safe,22.0,3,Eliminated Week 10
+17,5,Corbin Bleu,Safe,28.0,3,2nd Place
+17,5,Amber Riley,Safe,26.0,3,1st Place
+17,5,Bill Engvall,Safe,24.0,3,Eliminated Week 11
+17,5,Christina Milian,Eliminated,28.0,3,Eliminated Week 5
+17,5,"Nicole ""Snooki"" Polizzi",Safe,27.0,3,Eliminated Week 7
+17,5,Jack Osbourne,Safe,27.0,3,3rd Place
+17,6,Brant Daugherty,Safe,31.0,3,Eliminated Week 8
+17,6,Elizabeth Berkley Lauren,Safe,31.9998,3,Eliminated Week 9
+17,6,Leah Remini,Safe,27.999899999999997,3,Eliminated Week 10
+17,6,Corbin Bleu,Safe,26.999899999999997,3,2nd Place
+17,6,Amber Riley,Safe,31.999899999999997,3,1st Place
+17,6,Bill Engvall,Safe,23.9999,3,Eliminated Week 11
+17,6,"Nicole ""Snooki"" Polizzi",Safe,30.0,3,Eliminated Week 7
+17,6,Jack Osbourne,Safe,26.9998,3,3rd Place
+17,7,Brant Daugherty,Safe,28.5,3,Eliminated Week 8
+17,7,Elizabeth Berkley Lauren,Safe,27.0,3,Eliminated Week 9
+17,7,Leah Remini,Safe,26.5,3,Eliminated Week 10
+17,7,Corbin Bleu,Safe,29.5,3,2nd Place
+17,7,Amber Riley,Safe,29.5,3,1st Place
+17,7,Bill Engvall,Safe,25.0,3,Eliminated Week 11
+17,7,"Nicole ""Snooki"" Polizzi",Eliminated,27.0,3,Eliminated Week 7
+17,7,Jack Osbourne,Safe,28.5,3,3rd Place
+17,8,Brant Daugherty,Eliminated,27.0,3,Eliminated Week 8
+17,8,Elizabeth Berkley Lauren,Safe,25.0,3,Eliminated Week 9
+17,8,Leah Remini,Safe,28.0,3,Eliminated Week 10
+17,8,Corbin Bleu,Safe,30.0,3,2nd Place
+17,8,Amber Riley,Safe,28.0,3,1st Place
+17,8,Bill Engvall,Safe,24.0,3,Eliminated Week 11
+17,8,Jack Osbourne,Safe,30.0,3,3rd Place
+17,9,Elizabeth Berkley Lauren,Eliminated,28.0,3,Eliminated Week 9
+17,9,Leah Remini,Safe,27.0,3,Eliminated Week 10
+17,9,Corbin Bleu,Safe,29.0,3,2nd Place
+17,9,Amber Riley,Safe,25.5,3,1st Place
+17,9,Bill Engvall,Safe,21.0,3,Eliminated Week 11
+17,9,Jack Osbourne,Safe,27.0,3,3rd Place
+17,10,Leah Remini,Eliminated,32.5,4,Eliminated Week 10
+17,10,Corbin Bleu,Safe,37.5,4,2nd Place
+17,10,Amber Riley,Safe,39.5,4,1st Place
+17,10,Bill Engvall,Safe,30.0,4,Eliminated Week 11
+17,10,Jack Osbourne,Safe,35.5,4,3rd Place
+17,11,Corbin Bleu,Safe,29.6664,3,2nd Place
+17,11,Amber Riley,Safe,31.333199999999998,3,1st Place
+17,11,Bill Engvall,Eliminated,25.499899999999997,3,Eliminated Week 11
+17,11,Jack Osbourne,Safe,27.999899999999997,3,3rd Place
+18,1,Billy Dee Williams,Safe,15.0,3,Withdrew
+18,1,Danica McKellar,Safe,24.0,3,Eliminated Week 8
+18,1,James Maslow,Safe,21.0,3,Eliminated Week 10
+18,1,Candace Cameron Bure,Safe,25.0,3,3rd Place
+18,1,Sean Avery,Safe,20.0,3,Eliminated Week 2
+18,1,Diana Nyad,Safe,18.0,3,Eliminated Week 2
+18,1,Charlie White,Safe,27.0,3,Eliminated Week 9
+18,1,Amy Purdy,Safe,24.0,3,2nd Place
+18,1,Meryl Davis,Safe,24.0,3,1st Place
+18,1,Drew Carey,Safe,21.0,3,Eliminated Week 6
+18,1,Cody Simpson,Safe,22.0,3,Eliminated Week 5
+18,1,NeNe Leakes,Safe,21.0,3,Eliminated Week 7
+18,2,Billy Dee Williams,Safe,15.0,3,Withdrew
+18,2,Danica McKellar,Safe,24.0,3,Eliminated Week 8
+18,2,James Maslow,Safe,25.0,3,Eliminated Week 10
+18,2,Candace Cameron Bure,Safe,21.0,3,3rd Place
+18,2,Sean Avery,Eliminated,21.0,3,Eliminated Week 2
+18,2,Charlie White,Safe,25.0,3,Eliminated Week 9
+18,2,Amy Purdy,Safe,24.0,3,2nd Place
+18,2,Meryl Davis,Safe,25.0,3,1st Place
+18,2,Drew Carey,Safe,21.0,3,Eliminated Week 6
+18,2,Cody Simpson,Safe,22.0,3,Eliminated Week 5
+18,2,NeNe Leakes,Safe,21.0,3,Eliminated Week 7
+18,3,Danica McKellar,Safe,36.0,4,Eliminated Week 8
+18,3,James Maslow,Safe,36.0,4,Eliminated Week 10
+18,3,Candace Cameron Bure,Safe,32.0,4,3rd Place
+18,3,Charlie White,Safe,36.0,4,Eliminated Week 9
+18,3,Amy Purdy,Safe,36.0,4,2nd Place
+18,3,Meryl Davis,Safe,39.0,4,1st Place
+18,3,Drew Carey,Safe,30.0,4,Eliminated Week 6
+18,3,Cody Simpson,Safe,35.0,4,Eliminated Week 5
+18,3,NeNe Leakes,Safe,31.0,4,Eliminated Week 7
+18,4,Danica McKellar,Safe,32.0,4,Eliminated Week 8
+18,4,James Maslow,Safe,35.0,4,Eliminated Week 10
+18,4,Candace Cameron Bure,Safe,28.0,4,3rd Place
+18,4,Charlie White,Safe,33.0,4,Eliminated Week 9
+18,4,Amy Purdy,Safe,34.0,4,2nd Place
+18,4,Meryl Davis,Safe,39.0,4,1st Place
+18,4,Drew Carey,Safe,33.0,4,Eliminated Week 6
+18,4,Cody Simpson,Safe,31.0,4,Eliminated Week 5
+18,4,NeNe Leakes,Safe,32.0,4,Eliminated Week 7
+18,5,Danica McKellar,Safe,39.0,4,Eliminated Week 8
+18,5,James Maslow,Safe,40.0,4,Eliminated Week 10
+18,5,Candace Cameron Bure,Safe,35.0,4,3rd Place
+18,5,Charlie White,Safe,37.0,4,Eliminated Week 9
+18,5,Amy Purdy,Safe,37.0,4,2nd Place
+18,5,Meryl Davis,Safe,36.0,4,1st Place
+18,5,Drew Carey,Safe,28.0,4,Eliminated Week 6
+18,5,Cody Simpson,Eliminated,34.0,4,Eliminated Week 5
+18,5,NeNe Leakes,Safe,36.0,4,Eliminated Week 7
+18,6,Danica McKellar,Safe,36.0,4,Eliminated Week 8
+18,6,James Maslow,Safe,35.0,4,Eliminated Week 10
+18,6,Candace Cameron Bure,Safe,32.0,4,3rd Place
+18,6,Charlie White,Safe,36.0,4,Eliminated Week 9
+18,6,Amy Purdy,Safe,38.0,4,2nd Place
+18,6,Meryl Davis,Safe,40.0,4,1st Place
+18,6,Drew Carey,Eliminated,32.0,4,Eliminated Week 6
+18,6,NeNe Leakes,Safe,33.0,4,Eliminated Week 7
+18,7,Danica McKellar,Safe,36.0,4,Eliminated Week 8
+18,7,James Maslow,Safe,35.0,4,Eliminated Week 10
+18,7,Candace Cameron Bure,Safe,37.0,4,3rd Place
+18,7,Charlie White,Safe,35.5,4,Eliminated Week 9
+18,7,Amy Purdy,Safe,37.5,4,2nd Place
+18,7,Meryl Davis,Safe,39.0,4,1st Place
+18,7,NeNe Leakes,Eliminated,33.0,4,Eliminated Week 7
+18,8,Danica McKellar,Eliminated,38.0,4,Eliminated Week 8
+18,8,James Maslow,Safe,36.0,4,Eliminated Week 10
+18,8,Candace Cameron Bure,Safe,36.0,4,3rd Place
+18,8,Charlie White,Safe,40.0,4,Eliminated Week 9
+18,8,Amy Purdy,Safe,40.0,4,2nd Place
+18,8,Meryl Davis,Safe,36.0,4,1st Place
+18,9,James Maslow,Safe,38.0,4,Eliminated Week 10
+18,9,Candace Cameron Bure,Safe,36.0,4,3rd Place
+18,9,Charlie White,Eliminated,38.0,4,Eliminated Week 9
+18,9,Amy Purdy,Safe,39.0,4,2nd Place
+18,9,Meryl Davis,Safe,40.0,4,1st Place
+18,10,James Maslow,Eliminated,29.0,3,Eliminated Week 10
+18,10,Candace Cameron Bure,Safe,25.9998,3,3rd Place
+18,10,Amy Purdy,Safe,29.666600000000003,3,2nd Place
+18,10,Meryl Davis,Safe,30.0,3,1st Place
+19,1,Antonio Sabato Jr.,Safe,25.0,4,Eliminated Week 7
+19,1,Jonathan Bennett,Safe,30.0,4,Eliminated Week 6
+19,1,Lea Thompson,Safe,32.0,4,Eliminated Week 9
+19,1,Janel Parrish,Safe,29.0,4,3rd Place
+19,1,Alfonso Ribeiro,Safe,36.0,4,1st Place
+19,1,Lolo Jones,Eliminated,22.0,4,Eliminated Week 1
+19,1,Randy Couture,Safe,31.0,4,Eliminated Week 3
+19,1,Tommy Chong,Safe,27.0,4,Eliminated Week 10
+19,1,Betsey Johnson,Safe,20.0,4,Eliminated Week 4
+19,1,Michael Waltrip,Safe,25.0,4,Eliminated Week 8
+19,1,Tavis Smiley,Safe,29.0,4,Eliminated Week 2
+19,1,Bethany Mota,Safe,32.0,4,Eliminated Week 11
+19,1,Sadie Robertson,Safe,34.0,4,2nd Place
+19,2,Antonio Sabato Jr.,Safe,31.0,4,Eliminated Week 7
+19,2,Jonathan Bennett,Safe,30.0,4,Eliminated Week 6
+19,2,Lea Thompson,Safe,35.0,4,Eliminated Week 9
+19,2,Janel Parrish,Safe,34.0,4,3rd Place
+19,2,Alfonso Ribeiro,Safe,32.0,4,1st Place
+19,2,Randy Couture,Safe,28.0,4,Eliminated Week 3
+19,2,Tommy Chong,Safe,28.0,4,Eliminated Week 10
+19,2,Betsey Johnson,Safe,28.0,4,Eliminated Week 4
+19,2,Michael Waltrip,Safe,24.0,4,Eliminated Week 8
+19,2,Tavis Smiley,Eliminated,28.0,4,Eliminated Week 2
+19,2,Bethany Mota,Safe,33.0,4,Eliminated Week 11
+19,2,Sadie Robertson,Safe,31.0,4,2nd Place
+19,3,Antonio Sabato Jr.,Safe,29.0,4,Eliminated Week 7
+19,3,Jonathan Bennett,Safe,32.0,4,Eliminated Week 6
+19,3,Lea Thompson,Safe,31.0,4,Eliminated Week 9
+19,3,Janel Parrish,Safe,40.0,4,3rd Place
+19,3,Alfonso Ribeiro,Safe,32.0,4,1st Place
+19,3,Randy Couture,Eliminated,26.0,4,Eliminated Week 3
+19,3,Tommy Chong,Safe,34.0,4,Eliminated Week 10
+19,3,Betsey Johnson,Safe,29.0,4,Eliminated Week 4
+19,3,Michael Waltrip,Safe,28.0,4,Eliminated Week 8
+19,3,Bethany Mota,Safe,40.0,4,Eliminated Week 11
+19,3,Sadie Robertson,Safe,32.0,4,2nd Place
+19,4,Antonio Sabato Jr.,Safe,29.0,4,Eliminated Week 7
+19,4,Jonathan Bennett,Safe,24.0,4,Eliminated Week 6
+19,4,Lea Thompson,Safe,39.0,4,Eliminated Week 9
+19,4,Janel Parrish,Safe,36.0,4,3rd Place
+19,4,Alfonso Ribeiro,Safe,40.0,4,1st Place
+19,4,Tommy Chong,Safe,28.0,4,Eliminated Week 10
+19,4,Betsey Johnson,Eliminated,29.0,4,Eliminated Week 4
+19,4,Michael Waltrip,Safe,25.0,4,Eliminated Week 8
+19,4,Bethany Mota,Safe,33.0,4,Eliminated Week 11
+19,4,Sadie Robertson,Safe,37.0,4,2nd Place
+19,5,Antonio Sabato Jr.,Safe,28.0,4,Eliminated Week 7
+19,5,Jonathan Bennett,Safe,24.0,4,Eliminated Week 6
+19,5,Lea Thompson,Safe,34.0,4,Eliminated Week 9
+19,5,Janel Parrish,Safe,33.0,4,3rd Place
+19,5,Alfonso Ribeiro,Safe,34.0,4,1st Place
+19,5,Tommy Chong,Safe,23.0,4,Eliminated Week 10
+19,5,Michael Waltrip,Safe,20.0,4,Eliminated Week 8
+19,5,Bethany Mota,Safe,32.0,4,Eliminated Week 11
+19,5,Sadie Robertson,Safe,36.0,4,2nd Place
+19,6,Antonio Sabato Jr.,Safe,28.0,4,Eliminated Week 7
+19,6,Jonathan Bennett,Eliminated,32.0,4,Eliminated Week 6
+19,6,Lea Thompson,Safe,32.0,4,Eliminated Week 9
+19,6,Janel Parrish,Safe,33.0,4,3rd Place
+19,6,Alfonso Ribeiro,Safe,39.0,4,1st Place
+19,6,Tommy Chong,Safe,28.0,4,Eliminated Week 10
+19,6,Michael Waltrip,Safe,30.0,4,Eliminated Week 8
+19,6,Bethany Mota,Safe,36.0,4,Eliminated Week 11
+19,6,Sadie Robertson,Safe,35.0,4,2nd Place
+19,7,Antonio Sabato Jr.,Eliminated,29.5,4,Eliminated Week 7
+19,7,Lea Thompson,Safe,35.0,4,Eliminated Week 9
+19,7,Janel Parrish,Safe,33.5,4,3rd Place
+19,7,Alfonso Ribeiro,Safe,34.0,4,1st Place
+19,7,Tommy Chong,Safe,30.0,4,Eliminated Week 10
+19,7,Michael Waltrip,Safe,28.0,4,Eliminated Week 8
+19,7,Bethany Mota,Safe,37.5,4,Eliminated Week 11
+19,7,Sadie Robertson,Safe,31.0,4,2nd Place
+19,8,Lea Thompson,Safe,32.0,4,Eliminated Week 9
+19,8,Janel Parrish,Safe,43.0,4,3rd Place
+19,8,Alfonso Ribeiro,Safe,41.0,4,1st Place
+19,8,Tommy Chong,Safe,29.0,4,Eliminated Week 10
+19,8,Michael Waltrip,Eliminated,25.0,4,Eliminated Week 8
+19,8,Bethany Mota,Safe,40.0,4,Eliminated Week 11
+19,8,Sadie Robertson,Safe,38.0,4,2nd Place
+19,9,Lea Thompson,Eliminated,35.0,4,Eliminated Week 9
+19,9,Janel Parrish,Safe,38.5,4,3rd Place
+19,9,Alfonso Ribeiro,Safe,38.5,4,1st Place
+19,9,Tommy Chong,Safe,28.5,4,Eliminated Week 10
+19,9,Bethany Mota,Safe,37.0,4,Eliminated Week 11
+19,9,Sadie Robertson,Safe,36.5,4,2nd Place
+19,10,Janel Parrish,Safe,39.0,4,3rd Place
+19,10,Alfonso Ribeiro,Safe,37.5,4,1st Place
+19,10,Tommy Chong,Eliminated,31.0,4,Eliminated Week 10
+19,10,Bethany Mota,Safe,38.0,4,Eliminated Week 11
+19,10,Sadie Robertson,Safe,37.0,4,2nd Place
+19,11,Janel Parrish,Safe,38.99980000000001,4,3rd Place
+19,11,Alfonso Ribeiro,Safe,40.0,4,1st Place
+19,11,Bethany Mota,Eliminated,38.0,4,Eliminated Week 11
+19,11,Sadie Robertson,Safe,39.333200000000005,4,2nd Place
+20,1,Suzanne Somers,Safe,25.0,4,Eliminated Week 5
+20,1,Willow Shields,Safe,25.0,4,Eliminated Week 7
+20,1,Riker Lynch,Safe,31.0,4,2nd Place
+20,1,Rumer Willis,Safe,32.0,4,1st Place
+20,1,Nastia Liukin,Safe,30.0,4,Eliminated Week 9
+20,1,Michael Sam,Safe,26.0,4,Eliminated Week 4
+20,1,Robert Herjavec,Safe,28.0,4,Eliminated Week 8
+20,1,Charlotte McKinney,Safe,22.0,4,Eliminated Week 3
+20,1,Noah Galloway,Safe,26.0,4,3rd Place
+20,1,Redfoo,Safe,22.0,4,Eliminated Week 2
+20,1,Patti LaBelle,Safe,25.0,4,Eliminated Week 6
+20,1,Chris Soules,Safe,26.0,4,Eliminated Week 8
+20,2,Suzanne Somers,Safe,28.0,4,Eliminated Week 5
+20,2,Willow Shields,Safe,32.0,4,Eliminated Week 7
+20,2,Riker Lynch,Safe,32.0,4,2nd Place
+20,2,Rumer Willis,Safe,32.0,4,1st Place
+20,2,Nastia Liukin,Safe,34.0,4,Eliminated Week 9
+20,2,Michael Sam,Safe,28.0,4,Eliminated Week 4
+20,2,Robert Herjavec,Safe,28.0,4,Eliminated Week 8
+20,2,Charlotte McKinney,Safe,26.0,4,Eliminated Week 3
+20,2,Noah Galloway,Safe,27.0,4,3rd Place
+20,2,Redfoo,Eliminated,31.0,4,Eliminated Week 2
+20,2,Patti LaBelle,Safe,28.0,4,Eliminated Week 6
+20,2,Chris Soules,Safe,21.0,4,Eliminated Week 8
+20,3,Suzanne Somers,Safe,25.0,4,Eliminated Week 5
+20,3,Willow Shields,Safe,32.0,4,Eliminated Week 7
+20,3,Riker Lynch,Safe,34.0,4,2nd Place
+20,3,Rumer Willis,Safe,33.0,4,1st Place
+20,3,Nastia Liukin,Safe,34.0,4,Eliminated Week 9
+20,3,Michael Sam,Safe,24.0,4,Eliminated Week 4
+20,3,Robert Herjavec,Safe,29.0,4,Eliminated Week 8
+20,3,Charlotte McKinney,Eliminated,22.0,4,Eliminated Week 3
+20,3,Noah Galloway,Safe,30.0,4,3rd Place
+20,3,Patti LaBelle,Safe,22.0,4,Eliminated Week 6
+20,3,Chris Soules,Safe,28.0,4,Eliminated Week 8
+20,4,Suzanne Somers,Safe,28.0,4,Eliminated Week 5
+20,4,Willow Shields,Safe,39.0,4,Eliminated Week 7
+20,4,Riker Lynch,Safe,34.0,4,2nd Place
+20,4,Rumer Willis,Safe,35.0,4,1st Place
+20,4,Nastia Liukin,Safe,36.0,4,Eliminated Week 9
+20,4,Michael Sam,Eliminated,30.0,4,Eliminated Week 4
+20,4,Robert Herjavec,Safe,34.0,4,Eliminated Week 8
+20,4,Noah Galloway,Safe,32.0,4,3rd Place
+20,4,Patti LaBelle,Safe,30.0,4,Eliminated Week 6
+20,4,Chris Soules,Safe,27.0,4,Eliminated Week 8
+20,5,Suzanne Somers,Eliminated,28.0,4,Eliminated Week 5
+20,5,Willow Shields,Safe,34.0,4,Eliminated Week 7
+20,5,Riker Lynch,Safe,38.0,4,2nd Place
+20,5,Rumer Willis,Safe,39.0,4,1st Place
+20,5,Nastia Liukin,Safe,38.0,4,Eliminated Week 9
+20,5,Robert Herjavec,Safe,24.0,4,Eliminated Week 8
+20,5,Noah Galloway,Safe,28.0,4,3rd Place
+20,5,Patti LaBelle,Safe,27.0,4,Eliminated Week 6
+20,5,Chris Soules,Safe,27.0,4,Eliminated Week 8
+20,6,Willow Shields,Safe,36.5,4,Eliminated Week 7
+20,6,Riker Lynch,Safe,38.0,4,2nd Place
+20,6,Rumer Willis,Safe,35.5,4,1st Place
+20,6,Nastia Liukin,Safe,36.5,4,Eliminated Week 9
+20,6,Robert Herjavec,Safe,33.5,4,Eliminated Week 8
+20,6,Noah Galloway,Safe,34.0,4,3rd Place
+20,6,Patti LaBelle,Eliminated,34.0,4,Eliminated Week 6
+20,6,Chris Soules,Safe,35.0,4,Eliminated Week 8
+20,7,Willow Shields,Eliminated,39.0,4,Eliminated Week 7
+20,7,Riker Lynch,Safe,37.0,4,2nd Place
+20,7,Rumer Willis,Safe,37.0,4,1st Place
+20,7,Nastia Liukin,Safe,41.0,4,Eliminated Week 9
+20,7,Robert Herjavec,Safe,31.0,4,Eliminated Week 8
+20,7,Noah Galloway,Safe,38.0,4,3rd Place
+20,7,Chris Soules,Safe,31.0,4,Eliminated Week 8
+20,8,Riker Lynch,Safe,39.0,4,2nd Place
+20,8,Rumer Willis,Safe,40.0,4,1st Place
+20,8,Nastia Liukin,Safe,38.0,4,Eliminated Week 9
+20,8,Robert Herjavec,Eliminated,31.0,4,Eliminated Week 8
+20,8,Noah Galloway,Safe,31.5,4,3rd Place
+20,8,Chris Soules,Eliminated,32.0,4,Eliminated Week 8
+20,9,Riker Lynch,Safe,40.0,4,2nd Place
+20,9,Rumer Willis,Safe,39.0,4,1st Place
+20,9,Nastia Liukin,Eliminated,40.0,4,Eliminated Week 9
+20,9,Noah Galloway,Safe,38.0,4,3rd Place
+20,10,Riker Lynch,Safe,40.0,4,2nd Place
+20,10,Rumer Willis,Safe,40.0,4,1st Place
+20,10,Noah Galloway,Safe,36.0,4,3rd Place
+21,1,Gary Busey,Safe,15.0,3,Eliminated Week 4
+21,1,Alexa PenaVega,Safe,22.0,3,Eliminated Week 9
+21,1,Carlos PenaVega,Safe,23.0,3,Eliminated Week 11
+21,1,Victor Espinoza,Safe,15.0,3,Eliminated Week 2
+21,1,Alek Skarlatos,Safe,22.0,3,3rd Place
+21,1,Chaka Khan,Safe,13.0,3,Eliminated Week 2
+21,1,Andy Grammer,Safe,21.0,3,Eliminated Week 8
+21,1,Tamar Braxton,Safe,23.0,3,Withdrew
+21,1,Nick Carter,Safe,24.0,3,2nd Place
+21,1,Hayes Grier,Safe,21.0,3,Eliminated Week 7
+21,1,Bindi Irwin,Safe,24.0,3,1st Place
+21,1,Kim Zolciak-Biermann,Safe,12.0,3,Withdrew
+21,1,Paula Deen,Safe,15.0,3,Eliminated Week 6
+21,2,Gary Busey,Safe,16.5,3,Eliminated Week 4
+21,2,Alexa PenaVega,Safe,23.0,3,Eliminated Week 9
+21,2,Carlos PenaVega,Safe,22.5,3,Eliminated Week 11
+21,2,Victor Espinoza,Eliminated,18.5,3,Eliminated Week 2
+21,2,Alek Skarlatos,Safe,22.5,3,3rd Place
+21,2,Chaka Khan,Eliminated,15.0,3,Eliminated Week 2
+21,2,Andy Grammer,Safe,22.0,3,Eliminated Week 8
+21,2,Tamar Braxton,Safe,24.5,3,Withdrew
+21,2,Nick Carter,Safe,22.5,3,2nd Place
+21,2,Hayes Grier,Safe,22.5,3,Eliminated Week 7
+21,2,Bindi Irwin,Safe,24.0,3,1st Place
+21,2,Kim Zolciak-Biermann,Safe,18.5,3,Withdrew
+21,2,Paula Deen,Safe,18.5,3,Eliminated Week 6
+21,3,Gary Busey,Safe,25.0,4,Eliminated Week 4
+21,3,Alexa PenaVega,Safe,36.0,4,Eliminated Week 9
+21,3,Carlos PenaVega,Safe,31.0,4,Eliminated Week 11
+21,3,Alek Skarlatos,Safe,33.0,4,3rd Place
+21,3,Andy Grammer,Safe,29.0,4,Eliminated Week 8
+21,3,Tamar Braxton,Safe,33.0,4,Withdrew
+21,3,Nick Carter,Safe,36.0,4,2nd Place
+21,3,Hayes Grier,Safe,30.0,4,Eliminated Week 7
+21,3,Bindi Irwin,Safe,32.0,4,1st Place
+21,3,Paula Deen,Safe,20.0,4,Eliminated Week 6
+21,4,Gary Busey,Eliminated,16.0,3,Eliminated Week 4
+21,4,Alexa PenaVega,Safe,21.0,3,Eliminated Week 9
+21,4,Carlos PenaVega,Safe,25.0,3,Eliminated Week 11
+21,4,Alek Skarlatos,Safe,24.0,3,3rd Place
+21,4,Andy Grammer,Safe,23.0,3,Eliminated Week 8
+21,4,Tamar Braxton,Safe,27.0,3,Withdrew
+21,4,Nick Carter,Safe,27.0,3,2nd Place
+21,4,Hayes Grier,Safe,27.0,3,Eliminated Week 7
+21,4,Bindi Irwin,Safe,28.0,3,1st Place
+21,4,Paula Deen,Safe,18.0,3,Eliminated Week 6
+21,5,Alexa PenaVega,Safe,40.0,4,Eliminated Week 9
+21,5,Carlos PenaVega,Safe,39.0,4,Eliminated Week 11
+21,5,Alek Skarlatos,Safe,29.0,4,3rd Place
+21,5,Andy Grammer,Safe,36.0,4,Eliminated Week 8
+21,5,Tamar Braxton,Safe,29.0,4,Withdrew
+21,5,Nick Carter,Safe,35.0,4,2nd Place
+21,5,Hayes Grier,Safe,30.0,4,Eliminated Week 7
+21,5,Bindi Irwin,Safe,37.0,4,1st Place
+21,5,Paula Deen,Safe,26.0,4,Eliminated Week 6
+21,6,Alexa PenaVega,Safe,30.0,4,Eliminated Week 9
+21,6,Carlos PenaVega,Safe,38.0,4,Eliminated Week 11
+21,6,Alek Skarlatos,Safe,30.0,4,3rd Place
+21,6,Andy Grammer,Safe,40.0,4,Eliminated Week 8
+21,6,Tamar Braxton,Safe,40.0,4,Withdrew
+21,6,Nick Carter,Safe,39.0,4,2nd Place
+21,6,Hayes Grier,Safe,32.0,4,Eliminated Week 7
+21,6,Bindi Irwin,Safe,40.0,4,1st Place
+21,6,Paula Deen,Eliminated,24.0,4,Eliminated Week 6
+21,7,Alexa PenaVega,Safe,27.5,3,Eliminated Week 9
+21,7,Carlos PenaVega,Safe,28.0,3,Eliminated Week 11
+21,7,Alek Skarlatos,Safe,26.5,3,3rd Place
+21,7,Andy Grammer,Safe,28.0,3,Eliminated Week 8
+21,7,Tamar Braxton,Safe,27.0,3,Withdrew
+21,7,Nick Carter,Safe,27.0,3,2nd Place
+21,7,Hayes Grier,Eliminated,28.0,3,Eliminated Week 7
+21,7,Bindi Irwin,Safe,29.0,3,1st Place
+21,8,Alexa PenaVega,Safe,26.9998,3,Eliminated Week 9
+21,8,Carlos PenaVega,Safe,28.9998,3,Eliminated Week 11
+21,8,Alek Skarlatos,Safe,25.0,3,3rd Place
+21,8,Andy Grammer,Eliminated,23.9998,3,Eliminated Week 8
+21,8,Tamar Braxton,Safe,28.0,3,Withdrew
+21,8,Nick Carter,Safe,33.0,3,2nd Place
+21,8,Bindi Irwin,Safe,28.0,3,1st Place
+21,9,Alexa PenaVega,Eliminated,30.0,3,Eliminated Week 9
+21,9,Carlos PenaVega,Safe,27.0,3,Eliminated Week 11
+21,9,Alek Skarlatos,Safe,25.5,3,3rd Place
+21,9,Tamar Braxton,Safe,24.5,3,Withdrew
+21,9,Nick Carter,Safe,27.5,3,2nd Place
+21,9,Bindi Irwin,Safe,30.0,3,1st Place
+21,10,Carlos PenaVega,Safe,31.5,3,Eliminated Week 11
+21,10,Alek Skarlatos,Safe,28.5,3,3rd Place
+21,10,Nick Carter,Safe,27.0,3,2nd Place
+21,10,Bindi Irwin,Safe,31.5,3,1st Place
+21,11,Carlos PenaVega,Eliminated,30.0,3,Eliminated Week 11
+21,11,Alek Skarlatos,Safe,27.999899999999997,3,3rd Place
+21,11,Nick Carter,Safe,30.0,3,2nd Place
+21,11,Bindi Irwin,Safe,30.0,3,1st Place
+22,1,Mischa Barton,Safe,16.0,3,Eliminated Week 3
+22,1,Kim Fields,Safe,20.0,3,Eliminated Week 7
+22,1,Jodie Sweetin,Safe,20.0,3,Eliminated Week 8
+22,1,Doug Flutie,Safe,15.0,3,Eliminated Week 6
+22,1,Von Miller,Safe,21.0,3,Eliminated Week 7
+22,1,Antonio Brown,Safe,21.0,3,Eliminated Week 9
+22,1,Paige VanZant,Safe,21.0,3,2nd Place
+22,1,Geraldo Rivera,Safe,13.0,3,Eliminated Week 2
+22,1,Nyle DiMarco,Safe,23.0,3,1st Place
+22,1,Ginger Zee,Safe,23.0,3,3rd Place
+22,1,Wanya Morris,Safe,23.0,3,Eliminated Week 9
+22,1,Marla Maples,Safe,21.0,3,Eliminated Week 4
+22,2,Mischa Barton,Safe,15.0,3,Eliminated Week 3
+22,2,Kim Fields,Safe,19.0,3,Eliminated Week 7
+22,2,Jodie Sweetin,Safe,21.0,3,Eliminated Week 8
+22,2,Doug Flutie,Safe,20.0,3,Eliminated Week 6
+22,2,Von Miller,Safe,20.0,3,Eliminated Week 7
+22,2,Antonio Brown,Safe,19.0,3,Eliminated Week 9
+22,2,Paige VanZant,Safe,24.0,3,2nd Place
+22,2,Geraldo Rivera,Eliminated,13.0,3,Eliminated Week 2
+22,2,Nyle DiMarco,Safe,20.0,3,1st Place
+22,2,Ginger Zee,Safe,21.0,3,3rd Place
+22,2,Wanya Morris,Safe,24.0,3,Eliminated Week 9
+22,2,Marla Maples,Safe,20.0,3,Eliminated Week 4
+22,3,Mischa Barton,Eliminated,18.0,3,Eliminated Week 3
+22,3,Kim Fields,Safe,22.0,3,Eliminated Week 7
+22,3,Jodie Sweetin,Safe,23.0,3,Eliminated Week 8
+22,3,Doug Flutie,Safe,20.0,3,Eliminated Week 6
+22,3,Von Miller,Safe,20.0,3,Eliminated Week 7
+22,3,Antonio Brown,Safe,20.0,3,Eliminated Week 9
+22,3,Paige VanZant,Safe,23.0,3,2nd Place
+22,3,Nyle DiMarco,Safe,25.0,3,1st Place
+22,3,Ginger Zee,Safe,21.0,3,3rd Place
+22,3,Wanya Morris,Safe,24.0,3,Eliminated Week 9
+22,3,Marla Maples,Safe,21.0,3,Eliminated Week 4
+22,4,Kim Fields,Safe,32.0,4,Eliminated Week 7
+22,4,Jodie Sweetin,Safe,27.0,4,Eliminated Week 8
+22,4,Doug Flutie,Safe,24.0,4,Eliminated Week 6
+22,4,Von Miller,Safe,32.0,4,Eliminated Week 7
+22,4,Antonio Brown,Safe,35.0,4,Eliminated Week 9
+22,4,Paige VanZant,Safe,36.0,4,2nd Place
+22,4,Nyle DiMarco,Safe,34.0,4,1st Place
+22,4,Ginger Zee,Safe,36.0,4,3rd Place
+22,4,Wanya Morris,Safe,35.0,4,Eliminated Week 9
+22,4,Marla Maples,Eliminated,28.0,4,Eliminated Week 4
+22,5,Kim Fields,Safe,28.0,4,Eliminated Week 7
+22,5,Jodie Sweetin,Safe,35.0,4,Eliminated Week 8
+22,5,Doug Flutie,Safe,28.0,4,Eliminated Week 6
+22,5,Von Miller,Safe,29.0,4,Eliminated Week 7
+22,5,Antonio Brown,Safe,26.0,4,Eliminated Week 9
+22,5,Paige VanZant,Safe,31.0,4,2nd Place
+22,5,Nyle DiMarco,Safe,37.0,4,1st Place
+22,5,Ginger Zee,Safe,32.0,4,3rd Place
+22,5,Wanya Morris,Safe,30.0,4,Eliminated Week 9
+22,6,Kim Fields,Safe,24.0,3,Eliminated Week 7
+22,6,Jodie Sweetin,Safe,25.0,3,Eliminated Week 8
+22,6,Doug Flutie,Eliminated,21.0,3,Eliminated Week 6
+22,6,Von Miller,Safe,24.0,3,Eliminated Week 7
+22,6,Antonio Brown,Safe,27.0,3,Eliminated Week 9
+22,6,Paige VanZant,Safe,28.0,3,2nd Place
+22,6,Nyle DiMarco,Safe,25.0,3,1st Place
+22,6,Ginger Zee,Safe,24.0,3,3rd Place
+22,6,Wanya Morris,Safe,29.0,3,Eliminated Week 9
+22,7,Kim Fields,Eliminated,26.0,3,Eliminated Week 7
+22,7,Jodie Sweetin,Safe,25.5,3,Eliminated Week 8
+22,7,Von Miller,Eliminated,26.0,3,Eliminated Week 7
+22,7,Antonio Brown,Safe,26.0,3,Eliminated Week 9
+22,7,Paige VanZant,Safe,27.5,3,2nd Place
+22,7,Nyle DiMarco,Safe,28.0,3,1st Place
+22,7,Ginger Zee,Safe,27.5,3,3rd Place
+22,7,Wanya Morris,Safe,27.5,3,Eliminated Week 9
+22,8,Jodie Sweetin,Eliminated,30.0,3,Eliminated Week 8
+22,8,Antonio Brown,Safe,27.0,3,Eliminated Week 9
+22,8,Paige VanZant,Safe,28.0,3,2nd Place
+22,8,Nyle DiMarco,Safe,29.0,3,1st Place
+22,8,Ginger Zee,Safe,30.0,3,3rd Place
+22,8,Wanya Morris,Safe,25.0,3,Eliminated Week 9
+22,9,Antonio Brown,Eliminated,27.5,3,Eliminated Week 9
+22,9,Paige VanZant,Safe,29.5,3,2nd Place
+22,9,Nyle DiMarco,Safe,28.5,3,1st Place
+22,9,Ginger Zee,Safe,28.0,3,3rd Place
+22,9,Wanya Morris,Eliminated,30.0,3,Eliminated Week 9
+22,10,Paige VanZant,Safe,29.666600000000003,3,2nd Place
+22,10,Nyle DiMarco,Safe,28.9998,3,1st Place
+22,10,Ginger Zee,Safe,28.333199999999998,3,3rd Place
+23,1,Jake T. Austin,Safe,22.0,4,Eliminated Week 2
+23,1,Maureen McCormick,Safe,22.0,4,Eliminated Week 7
+23,1,Marilu Henner,Safe,27.0,4,Eliminated Week 9
+23,1,Ryan Lochte,Safe,24.0,4,Eliminated Week 8
+23,1,Calvin Johnson Jr.,Safe,26.0,4,3rd Place
+23,1,Laurie Hernandez,Safe,31.0,4,1st Place
+23,1,Amber Rose,Safe,24.0,4,Eliminated Week 6
+23,1,Rick Perry,Safe,20.0,4,Eliminated Week 3
+23,1,James Hinchcliffe,Safe,31.0,4,2nd Place
+23,1,Babyface,Safe,26.0,4,Eliminated Week 4
+23,1,Vanilla Ice,Safe,25.0,4,Eliminated Week 4
+23,1,Jana Kramer,Safe,27.0,4,Eliminated Week 11
+23,1,Terra Jole,Safe,25.0,4,Eliminated Week 10
+23,2,Jake T. Austin,Eliminated,24.0,4,Eliminated Week 2
+23,2,Maureen McCormick,Safe,26.0,4,Eliminated Week 7
+23,2,Marilu Henner,Safe,27.0,4,Eliminated Week 9
+23,2,Ryan Lochte,Safe,24.0,4,Eliminated Week 8
+23,2,Calvin Johnson Jr.,Safe,28.0,4,3rd Place
+23,2,Laurie Hernandez,Safe,32.0,4,1st Place
+23,2,Amber Rose,Safe,24.0,4,Eliminated Week 6
+23,2,Rick Perry,Safe,22.0,4,Eliminated Week 3
+23,2,James Hinchcliffe,Safe,29.0,4,2nd Place
+23,2,Babyface,Safe,30.0,4,Eliminated Week 4
+23,2,Vanilla Ice,Safe,26.0,4,Eliminated Week 4
+23,2,Jana Kramer,Safe,29.0,4,Eliminated Week 11
+23,2,Terra Jole,Safe,31.0,4,Eliminated Week 10
+23,3,Maureen McCormick,Safe,28.0,4,Eliminated Week 7
+23,3,Marilu Henner,Safe,28.0,4,Eliminated Week 9
+23,3,Ryan Lochte,Safe,25.0,4,Eliminated Week 8
+23,3,Calvin Johnson Jr.,Safe,32.0,4,3rd Place
+23,3,Laurie Hernandez,Safe,31.0,4,1st Place
+23,3,Amber Rose,Safe,25.0,4,Eliminated Week 6
+23,3,Rick Perry,Eliminated,23.0,4,Eliminated Week 3
+23,3,James Hinchcliffe,Safe,29.0,4,2nd Place
+23,3,Babyface,Safe,25.0,4,Eliminated Week 4
+23,3,Vanilla Ice,Safe,23.0,4,Eliminated Week 4
+23,3,Jana Kramer,Safe,26.0,4,Eliminated Week 11
+23,3,Terra Jole,Safe,30.0,4,Eliminated Week 10
+23,4,Maureen McCormick,Safe,24.0,3,Eliminated Week 7
+23,4,Marilu Henner,Safe,21.0,3,Eliminated Week 9
+23,4,Ryan Lochte,Safe,22.0,3,Eliminated Week 8
+23,4,Calvin Johnson Jr.,Safe,23.0,3,3rd Place
+23,4,Laurie Hernandez,Safe,30.0,3,1st Place
+23,4,Amber Rose,Safe,24.0,3,Eliminated Week 6
+23,4,James Hinchcliffe,Safe,28.0,3,2nd Place
+23,4,Babyface,Eliminated,18.0,3,Eliminated Week 4
+23,4,Vanilla Ice,Eliminated,23.0,3,Eliminated Week 4
+23,4,Jana Kramer,Safe,23.0,3,Eliminated Week 11
+23,4,Terra Jole,Safe,25.0,3,Eliminated Week 10
+23,5,Maureen McCormick,Safe,24.0,3,Eliminated Week 7
+23,5,Marilu Henner,Safe,27.0,3,Eliminated Week 9
+23,5,Ryan Lochte,Safe,24.0,3,Eliminated Week 8
+23,5,Calvin Johnson Jr.,Safe,24.0,3,3rd Place
+23,5,Laurie Hernandez,Safe,25.0,3,1st Place
+23,5,Amber Rose,Safe,24.0,3,Eliminated Week 6
+23,5,James Hinchcliffe,Safe,29.0,3,2nd Place
+23,5,Jana Kramer,Safe,26.0,3,Eliminated Week 11
+23,5,Terra Jole,Safe,27.0,3,Eliminated Week 10
+23,6,Maureen McCormick,Safe,31.0,4,Eliminated Week 7
+23,6,Marilu Henner,Safe,34.0,4,Eliminated Week 9
+23,6,Ryan Lochte,Safe,30.0,4,Eliminated Week 8
+23,6,Calvin Johnson Jr.,Safe,37.0,4,3rd Place
+23,6,Laurie Hernandez,Safe,37.0,4,1st Place
+23,6,Amber Rose,Eliminated,28.0,4,Eliminated Week 6
+23,6,James Hinchcliffe,Safe,38.0,4,2nd Place
+23,6,Jana Kramer,Safe,40.0,4,Eliminated Week 11
+23,6,Terra Jole,Safe,30.0,4,Eliminated Week 10
+23,7,Maureen McCormick,Eliminated,33.0,4,Eliminated Week 7
+23,7,Marilu Henner,Safe,32.0,4,Eliminated Week 9
+23,7,Ryan Lochte,Safe,33.0,4,Eliminated Week 8
+23,7,Calvin Johnson Jr.,Safe,37.0,4,3rd Place
+23,7,Laurie Hernandez,Safe,34.5,4,1st Place
+23,7,James Hinchcliffe,Safe,37.0,4,2nd Place
+23,7,Jana Kramer,Safe,34.5,4,Eliminated Week 11
+23,7,Terra Jole,Safe,34.5,4,Eliminated Week 10
+23,8,Marilu Henner,Safe,23.0,3,Eliminated Week 9
+23,8,Ryan Lochte,Eliminated,26.0,3,Eliminated Week 8
+23,8,Calvin Johnson Jr.,Safe,30.0,3,3rd Place
+23,8,Laurie Hernandez,Safe,33.0,3,1st Place
+23,8,James Hinchcliffe,Safe,34.9998,3,2nd Place
+23,8,Jana Kramer,Safe,30.0,3,Eliminated Week 11
+23,8,Terra Jole,Safe,24.0,3,Eliminated Week 10
+23,9,Marilu Henner,Eliminated,36.0,4,Eliminated Week 9
+23,9,Calvin Johnson Jr.,Safe,37.0,4,3rd Place
+23,9,Laurie Hernandez,Safe,40.0,4,1st Place
+23,9,James Hinchcliffe,Safe,36.0,4,2nd Place
+23,9,Jana Kramer,Safe,40.0,4,Eliminated Week 11
+23,9,Terra Jole,Safe,38.0,4,Eliminated Week 10
+23,10,Calvin Johnson Jr.,Safe,28.0,3,3rd Place
+23,10,Laurie Hernandez,Safe,30.0,3,1st Place
+23,10,James Hinchcliffe,Safe,29.5,3,2nd Place
+23,10,Jana Kramer,Safe,29.0,3,Eliminated Week 11
+23,10,Terra Jole,Eliminated,30.0,3,Eliminated Week 10
+23,11,Calvin Johnson Jr.,Safe,38.3331,4,3rd Place
+23,11,Laurie Hernandez,Safe,39.333200000000005,4,1st Place
+23,11,James Hinchcliffe,Safe,38.9998,4,2nd Place
+23,11,Jana Kramer,Eliminated,35.5,4,Eliminated Week 11
+24,1,Charo,Safe,21.0,4,Eliminated Week 3
+24,1,Mr. T,Safe,20.0,4,Eliminated Week 4
+24,1,Heather Morris,Safe,28.0,4,Eliminated Week 6
+24,1,Nancy Kerrigan,Safe,28.0,4,Eliminated Week 7
+24,1,Bonner Bolton,Safe,22.0,4,Eliminated Week 8
+24,1,Simone Biles,Safe,32.0,4,Eliminated Week 9
+24,1,David Ross,Safe,28.0,4,2nd Place
+24,1,Rashad Jennings,Safe,31.0,4,1st Place
+24,1,Chris Kattan,Safe,17.0,4,Eliminated Week 2
+24,1,Erika Jayne,Safe,24.0,4,Eliminated Week 5
+24,1,Normani,Safe,27.0,4,3rd Place
+24,1,Nick Viall,Safe,24.0,4,Eliminated Week 7
+24,2,Charo,Safe,25.0,4,Eliminated Week 3
+24,2,Mr. T,Safe,22.0,4,Eliminated Week 4
+24,2,Heather Morris,Safe,30.0,4,Eliminated Week 6
+24,2,Nancy Kerrigan,Safe,28.0,4,Eliminated Week 7
+24,2,Bonner Bolton,Safe,28.0,4,Eliminated Week 8
+24,2,Simone Biles,Safe,29.0,4,Eliminated Week 9
+24,2,David Ross,Safe,27.0,4,2nd Place
+24,2,Rashad Jennings,Safe,32.0,4,1st Place
+24,2,Chris Kattan,Eliminated,22.0,4,Eliminated Week 2
+24,2,Erika Jayne,Safe,28.0,4,Eliminated Week 5
+24,2,Normani,Safe,32.0,4,3rd Place
+24,2,Nick Viall,Safe,25.0,4,Eliminated Week 7
+24,3,Charo,Eliminated,24.0,4,Eliminated Week 3
+24,3,Mr. T,Safe,24.0,4,Eliminated Week 4
+24,3,Heather Morris,Safe,33.0,4,Eliminated Week 6
+24,3,Nancy Kerrigan,Safe,33.0,4,Eliminated Week 7
+24,3,Bonner Bolton,Safe,24.0,4,Eliminated Week 8
+24,3,Simone Biles,Safe,32.0,4,Eliminated Week 9
+24,3,David Ross,Safe,31.0,4,2nd Place
+24,3,Rashad Jennings,Safe,28.0,4,1st Place
+24,3,Erika Jayne,Safe,26.0,4,Eliminated Week 5
+24,3,Normani,Safe,34.0,4,3rd Place
+24,3,Nick Viall,Safe,26.0,4,Eliminated Week 7
+24,4,Mr. T,Eliminated,28.0,4,Eliminated Week 4
+24,4,Heather Morris,Safe,35.0,4,Eliminated Week 6
+24,4,Nancy Kerrigan,Safe,33.0,4,Eliminated Week 7
+24,4,Bonner Bolton,Safe,32.0,4,Eliminated Week 8
+24,4,Simone Biles,Safe,36.0,4,Eliminated Week 9
+24,4,David Ross,Safe,31.0,4,2nd Place
+24,4,Rashad Jennings,Safe,39.0,4,1st Place
+24,4,Erika Jayne,Safe,30.0,4,Eliminated Week 5
+24,4,Normani,Safe,32.0,4,3rd Place
+24,4,Nick Viall,Safe,30.0,4,Eliminated Week 7
+24,5,Heather Morris,Safe,34.0,4,Eliminated Week 6
+24,5,Nancy Kerrigan,Safe,36.0,4,Eliminated Week 7
+24,5,Bonner Bolton,Safe,30.0,4,Eliminated Week 8
+24,5,Simone Biles,Safe,38.0,4,Eliminated Week 9
+24,5,David Ross,Safe,29.0,4,2nd Place
+24,5,Rashad Jennings,Safe,32.0,4,1st Place
+24,5,Erika Jayne,Eliminated,32.0,4,Eliminated Week 5
+24,5,Normani,Safe,39.0,4,3rd Place
+24,5,Nick Viall,Safe,34.0,4,Eliminated Week 7
+24,6,Heather Morris,Eliminated,37.0,4,Eliminated Week 6
+24,6,Nancy Kerrigan,Safe,33.5,4,Eliminated Week 7
+24,6,Bonner Bolton,Safe,31.5,4,Eliminated Week 8
+24,6,Simone Biles,Safe,34.5,4,Eliminated Week 9
+24,6,David Ross,Safe,31.0,4,2nd Place
+24,6,Rashad Jennings,Safe,35.0,4,1st Place
+24,6,Normani,Safe,36.0,4,3rd Place
+24,6,Nick Viall,Safe,30.5,4,Eliminated Week 7
+24,7,Nancy Kerrigan,Eliminated,36.0,4,Eliminated Week 7
+24,7,Bonner Bolton,Safe,31.0,4,Eliminated Week 8
+24,7,Simone Biles,Safe,39.0,4,Eliminated Week 9
+24,7,David Ross,Safe,32.0,4,2nd Place
+24,7,Rashad Jennings,Safe,39.0,4,1st Place
+24,7,Normani,Safe,42.0,4,3rd Place
+24,7,Nick Viall,Eliminated,34.0,4,Eliminated Week 7
+24,8,Bonner Bolton,Eliminated,29.0,4,Eliminated Week 8
+24,8,Simone Biles,Safe,36.0,4,Eliminated Week 9
+24,8,David Ross,Safe,32.5,4,2nd Place
+24,8,Rashad Jennings,Safe,37.5,4,1st Place
+24,8,Normani,Safe,39.5,4,3rd Place
+24,9,Simone Biles,Eliminated,40.0,4,Eliminated Week 9
+24,9,David Ross,Safe,35.0,4,2nd Place
+24,9,Rashad Jennings,Safe,38.5,4,1st Place
+24,9,Normani,Safe,38.0,4,3rd Place
+24,10,David Ross,Safe,36.3333,4,2nd Place
+24,10,Rashad Jennings,Safe,39.6666,4,1st Place
+24,10,Normani,Safe,39.333200000000005,4,3rd Place
+25,1,Sasha Pieterse,Safe,18.0,3,Eliminated Week 5
+25,1,Frankie Muniz,Safe,19.0,3,3rd Place
+25,1,Jordan Fisher,Safe,22.0,3,1st Place
+25,1,Derek Fisher,Safe,18.0,3,Eliminated Week 4
+25,1,Nikki Bella,Safe,20.0,3,Eliminated Week 7
+25,1,Terrell Owens,Safe,15.0,3,Eliminated Week 8
+25,1,Victoria Arlen,Safe,19.0,3,Eliminated Week 9
+25,1,Barbara Corcoran,Safe,14.0,3,Eliminated Week 2
+25,1,Lindsey Stirling,Safe,22.0,3,2nd Place
+25,1,Debbie Gibson,Safe,17.0,3,Eliminated Week 2
+25,1,Nick Lachey,Safe,18.0,3,Eliminated Week 6
+25,1,Drew Scott,Safe,16.0,3,Eliminated Week 10
+25,1,Vanessa Lachey,Safe,21.0,3,Eliminated Week 7
+25,2,Sasha Pieterse,Safe,22.5,3,Eliminated Week 5
+25,2,Frankie Muniz,Safe,24.0,3,3rd Place
+25,2,Jordan Fisher,Safe,24.0,3,1st Place
+25,2,Derek Fisher,Safe,19.0,3,Eliminated Week 4
+25,2,Nikki Bella,Safe,19.5,3,Eliminated Week 7
+25,2,Terrell Owens,Safe,19.5,3,Eliminated Week 8
+25,2,Victoria Arlen,Safe,22.0,3,Eliminated Week 9
+25,2,Barbara Corcoran,Eliminated,17.0,3,Eliminated Week 2
+25,2,Lindsey Stirling,Safe,22.5,3,2nd Place
+25,2,Debbie Gibson,Eliminated,20.5,3,Eliminated Week 2
+25,2,Nick Lachey,Safe,19.0,3,Eliminated Week 6
+25,2,Drew Scott,Safe,20.5,3,Eliminated Week 10
+25,2,Vanessa Lachey,Safe,23.5,3,Eliminated Week 7
+25,3,Sasha Pieterse,Safe,19.0,3,Eliminated Week 5
+25,3,Frankie Muniz,Safe,21.0,3,3rd Place
+25,3,Jordan Fisher,Safe,25.0,3,1st Place
+25,3,Derek Fisher,Safe,21.0,3,Eliminated Week 4
+25,3,Nikki Bella,Safe,21.0,3,Eliminated Week 7
+25,3,Terrell Owens,Safe,21.0,3,Eliminated Week 8
+25,3,Victoria Arlen,Safe,22.0,3,Eliminated Week 9
+25,3,Lindsey Stirling,Safe,27.0,3,2nd Place
+25,3,Nick Lachey,Safe,21.0,3,Eliminated Week 6
+25,3,Drew Scott,Safe,23.0,3,Eliminated Week 10
+25,3,Vanessa Lachey,Safe,23.0,3,Eliminated Week 7
+25,4,Sasha Pieterse,Safe,24.0,3,Eliminated Week 5
+25,4,Frankie Muniz,Safe,24.0,3,3rd Place
+25,4,Jordan Fisher,Safe,29.0,3,1st Place
+25,4,Derek Fisher,Eliminated,23.0,3,Eliminated Week 4
+25,4,Nikki Bella,Safe,24.0,3,Eliminated Week 7
+25,4,Terrell Owens,Safe,24.0,3,Eliminated Week 8
+25,4,Victoria Arlen,Safe,27.0,3,Eliminated Week 9
+25,4,Lindsey Stirling,Safe,26.0,3,2nd Place
+25,4,Nick Lachey,Safe,22.0,3,Eliminated Week 6
+25,4,Drew Scott,Safe,24.0,3,Eliminated Week 10
+25,4,Vanessa Lachey,Safe,24.0,3,Eliminated Week 7
+25,5,Sasha Pieterse,Eliminated,24.0,3,Eliminated Week 5
+25,5,Frankie Muniz,Safe,29.0,3,3rd Place
+25,5,Jordan Fisher,Safe,30.0,3,1st Place
+25,5,Nikki Bella,Safe,27.0,3,Eliminated Week 7
+25,5,Terrell Owens,Safe,25.0,3,Eliminated Week 8
+25,5,Victoria Arlen,Safe,27.0,3,Eliminated Week 9
+25,5,Lindsey Stirling,Safe,28.0,3,2nd Place
+25,5,Nick Lachey,Safe,22.0,3,Eliminated Week 6
+25,5,Drew Scott,Safe,25.0,3,Eliminated Week 10
+25,5,Vanessa Lachey,Safe,24.0,3,Eliminated Week 7
+25,6,Frankie Muniz,Safe,31.0,4,3rd Place
+25,6,Jordan Fisher,Safe,39.0,4,1st Place
+25,6,Nikki Bella,Safe,36.0,4,Eliminated Week 7
+25,6,Terrell Owens,Safe,37.0,4,Eliminated Week 8
+25,6,Victoria Arlen,Safe,31.0,4,Eliminated Week 9
+25,6,Lindsey Stirling,Safe,40.0,4,2nd Place
+25,6,Nick Lachey,Eliminated,26.0,4,Eliminated Week 6
+25,6,Drew Scott,Safe,30.0,4,Eliminated Week 10
+25,6,Vanessa Lachey,Safe,36.0,4,Eliminated Week 7
+25,7,Frankie Muniz,Safe,30.0,3,3rd Place
+25,7,Jordan Fisher,Safe,27.0,3,1st Place
+25,7,Nikki Bella,Eliminated,24.0,3,Eliminated Week 7
+25,7,Terrell Owens,Safe,24.5,3,Eliminated Week 8
+25,7,Victoria Arlen,Safe,28.5,3,Eliminated Week 9
+25,7,Lindsey Stirling,Safe,25.5,3,2nd Place
+25,7,Drew Scott,Safe,28.5,3,Eliminated Week 10
+25,7,Vanessa Lachey,Eliminated,27.0,3,Eliminated Week 7
+25,8,Frankie Muniz,Safe,26.5,3,3rd Place
+25,8,Jordan Fisher,Safe,30.0,3,1st Place
+25,8,Terrell Owens,Eliminated,25.5,3,Eliminated Week 8
+25,8,Victoria Arlen,Safe,24.0,3,Eliminated Week 9
+25,8,Lindsey Stirling,Safe,27.0,3,2nd Place
+25,8,Drew Scott,Safe,23.5,3,Eliminated Week 10
+25,9,Frankie Muniz,Safe,25.5,3,3rd Place
+25,9,Jordan Fisher,Safe,29.0,3,1st Place
+25,9,Victoria Arlen,Eliminated,28.0,3,Eliminated Week 9
+25,9,Lindsey Stirling,Safe,28.5,3,2nd Place
+25,9,Drew Scott,Safe,24.0,3,Eliminated Week 10
+25,10,Frankie Muniz,Safe,38.8887,4,3rd Place
+25,10,Jordan Fisher,Safe,40.0,4,1st Place
+25,10,Lindsey Stirling,Safe,40.0,4,2nd Place
+25,10,Drew Scott,Eliminated,37.5,4,Eliminated Week 10
+26,1,Jamie Anderson,Eliminated,19.0,3,Eliminated Week 1
+26,1,Johnny Damon,Eliminated,18.0,3,Eliminated Week 1
+26,1,Kareem Abdul-Jabbar,Safe,17.0,3,Eliminated Week 2
+26,1,Arike Ogunbowale,Safe,20.0,3,Eliminated Week 2
+26,1,Jennie Finch Daigle,Safe,21.0,3,Eliminated Week 3
+26,1,Chris Mazdzer,Safe,21.0,3,Eliminated Week 3
+26,1,Mirai Nagasu,Safe,23.0,3,Eliminated Week 3
+26,1,Tonya Harding,Safe,23.0,3,3rd Place
+26,1,Josh Norman,Safe,24.0,3,2nd Place
+26,1,Adam Rippon,Safe,24.0,3,1st Place
+26,2,Kareem Abdul-Jabbar,Eliminated,29.5,4,Eliminated Week 2
+26,2,Arike Ogunbowale,Eliminated,35.0,4,Eliminated Week 2
+26,2,Jennie Finch Daigle,Safe,31.5,4,Eliminated Week 3
+26,2,Chris Mazdzer,Safe,33.0,4,Eliminated Week 3
+26,2,Mirai Nagasu,Safe,37.0,4,Eliminated Week 3
+26,2,Tonya Harding,Safe,33.0,4,3rd Place
+26,2,Josh Norman,Safe,31.5,4,2nd Place
+26,2,Adam Rippon,Safe,37.0,4,1st Place
+26,3,Jennie Finch Daigle,Eliminated,29.0,4,Eliminated Week 3
+26,3,Chris Mazdzer,Eliminated,33.0,4,Eliminated Week 3
+26,3,Mirai Nagasu,Eliminated,35.0,4,Eliminated Week 3
+26,3,Tonya Harding,Safe,35.0,4,3rd Place
+26,3,Josh Norman,Safe,38.0,4,2nd Place
+26,3,Adam Rippon,Safe,41.0,4,1st Place
+26,4,Tonya Harding,Safe,28.0,3,3rd Place
+26,4,Josh Norman,Safe,28.5,3,2nd Place
+26,4,Adam Rippon,Safe,29.0,3,1st Place
+27,1,Juan Pablo Di Pace,Safe,22.0,3,Eliminated Week 8
+27,1,Evanna Lynch,Safe,18.0,3,3rd Place
+27,1,Nancy McKeon,Safe,19.5,3,Eliminated Week 3
+27,1,John Schneider,Safe,18.0,3,Eliminated Week 7
+27,1,Milo Manheim,Safe,20.0,3,2nd Place
+27,1,Danelle Umstead,Safe,18.0,3,Eliminated Week 2
+27,1,Mary Lou Retton,Safe,20.0,3,Eliminated Week 6
+27,1,DeMarcus Ware,Safe,23.0,3,Eliminated Week 7
+27,1,Nikki Glaser,Eliminated,17.5,3,Eliminated Week 1
+27,1,Bobby Bones,Safe,20.0,3,1st Place
+27,1,Tinashe,Safe,23.0,3,Eliminated Week 4
+27,1,Alexis Ren,Safe,22.0,3,4th Place
+27,1,Joe Amabile,Safe,14.0,3,Eliminated Week 8
+27,2,Juan Pablo Di Pace,Safe,26.0,3,Eliminated Week 8
+27,2,Evanna Lynch,Safe,24.0,3,3rd Place
+27,2,Nancy McKeon,Safe,20.5,3,Eliminated Week 3
+27,2,John Schneider,Safe,21.5,3,Eliminated Week 7
+27,2,Milo Manheim,Safe,26.0,3,2nd Place
+27,2,Danelle Umstead,Eliminated,18.5,3,Eliminated Week 2
+27,2,Mary Lou Retton,Safe,23.0,3,Eliminated Week 6
+27,2,DeMarcus Ware,Safe,23.5,3,Eliminated Week 7
+27,2,Bobby Bones,Safe,19.5,3,1st Place
+27,2,Tinashe,Safe,26.0,3,Eliminated Week 4
+27,2,Alexis Ren,Safe,24.5,3,4th Place
+27,2,Joe Amabile,Safe,17.5,3,Eliminated Week 8
+27,3,Juan Pablo Di Pace,Safe,30.0,3,Eliminated Week 8
+27,3,Evanna Lynch,Safe,27.0,3,3rd Place
+27,3,Nancy McKeon,Eliminated,22.0,3,Eliminated Week 3
+27,3,John Schneider,Safe,21.0,3,Eliminated Week 7
+27,3,Milo Manheim,Safe,27.0,3,2nd Place
+27,3,Mary Lou Retton,Safe,24.0,3,Eliminated Week 6
+27,3,DeMarcus Ware,Safe,26.0,3,Eliminated Week 7
+27,3,Bobby Bones,Safe,23.0,3,1st Place
+27,3,Tinashe,Safe,27.0,3,Eliminated Week 4
+27,3,Alexis Ren,Safe,26.0,3,4th Place
+27,3,Joe Amabile,Safe,18.0,3,Eliminated Week 8
+27,4,Juan Pablo Di Pace,Safe,24.0,3,Eliminated Week 8
+27,4,Evanna Lynch,Safe,24.0,3,3rd Place
+27,4,John Schneider,Safe,21.0,3,Eliminated Week 7
+27,4,Milo Manheim,Safe,29.0,3,2nd Place
+27,4,Mary Lou Retton,Safe,26.0,3,Eliminated Week 6
+27,4,DeMarcus Ware,Safe,22.0,3,Eliminated Week 7
+27,4,Bobby Bones,Safe,20.0,3,1st Place
+27,4,Tinashe,Eliminated,26.0,3,Eliminated Week 4
+27,4,Alexis Ren,Safe,25.0,3,4th Place
+27,4,Joe Amabile,Safe,15.0,3,Eliminated Week 8
+27,5,Juan Pablo Di Pace,Safe,29.0,3,Eliminated Week 8
+27,5,Evanna Lynch,Safe,24.0,3,3rd Place
+27,5,John Schneider,Safe,24.0,3,Eliminated Week 7
+27,5,Milo Manheim,Safe,27.0,3,2nd Place
+27,5,Mary Lou Retton,Safe,25.0,3,Eliminated Week 6
+27,5,DeMarcus Ware,Safe,26.0,3,Eliminated Week 7
+27,5,Bobby Bones,Safe,21.0,3,1st Place
+27,5,Alexis Ren,Safe,29.0,3,4th Place
+27,5,Joe Amabile,Safe,17.0,3,Eliminated Week 8
+27,6,Juan Pablo Di Pace,Safe,30.0,3,Eliminated Week 8
+27,6,Evanna Lynch,Safe,29.0,3,3rd Place
+27,6,John Schneider,Safe,19.0,3,Eliminated Week 7
+27,6,Milo Manheim,Safe,30.0,3,2nd Place
+27,6,Mary Lou Retton,Eliminated,24.0,3,Eliminated Week 6
+27,6,DeMarcus Ware,Safe,26.0,3,Eliminated Week 7
+27,6,Bobby Bones,Safe,22.0,3,1st Place
+27,6,Alexis Ren,Safe,27.0,3,4th Place
+27,6,Joe Amabile,Safe,22.0,3,Eliminated Week 8
+27,7,Juan Pablo Di Pace,Safe,28.0,3,Eliminated Week 8
+27,7,Evanna Lynch,Safe,29.5,3,3rd Place
+27,7,John Schneider,Eliminated,27.0,3,Eliminated Week 7
+27,7,Milo Manheim,Safe,29.0,3,2nd Place
+27,7,DeMarcus Ware,Eliminated,26.5,3,Eliminated Week 7
+27,7,Bobby Bones,Safe,26.5,3,1st Place
+27,7,Alexis Ren,Safe,27.5,3,4th Place
+27,7,Joe Amabile,Safe,23.5,3,Eliminated Week 8
+27,8,Juan Pablo Di Pace,Eliminated,30.0,3,Eliminated Week 8
+27,8,Evanna Lynch,Safe,29.0,3,3rd Place
+27,8,Milo Manheim,Safe,27.5,3,2nd Place
+27,8,Bobby Bones,Safe,22.5,3,1st Place
+27,8,Alexis Ren,Safe,29.0,3,4th Place
+27,8,Joe Amabile,Eliminated,23.0,3,Eliminated Week 8
+27,9,Evanna Lynch,Safe,30.0,3,3rd Place
+27,9,Milo Manheim,Safe,30.0,3,2nd Place
+27,9,Bobby Bones,Safe,27.0,3,1st Place
+27,9,Alexis Ren,Safe,28.5,3,4th Place
+28,1,Kate Flannery,Safe,15.0,3,Eliminated Week 8
+28,1,James Van Der Beek,Safe,21.0,3,Eliminated Week 10
+28,1,Kel Mitchell,Safe,16.0,3,2nd Place
+28,1,Ray Lewis,Safe,15.0,3,Withdrew
+28,1,Lamar Odom,Safe,11.0,3,Eliminated Week 4
+28,1,Sailor Brinkley-Cook,Safe,18.0,3,Eliminated Week 6
+28,1,Sean Spicer,Safe,12.0,3,Eliminated Week 9
+28,1,Mary Wilson,Safe,17.0,3,Eliminated Week 2
+28,1,Lauren Alaina,Safe,19.0,3,4th Place
+28,1,Ally Brooke,Safe,16.0,3,3rd Place
+28,1,Karamo Brown,Safe,17.0,3,Eliminated Week 7
+28,1,Hannah Brown,Safe,20.0,3,1st Place
+28,2,Kate Flannery,Safe,21.0,3,Eliminated Week 8
+28,2,James Van Der Beek,Safe,20.0,3,Eliminated Week 10
+28,2,Kel Mitchell,Safe,20.0,3,2nd Place
+28,2,Ray Lewis,Safe,15.0,3,Withdrew
+28,2,Lamar Odom,Safe,12.0,3,Eliminated Week 4
+28,2,Sailor Brinkley-Cook,Safe,18.0,3,Eliminated Week 6
+28,2,Sean Spicer,Safe,16.0,3,Eliminated Week 9
+28,2,Mary Wilson,Eliminated,15.0,3,Eliminated Week 2
+28,2,Lauren Alaina,Safe,19.0,3,4th Place
+28,2,Ally Brooke,Safe,20.0,3,3rd Place
+28,2,Karamo Brown,Safe,19.0,3,Eliminated Week 7
+28,2,Hannah Brown,Safe,24.0,3,1st Place
+28,3,Kate Flannery,Safe,24.0,3,Eliminated Week 8
+28,3,James Van Der Beek,Safe,23.0,3,Eliminated Week 10
+28,3,Kel Mitchell,Safe,20.0,3,2nd Place
+28,3,Lamar Odom,Safe,12.0,3,Eliminated Week 4
+28,3,Sailor Brinkley-Cook,Safe,23.0,3,Eliminated Week 6
+28,3,Sean Spicer,Safe,15.0,3,Eliminated Week 9
+28,3,Lauren Alaina,Safe,20.0,3,4th Place
+28,3,Ally Brooke,Safe,24.0,3,3rd Place
+28,3,Karamo Brown,Safe,16.0,3,Eliminated Week 7
+28,3,Hannah Brown,Safe,21.0,3,1st Place
+28,4,Kate Flannery,Safe,26.0,4,Eliminated Week 8
+28,4,James Van Der Beek,Safe,28.0,4,Eliminated Week 10
+28,4,Kel Mitchell,Safe,32.0,4,2nd Place
+28,4,Lamar Odom,Eliminated,20.0,4,Eliminated Week 4
+28,4,Sailor Brinkley-Cook,Safe,31.0,4,Eliminated Week 6
+28,4,Sean Spicer,Safe,21.0,4,Eliminated Week 9
+28,4,Lauren Alaina,Safe,32.0,4,4th Place
+28,4,Ally Brooke,Safe,32.0,4,3rd Place
+28,4,Karamo Brown,Safe,28.0,4,Eliminated Week 7
+28,4,Hannah Brown,Safe,32.0,4,1st Place
+28,5,Kate Flannery,Safe,24.0,3,Eliminated Week 8
+28,5,James Van Der Beek,Safe,26.0,3,Eliminated Week 10
+28,5,Kel Mitchell,Safe,26.0,3,2nd Place
+28,5,Sailor Brinkley-Cook,Safe,24.0,3,Eliminated Week 6
+28,5,Sean Spicer,Safe,19.0,3,Eliminated Week 9
+28,5,Lauren Alaina,Safe,23.0,3,4th Place
+28,5,Ally Brooke,Safe,27.0,3,3rd Place
+28,5,Karamo Brown,Safe,21.0,3,Eliminated Week 7
+28,5,Hannah Brown,Safe,25.0,3,1st Place
+28,6,Kate Flannery,Safe,27.0,3,Eliminated Week 8
+28,6,James Van Der Beek,Safe,27.0,3,Eliminated Week 10
+28,6,Kel Mitchell,Safe,26.0,3,2nd Place
+28,6,Sailor Brinkley-Cook,Eliminated,27.0,3,Eliminated Week 6
+28,6,Sean Spicer,Safe,21.0,3,Eliminated Week 9
+28,6,Lauren Alaina,Safe,26.0,3,4th Place
+28,6,Ally Brooke,Safe,25.0,3,3rd Place
+28,6,Karamo Brown,Safe,25.0,3,Eliminated Week 7
+28,6,Hannah Brown,Safe,24.0,3,1st Place
+28,7,Kate Flannery,Safe,24.0,3,Eliminated Week 8
+28,7,James Van Der Beek,Safe,27.0,3,Eliminated Week 10
+28,7,Kel Mitchell,Safe,25.5,3,2nd Place
+28,7,Sean Spicer,Safe,21.0,3,Eliminated Week 9
+28,7,Lauren Alaina,Safe,27.0,3,4th Place
+28,7,Ally Brooke,Safe,27.0,3,3rd Place
+28,7,Karamo Brown,Eliminated,24.5,3,Eliminated Week 7
+28,7,Hannah Brown,Safe,26.0,3,1st Place
+28,8,Kate Flannery,Eliminated,25.9998,3,Eliminated Week 8
+28,8,James Van Der Beek,Safe,31.9998,3,Eliminated Week 10
+28,8,Kel Mitchell,Safe,29.9998,3,2nd Place
+28,8,Sean Spicer,Safe,20.0,3,Eliminated Week 9
+28,8,Lauren Alaina,Safe,24.0,3,4th Place
+28,8,Ally Brooke,Safe,30.0,3,3rd Place
+28,8,Hannah Brown,Safe,30.9998,3,1st Place
+28,9,James Van Der Beek,Safe,36.0,4,Eliminated Week 10
+28,9,Kel Mitchell,Safe,37.0,4,2nd Place
+28,9,Sean Spicer,Eliminated,25.0,4,Eliminated Week 9
+28,9,Lauren Alaina,Safe,35.0,4,4th Place
+28,9,Ally Brooke,Safe,40.0,4,3rd Place
+28,9,Hannah Brown,Safe,35.5,4,1st Place
+28,10,James Van Der Beek,Eliminated,25.5,3,Eliminated Week 10
+28,10,Kel Mitchell,Safe,28.5,3,2nd Place
+28,10,Lauren Alaina,Safe,27.0,3,4th Place
+28,10,Ally Brooke,Safe,29.5,3,3rd Place
+28,10,Hannah Brown,Safe,27.0,3,1st Place
+28,11,Kel Mitchell,Safe,29.5,3,2nd Place
+28,11,Lauren Alaina,Safe,28.5,3,4th Place
+28,11,Ally Brooke,Safe,30.0,3,3rd Place
+28,11,Hannah Brown,Safe,29.0,3,1st Place
+29,1,Anne Heche,Safe,18.0,3,Eliminated Week 4
+29,1,Jesse Metcalfe,Safe,18.0,3,Eliminated Week 5
+29,1,Chrishell Stause,Safe,13.0,3,Eliminated Week 8
+29,1,Skai Jackson,Safe,21.0,3,Eliminated Week 10
+29,1,Justina Machado,Safe,21.0,3,4th Place
+29,1,Charles Oakley,Safe,12.0,3,Eliminated Week 2
+29,1,Veron Davis,Safe,17.0,3,Eliminated Week 6
+29,1,Johnny Weir,Safe,18.0,3,Eliminated Week 10
+29,1,Nev Schulman,Safe,20.0,3,2nd Place
+29,1,AJ McLean,Safe,18.0,3,Eliminated Week 9
+29,1,Nelly,Safe,16.0,3,3rd Place
+29,1,Kaitlyn Bristowe,Safe,20.0,3,1st Place
+29,1,Carole Baskin,Safe,11.0,3,Eliminated Week 3
+29,1,Monica Aldama,Safe,19.0,3,Eliminated Week 7
+29,1,Jeannie Mai,Safe,18.0,3,Withdrew
+29,2,Anne Heche,Safe,18.0,3,Eliminated Week 4
+29,2,Jesse Metcalfe,Safe,20.0,3,Eliminated Week 5
+29,2,Chrishell Stause,Safe,18.0,3,Eliminated Week 8
+29,2,Skai Jackson,Safe,15.0,3,Eliminated Week 10
+29,2,Justina Machado,Safe,21.0,3,4th Place
+29,2,Charles Oakley,Eliminated,15.0,3,Eliminated Week 2
+29,2,Veron Davis,Safe,18.0,3,Eliminated Week 6
+29,2,Johnny Weir,Safe,18.0,3,Eliminated Week 10
+29,2,Nev Schulman,Safe,21.0,3,2nd Place
+29,2,AJ McLean,Safe,19.0,3,Eliminated Week 9
+29,2,Nelly,Safe,18.0,3,3rd Place
+29,2,Kaitlyn Bristowe,Safe,22.0,3,1st Place
+29,2,Carole Baskin,Safe,16.0,3,Eliminated Week 3
+29,2,Monica Aldama,Safe,16.0,3,Eliminated Week 7
+29,2,Jeannie Mai,Safe,18.0,3,Withdrew
+29,3,Anne Heche,Safe,15.0,3,Eliminated Week 4
+29,3,Jesse Metcalfe,Safe,20.0,3,Eliminated Week 5
+29,3,Chrishell Stause,Safe,22.0,3,Eliminated Week 8
+29,3,Skai Jackson,Safe,18.0,3,Eliminated Week 10
+29,3,Justina Machado,Safe,19.0,3,4th Place
+29,3,Veron Davis,Safe,22.0,3,Eliminated Week 6
+29,3,Johnny Weir,Safe,24.0,3,Eliminated Week 10
+29,3,Nev Schulman,Safe,24.0,3,2nd Place
+29,3,AJ McLean,Safe,21.0,3,Eliminated Week 9
+29,3,Nelly,Safe,18.0,3,3rd Place
+29,3,Kaitlyn Bristowe,Safe,23.0,3,1st Place
+29,3,Carole Baskin,Eliminated,12.0,3,Eliminated Week 3
+29,3,Monica Aldama,Safe,21.0,3,Eliminated Week 7
+29,3,Jeannie Mai,Safe,22.0,3,Withdrew
+29,4,Anne Heche,Eliminated,21.0,3,Eliminated Week 4
+29,4,Jesse Metcalfe,Safe,21.0,3,Eliminated Week 5
+29,4,Chrishell Stause,Safe,22.0,3,Eliminated Week 8
+29,4,Skai Jackson,Safe,28.0,3,Eliminated Week 10
+29,4,Justina Machado,Safe,24.0,3,4th Place
+29,4,Veron Davis,Safe,22.0,3,Eliminated Week 6
+29,4,Johnny Weir,Safe,24.0,3,Eliminated Week 10
+29,4,Nev Schulman,Safe,24.0,3,2nd Place
+29,4,AJ McLean,Safe,24.0,3,Eliminated Week 9
+29,4,Nelly,Safe,21.0,3,3rd Place
+29,4,Kaitlyn Bristowe,Safe,25.0,3,1st Place
+29,4,Monica Aldama,Safe,24.0,3,Eliminated Week 7
+29,4,Jeannie Mai,Safe,21.0,3,Withdrew
+29,5,Jesse Metcalfe,Eliminated,19.0,3,Eliminated Week 5
+29,5,Chrishell Stause,Safe,19.0,3,Eliminated Week 8
+29,5,Skai Jackson,Safe,24.0,3,Eliminated Week 10
+29,5,Justina Machado,Safe,24.0,3,4th Place
+29,5,Veron Davis,Safe,21.0,3,Eliminated Week 6
+29,5,Johnny Weir,Safe,29.0,3,Eliminated Week 10
+29,5,Nev Schulman,Safe,26.0,3,2nd Place
+29,5,AJ McLean,Safe,24.0,3,Eliminated Week 9
+29,5,Nelly,Safe,24.0,3,3rd Place
+29,5,Kaitlyn Bristowe,Safe,27.0,3,1st Place
+29,5,Monica Aldama,Safe,26.0,3,Eliminated Week 7
+29,5,Jeannie Mai,Safe,24.0,3,Withdrew
+29,6,Chrishell Stause,Safe,24.0,3,Eliminated Week 8
+29,6,Skai Jackson,Safe,18.0,3,Eliminated Week 10
+29,6,Justina Machado,Safe,27.0,3,4th Place
+29,6,Veron Davis,Eliminated,21.0,3,Eliminated Week 6
+29,6,Johnny Weir,Safe,22.0,3,Eliminated Week 10
+29,6,Nev Schulman,Safe,26.0,3,2nd Place
+29,6,AJ McLean,Safe,27.0,3,Eliminated Week 9
+29,6,Nelly,Safe,24.0,3,3rd Place
+29,6,Kaitlyn Bristowe,Safe,27.0,3,1st Place
+29,6,Monica Aldama,Safe,27.0,3,Eliminated Week 7
+29,6,Jeannie Mai,Safe,25.0,3,Withdrew
+29,7,Chrishell Stause,Safe,26.0,3,Eliminated Week 8
+29,7,Skai Jackson,Safe,27.0,3,Eliminated Week 10
+29,7,Justina Machado,Safe,26.0,3,4th Place
+29,7,Johnny Weir,Safe,27.0,3,Eliminated Week 10
+29,7,Nev Schulman,Safe,30.0,3,2nd Place
+29,7,AJ McLean,Safe,26.0,3,Eliminated Week 9
+29,7,Nelly,Safe,27.0,3,3rd Place
+29,7,Kaitlyn Bristowe,Safe,24.0,3,1st Place
+29,7,Monica Aldama,Eliminated,22.0,3,Eliminated Week 7
+29,7,Jeannie Mai,Safe,25.0,3,Withdrew
+29,8,Chrishell Stause,Eliminated,27.0,3,Eliminated Week 8
+29,8,Skai Jackson,Safe,26.9998,3,Eliminated Week 10
+29,8,Justina Machado,Safe,28.9998,3,4th Place
+29,8,Johnny Weir,Safe,30.0,3,Eliminated Week 10
+29,8,Nev Schulman,Safe,30.0,3,2nd Place
+29,8,AJ McLean,Safe,27.0,3,Eliminated Week 9
+29,8,Nelly,Safe,24.0,3,3rd Place
+29,8,Kaitlyn Bristowe,Safe,28.0,3,1st Place
+29,9,Skai Jackson,Safe,28.9998,3,Eliminated Week 10
+29,9,Justina Machado,Safe,25.9998,3,4th Place
+29,9,Johnny Weir,Safe,30.0,3,Eliminated Week 10
+29,9,Nev Schulman,Safe,28.9998,3,2nd Place
+29,9,AJ McLean,Eliminated,24.9998,3,Eliminated Week 9
+29,9,Nelly,Safe,24.0,3,3rd Place
+29,9,Kaitlyn Bristowe,Safe,30.0,3,1st Place
+29,10,Skai Jackson,Eliminated,28.5,3,Eliminated Week 10
+29,10,Justina Machado,Safe,29.0,3,4th Place
+29,10,Johnny Weir,Eliminated,28.5,3,Eliminated Week 10
+29,10,Nev Schulman,Safe,30.0,3,2nd Place
+29,10,Nelly,Safe,28.0,3,3rd Place
+29,10,Kaitlyn Bristowe,Safe,30.0,3,1st Place
+29,11,Justina Machado,Safe,30.0,3,4th Place
+29,11,Nev Schulman,Safe,30.0,3,2nd Place
+29,11,Nelly,Safe,28.5,3,3rd Place
+29,11,Kaitlyn Bristowe,Safe,30.0,3,1st Place
+30,1,Martin Kove,Safe,13.0,4,Eliminated Week 2
+30,1,Brian Austin Green,Safe,24.0,4,Eliminated Week 4
+30,1,Melora Hardin,Safe,26.0,4,Eliminated Week 9
+30,1,Matt James,Safe,24.0,4,Eliminated Week 4
+30,1,"Mike ""The Miz"" Mizanin",Safe,24.0,4,Eliminated Week 7
+30,1,Suni Lee,Safe,28.0,4,Eliminated Week 9
+30,1,Iman Shumpert,Safe,21.0,4,1st Place
+30,1,Cody Rigsby,Safe,24.0,4,3rd Place
+30,1,Melanie C,Safe,27.0,4,Eliminated Week 5
+30,1,Jimmie Allen,Safe,22.0,4,Eliminated Week 8
+30,1,Olivia Jade,Safe,25.0,4,Eliminated Week 8
+30,1,JoJo Siwa,Safe,29.0,4,2nd Place
+30,1,Christine Chiu,Safe,25.0,4,Eliminated Week 3
+30,1,Kenya Moore,Safe,26.0,4,Eliminated Week 6
+30,1,Amanda Kloots,Safe,28.0,4,4th Place
+30,2,Martin Kove,Eliminated,15.0,4,Eliminated Week 2
+30,2,Brian Austin Green,Safe,23.0,4,Eliminated Week 4
+30,2,Melora Hardin,Safe,27.0,4,Eliminated Week 9
+30,2,Matt James,Safe,22.0,4,Eliminated Week 4
+30,2,"Mike ""The Miz"" Mizanin",Safe,26.0,4,Eliminated Week 7
+30,2,Suni Lee,Safe,28.0,4,Eliminated Week 9
+30,2,Iman Shumpert,Safe,25.0,4,1st Place
+30,2,Cody Rigsby,Safe,24.0,4,3rd Place
+30,2,Melanie C,Safe,30.0,4,Eliminated Week 5
+30,2,Jimmie Allen,Safe,27.0,4,Eliminated Week 8
+30,2,Olivia Jade,Safe,27.0,4,Eliminated Week 8
+30,2,JoJo Siwa,Safe,31.0,4,2nd Place
+30,2,Christine Chiu,Safe,24.0,4,Eliminated Week 3
+30,2,Kenya Moore,Safe,24.0,4,Eliminated Week 6
+30,2,Amanda Kloots,Safe,32.0,4,4th Place
+30,3,Brian Austin Green,Safe,19.0,3,Eliminated Week 4
+30,3,Melora Hardin,Safe,23.0,3,Eliminated Week 9
+30,3,Matt James,Safe,20.0,3,Eliminated Week 4
+30,3,"Mike ""The Miz"" Mizanin",Safe,22.0,3,Eliminated Week 7
+30,3,Suni Lee,Safe,21.0,3,Eliminated Week 9
+30,3,Iman Shumpert,Safe,19.0,3,1st Place
+30,3,Cody Rigsby,Safe,18.0,3,3rd Place
+30,3,Melanie C,Safe,22.0,3,Eliminated Week 5
+30,3,Jimmie Allen,Safe,20.0,3,Eliminated Week 8
+30,3,Olivia Jade,Safe,24.0,3,Eliminated Week 8
+30,3,JoJo Siwa,Safe,24.0,3,2nd Place
+30,3,Christine Chiu,Eliminated,21.0,3,Eliminated Week 3
+30,3,Kenya Moore,Safe,21.0,3,Eliminated Week 6
+30,3,Amanda Kloots,Safe,24.0,3,4th Place
+30,4,Brian Austin Green,Eliminated,26.0,4,Eliminated Week 4
+30,4,Melora Hardin,Safe,36.5,4,Eliminated Week 9
+30,4,Matt James,Eliminated,28.5,4,Eliminated Week 4
+30,4,"Mike ""The Miz"" Mizanin",Safe,32.5,4,Eliminated Week 7
+30,4,Suni Lee,Safe,34.0,4,Eliminated Week 9
+30,4,Iman Shumpert,Safe,31.5,4,1st Place
+30,4,Cody Rigsby,Safe,29.0,4,3rd Place
+30,4,Melanie C,Safe,33.0,4,Eliminated Week 5
+30,4,Jimmie Allen,Safe,32.5,4,Eliminated Week 8
+30,4,Olivia Jade,Safe,35.0,4,Eliminated Week 8
+30,4,JoJo Siwa,Safe,35.0,4,2nd Place
+30,4,Kenya Moore,Safe,29.5,4,Eliminated Week 6
+30,4,Amanda Kloots,Safe,34.0,4,4th Place
+30,5,Melora Hardin,Safe,36.0,4,Eliminated Week 9
+30,5,"Mike ""The Miz"" Mizanin",Safe,32.0,4,Eliminated Week 7
+30,5,Suni Lee,Safe,36.0,4,Eliminated Week 9
+30,5,Iman Shumpert,Safe,28.0,4,1st Place
+30,5,Cody Rigsby,Safe,32.0,4,3rd Place
+30,5,Melanie C,Eliminated,36.0,4,Eliminated Week 5
+30,5,Jimmie Allen,Safe,34.0,4,Eliminated Week 8
+30,5,Olivia Jade,Safe,36.0,4,Eliminated Week 8
+30,5,JoJo Siwa,Safe,40.0,4,2nd Place
+30,5,Kenya Moore,Safe,36.0,4,Eliminated Week 6
+30,5,Amanda Kloots,Safe,39.0,4,4th Place
+30,6,Melora Hardin,Safe,34.0,4,Eliminated Week 9
+30,6,"Mike ""The Miz"" Mizanin",Safe,34.0,4,Eliminated Week 7
+30,6,Suni Lee,Safe,36.0,4,Eliminated Week 9
+30,6,Iman Shumpert,Safe,40.0,4,1st Place
+30,6,Cody Rigsby,Safe,36.0,4,3rd Place
+30,6,Jimmie Allen,Safe,38.0,4,Eliminated Week 8
+30,6,Olivia Jade,Safe,36.0,4,Eliminated Week 8
+30,6,JoJo Siwa,Safe,40.0,4,2nd Place
+30,6,Kenya Moore,Eliminated,32.0,4,Eliminated Week 6
+30,6,Amanda Kloots,Safe,38.0,4,4th Place
+30,7,Melora Hardin,Safe,38.0,4,Eliminated Week 9
+30,7,"Mike ""The Miz"" Mizanin",Eliminated,32.0,4,Eliminated Week 7
+30,7,Suni Lee,Safe,34.0,4,Eliminated Week 9
+30,7,Iman Shumpert,Safe,34.0,4,1st Place
+30,7,Cody Rigsby,Safe,36.0,4,3rd Place
+30,7,Jimmie Allen,Safe,38.0,4,Eliminated Week 8
+30,7,Olivia Jade,Safe,42.0,4,Eliminated Week 8
+30,7,JoJo Siwa,Safe,39.0,4,2nd Place
+30,7,Amanda Kloots,Safe,34.0,4,4th Place
+30,8,Melora Hardin,Safe,42.0,4,Eliminated Week 9
+30,8,Suni Lee,Safe,42.0,4,Eliminated Week 9
+30,8,Iman Shumpert,Safe,35.0,4,1st Place
+30,8,Cody Rigsby,Safe,38.0,4,3rd Place
+30,8,Jimmie Allen,Eliminated,32.0,4,Eliminated Week 8
+30,8,Olivia Jade,Eliminated,36.0,4,Eliminated Week 8
+30,8,JoJo Siwa,Safe,41.0,4,2nd Place
+30,8,Amanda Kloots,Safe,42.0,4,4th Place
+30,9,Melora Hardin,Eliminated,36.0,4,Eliminated Week 9
+30,9,Suni Lee,Eliminated,37.5,4,Eliminated Week 9
+30,9,Iman Shumpert,Safe,37.5,4,1st Place
+30,9,Cody Rigsby,Safe,35.5,4,3rd Place
+30,9,JoJo Siwa,Safe,40.0,4,2nd Place
+30,9,Amanda Kloots,Safe,39.5,4,4th Place
+30,10,Iman Shumpert,Safe,40.0,4,1st Place
+30,10,Cody Rigsby,Safe,38.0,4,3rd Place
+30,10,JoJo Siwa,Safe,40.0,4,2nd Place
+30,10,Amanda Kloots,Safe,39.0,4,4th Place
+31,1,Jason Lewis,Eliminated,18.0,4,Eliminated Week 1
+31,1,Cheryl Ladd,Safe,21.0,4,Eliminated Week 3
+31,1,Selma Blair,Safe,28.0,4,Withdrew
+31,1,Joseph Baena,Safe,23.0,4,Eliminated Week 5
+31,1,Trevor Donovan,Safe,21.0,4,Eliminated Week 9
+31,1,Daniel Durant,Safe,27.0,4,Eliminated Week 9
+31,1,Wayne Brady,Safe,29.0,4,3rd Place
+31,1,Sam Champion,Safe,20.0,4,Eliminated Week 4
+31,1,Jessie James Decker,Safe,20.0,4,Eliminated Week 6
+31,1,Jordin Sparks,Safe,26.0,4,Eliminated Week 7
+31,1,Heidi D'Amelio,Safe,24.0,4,Eliminated Week 8
+31,1,Charli D'Amelio,Safe,32.0,4,1st Place
+31,1,Teresa Giudice,Safe,20.0,4,Eliminated Week 2
+31,1,Vinny Guadagnino,Safe,17.0,4,Eliminated Week 8
+31,1,Shangela,Safe,28.0,4,4th Place
+31,1,Gabby Windey,Safe,28.0,4,2nd Place
+31,2,Cheryl Ladd,Safe,21.0,4,Eliminated Week 3
+31,2,Selma Blair,Safe,28.0,4,Withdrew
+31,2,Joseph Baena,Safe,24.0,4,Eliminated Week 5
+31,2,Trevor Donovan,Safe,30.0,4,Eliminated Week 9
+31,2,Daniel Durant,Safe,29.0,4,Eliminated Week 9
+31,2,Wayne Brady,Safe,32.0,4,3rd Place
+31,2,Sam Champion,Safe,26.0,4,Eliminated Week 4
+31,2,Jessie James Decker,Safe,25.0,4,Eliminated Week 6
+31,2,Jordin Sparks,Safe,27.0,4,Eliminated Week 7
+31,2,Heidi D'Amelio,Safe,28.0,4,Eliminated Week 8
+31,2,Charli D'Amelio,Safe,32.0,4,1st Place
+31,2,Teresa Giudice,Eliminated,23.0,4,Eliminated Week 2
+31,2,Vinny Guadagnino,Safe,27.0,4,Eliminated Week 8
+31,2,Shangela,Safe,28.0,4,4th Place
+31,2,Gabby Windey,Safe,32.0,4,2nd Place
+31,3,Cheryl Ladd,Eliminated,24.0,4,Eliminated Week 3
+31,3,Selma Blair,Safe,28.0,4,Withdrew
+31,3,Joseph Baena,Safe,29.0,4,Eliminated Week 5
+31,3,Trevor Donovan,Safe,27.0,4,Eliminated Week 9
+31,3,Daniel Durant,Safe,31.0,4,Eliminated Week 9
+31,3,Wayne Brady,Safe,33.0,4,3rd Place
+31,3,Sam Champion,Safe,25.0,4,Eliminated Week 4
+31,3,Jessie James Decker,Safe,26.0,4,Eliminated Week 6
+31,3,Jordin Sparks,Safe,29.0,4,Eliminated Week 7
+31,3,Heidi D'Amelio,Safe,32.0,4,Eliminated Week 8
+31,3,Charli D'Amelio,Safe,33.0,4,1st Place
+31,3,Vinny Guadagnino,Safe,23.0,4,Eliminated Week 8
+31,3,Shangela,Safe,30.0,4,4th Place
+31,3,Gabby Windey,Safe,33.0,4,2nd Place
+31,4,Selma Blair,Safe,32.0,4,Withdrew
+31,4,Joseph Baena,Safe,28.0,4,Eliminated Week 5
+31,4,Trevor Donovan,Safe,28.0,4,Eliminated Week 9
+31,4,Daniel Durant,Safe,29.0,4,Eliminated Week 9
+31,4,Wayne Brady,Safe,36.0,4,3rd Place
+31,4,Sam Champion,Eliminated,25.0,4,Eliminated Week 4
+31,4,Jessie James Decker,Safe,31.0,4,Eliminated Week 6
+31,4,Jordin Sparks,Safe,34.0,4,Eliminated Week 7
+31,4,Heidi D'Amelio,Safe,34.0,4,Eliminated Week 8
+31,4,Charli D'Amelio,Safe,36.0,4,1st Place
+31,4,Vinny Guadagnino,Safe,29.0,4,Eliminated Week 8
+31,4,Shangela,Safe,32.0,4,4th Place
+31,4,Gabby Windey,Safe,36.0,4,2nd Place
+31,5,Selma Blair,Safe,40.0,4,Withdrew
+31,5,Joseph Baena,Eliminated,35.0,4,Eliminated Week 5
+31,5,Trevor Donovan,Safe,36.0,4,Eliminated Week 9
+31,5,Daniel Durant,Safe,33.5,4,Eliminated Week 9
+31,5,Wayne Brady,Safe,41.0,4,3rd Place
+31,5,Jessie James Decker,Safe,36.0,4,Eliminated Week 6
+31,5,Jordin Sparks,Safe,35.5,4,Eliminated Week 7
+31,5,Heidi D'Amelio,Safe,39.0,4,Eliminated Week 8
+31,5,Charli D'Amelio,Safe,42.0,4,1st Place
+31,5,Vinny Guadagnino,Safe,31.0,4,Eliminated Week 8
+31,5,Shangela,Safe,38.5,4,4th Place
+31,5,Gabby Windey,Safe,41.0,4,2nd Place
+31,6,Trevor Donovan,Safe,34.0,4,Eliminated Week 9
+31,6,Daniel Durant,Safe,34.0,4,Eliminated Week 9
+31,6,Wayne Brady,Safe,34.0,4,3rd Place
+31,6,Jessie James Decker,Eliminated,32.0,4,Eliminated Week 6
+31,6,Jordin Sparks,Safe,34.0,4,Eliminated Week 7
+31,6,Heidi D'Amelio,Safe,36.0,4,Eliminated Week 8
+31,6,Charli D'Amelio,Safe,40.0,4,1st Place
+31,6,Vinny Guadagnino,Safe,28.0,4,Eliminated Week 8
+31,6,Shangela,Safe,36.0,4,4th Place
+31,6,Gabby Windey,Safe,37.0,4,2nd Place
+31,7,Trevor Donovan,Safe,39.0,4,Eliminated Week 9
+31,7,Daniel Durant,Safe,36.5,4,Eliminated Week 9
+31,7,Wayne Brady,Safe,38.0,4,3rd Place
+31,7,Jordin Sparks,Eliminated,34.5,4,Eliminated Week 7
+31,7,Heidi D'Amelio,Safe,35.0,4,Eliminated Week 8
+31,7,Charli D'Amelio,Safe,39.0,4,1st Place
+31,7,Vinny Guadagnino,Safe,31.5,4,Eliminated Week 8
+31,7,Shangela,Safe,36.5,4,4th Place
+31,7,Gabby Windey,Safe,35.5,4,2nd Place
+31,8,Trevor Donovan,Safe,39.0,4,Eliminated Week 9
+31,8,Daniel Durant,Safe,39.0,4,Eliminated Week 9
+31,8,Wayne Brady,Safe,45.0,4,3rd Place
+31,8,Heidi D'Amelio,Eliminated,35.0,4,Eliminated Week 8
+31,8,Charli D'Amelio,Safe,45.0,4,1st Place
+31,8,Vinny Guadagnino,Eliminated,29.0,4,Eliminated Week 8
+31,8,Shangela,Safe,42.0,4,4th Place
+31,8,Gabby Windey,Safe,40.0,4,2nd Place
+31,9,Trevor Donovan,Eliminated,32.5,4,Eliminated Week 9
+31,9,Daniel Durant,Eliminated,34.5,4,Eliminated Week 9
+31,9,Wayne Brady,Safe,36.5,4,3rd Place
+31,9,Charli D'Amelio,Safe,40.0,4,1st Place
+31,9,Shangela,Safe,36.5,4,4th Place
+31,9,Gabby Windey,Safe,40.0,4,2nd Place
+31,10,Wayne Brady,Safe,38.0,4,3rd Place
+31,10,Charli D'Amelio,Safe,40.0,4,1st Place
+31,10,Shangela,Safe,38.0,4,4th Place
+31,10,Gabby Windey,Safe,40.0,4,2nd Place
+32,1,Jamie Lynn Spears,Safe,15.0,3,Eliminated Week 2
+32,1,Mira Sorvino,Safe,17.0,3,Eliminated Week 5
+32,1,Barry Williams,Safe,16.0,3,Eliminated Week 8
+32,1,Alyson Hannigan,Safe,13.0,3,5th Place
+32,1,Xochitl Gomez,Safe,18.0,3,1st Place
+32,1,Adrian Peterson,Safe,18.0,3,Eliminated Week 4
+32,1,Matt Walsh,Eliminated,12.0,3,Eliminated Week 1
+32,1,Tyson Beckford,Safe,12.0,3,Eliminated Week 3
+32,1,Jason Mraz,Safe,21.0,3,2nd Place
+32,1,Lele Pons,Safe,19.0,3,Eliminated Week 7
+32,1,Harry Jowsey,Safe,12.0,3,Eliminated Week 9
+32,1,Mauricio Umansky,Safe,15.0,3,Eliminated Week 6
+32,1,Charity Lawson,Safe,22.0,3,4th Place
+32,1,Ariana Madix,Safe,21.0,3,3rd Place
+32,2,Jamie Lynn Spears,Eliminated,16.0,3,Eliminated Week 2
+32,2,Mira Sorvino,Safe,18.0,3,Eliminated Week 5
+32,2,Barry Williams,Safe,15.0,3,Eliminated Week 8
+32,2,Alyson Hannigan,Safe,19.0,3,5th Place
+32,2,Xochitl Gomez,Safe,24.0,3,1st Place
+32,2,Adrian Peterson,Safe,15.0,3,Eliminated Week 4
+32,2,Tyson Beckford,Safe,18.0,3,Eliminated Week 3
+32,2,Jason Mraz,Safe,24.0,3,2nd Place
+32,2,Lele Pons,Safe,21.0,3,Eliminated Week 7
+32,2,Harry Jowsey,Safe,15.0,3,Eliminated Week 9
+32,2,Mauricio Umansky,Safe,12.0,3,Eliminated Week 6
+32,2,Charity Lawson,Safe,21.0,3,4th Place
+32,2,Ariana Madix,Safe,20.0,3,3rd Place
+32,3,Mira Sorvino,Safe,26.0,4,Eliminated Week 5
+32,3,Barry Williams,Safe,25.0,4,Eliminated Week 8
+32,3,Alyson Hannigan,Safe,24.0,4,5th Place
+32,3,Xochitl Gomez,Safe,32.0,4,1st Place
+32,3,Adrian Peterson,Safe,22.0,4,Eliminated Week 4
+32,3,Tyson Beckford,Eliminated,20.0,4,Eliminated Week 3
+32,3,Jason Mraz,Safe,34.0,4,2nd Place
+32,3,Lele Pons,Safe,27.0,4,Eliminated Week 7
+32,3,Harry Jowsey,Safe,24.0,4,Eliminated Week 9
+32,3,Mauricio Umansky,Safe,23.0,4,Eliminated Week 6
+32,3,Charity Lawson,Safe,32.0,4,4th Place
+32,3,Ariana Madix,Safe,34.0,4,3rd Place
+32,4,Mira Sorvino,Safe,21.0,3,Eliminated Week 5
+32,4,Barry Williams,Safe,18.0,3,Eliminated Week 8
+32,4,Alyson Hannigan,Safe,18.0,3,5th Place
+32,4,Xochitl Gomez,Safe,27.0,3,1st Place
+32,4,Adrian Peterson,Eliminated,21.0,3,Eliminated Week 4
+32,4,Jason Mraz,Safe,24.0,3,2nd Place
+32,4,Lele Pons,Safe,22.0,3,Eliminated Week 7
+32,4,Harry Jowsey,Safe,21.0,3,Eliminated Week 9
+32,4,Mauricio Umansky,Safe,19.0,3,Eliminated Week 6
+32,4,Charity Lawson,Safe,24.0,3,4th Place
+32,4,Ariana Madix,Safe,25.0,3,3rd Place
+32,5,Mira Sorvino,Eliminated,22.0,3,Eliminated Week 5
+32,5,Barry Williams,Safe,24.0,3,Eliminated Week 8
+32,5,Alyson Hannigan,Safe,21.0,3,5th Place
+32,5,Xochitl Gomez,Safe,28.0,3,1st Place
+32,5,Jason Mraz,Safe,27.0,3,2nd Place
+32,5,Lele Pons,Safe,24.0,3,Eliminated Week 7
+32,5,Harry Jowsey,Safe,18.0,3,Eliminated Week 9
+32,5,Mauricio Umansky,Safe,24.0,3,Eliminated Week 6
+32,5,Charity Lawson,Safe,28.0,3,4th Place
+32,5,Ariana Madix,Safe,24.0,3,3rd Place
+32,6,Barry Williams,Safe,32.0,4,Eliminated Week 8
+32,6,Alyson Hannigan,Safe,31.0,4,5th Place
+32,6,Xochitl Gomez,Safe,42.0,4,1st Place
+32,6,Jason Mraz,Safe,39.0,4,2nd Place
+32,6,Lele Pons,Safe,37.0,4,Eliminated Week 7
+32,6,Harry Jowsey,Safe,29.0,4,Eliminated Week 9
+32,6,Mauricio Umansky,Eliminated,33.0,4,Eliminated Week 6
+32,6,Charity Lawson,Safe,38.0,4,4th Place
+32,6,Ariana Madix,Safe,41.0,4,3rd Place
+32,7,Barry Williams,Safe,32.5,4,Eliminated Week 8
+32,7,Alyson Hannigan,Safe,35.0,4,5th Place
+32,7,Xochitl Gomez,Safe,37.0,4,1st Place
+32,7,Jason Mraz,Safe,36.0,4,2nd Place
+32,7,Lele Pons,Eliminated,36.5,4,Eliminated Week 7
+32,7,Harry Jowsey,Safe,32.0,4,Eliminated Week 9
+32,7,Charity Lawson,Safe,36.0,4,4th Place
+32,7,Ariana Madix,Safe,37.0,4,3rd Place
+32,8,Barry Williams,Eliminated,35.0,4,Eliminated Week 8
+32,8,Alyson Hannigan,Safe,36.0,4,5th Place
+32,8,Xochitl Gomez,Safe,40.0,4,1st Place
+32,8,Jason Mraz,Safe,33.0,4,2nd Place
+32,8,Harry Jowsey,Safe,28.0,4,Eliminated Week 9
+32,8,Charity Lawson,Safe,39.0,4,4th Place
+32,8,Ariana Madix,Safe,42.0,4,3rd Place
+32,9,Alyson Hannigan,Safe,32.0,4,5th Place
+32,9,Xochitl Gomez,Safe,41.0,4,1st Place
+32,9,Jason Mraz,Safe,43.0,4,2nd Place
+32,9,Harry Jowsey,Eliminated,30.0,4,Eliminated Week 9
+32,9,Charity Lawson,Safe,38.0,4,4th Place
+32,9,Ariana Madix,Safe,37.0,4,3rd Place
+32,10,Alyson Hannigan,Safe,25.5,3,5th Place
+32,10,Xochitl Gomez,Safe,30.0,3,1st Place
+32,10,Jason Mraz,Safe,28.5,3,2nd Place
+32,10,Charity Lawson,Safe,29.5,3,4th Place
+32,10,Ariana Madix,Safe,29.0,3,3rd Place
+32,11,Alyson Hannigan,Safe,26.5,3,5th Place
+32,11,Xochitl Gomez,Safe,30.0,3,1st Place
+32,11,Jason Mraz,Safe,30.0,3,2nd Place
+32,11,Charity Lawson,Safe,29.5,3,4th Place
+32,11,Ariana Madix,Safe,29.5,3,3rd Place
+33,1,Tori Spelling,Safe,17.0,3,Eliminated Week 2
+33,1,Eric Roberts,Safe,15.0,3,Eliminated Week 3
+33,1,Reginald VelJohnson,Safe,16.0,3,Eliminated Week 3
+33,1,Chandler Kinney,Safe,23.0,3,3rd Place
+33,1,Dwight Howard ,Safe,22.0,3,Eliminated Week 7
+33,1,Danny Amendola,Safe,20.0,3,5th Place
+33,1,Stephen Nedoroscik,Safe,21.0,3,4th Place
+33,1,Ilona Maher,Safe,18.0,3,2nd Place
+33,1,Anna Delvey,Safe,18.0,3,Eliminated Week 2
+33,1,Brooks Nader,Safe,18.0,3,Eliminated Week 4
+33,1,Phaedra Parks,Safe,19.0,3,Eliminated Week 5
+33,1,Jenn Tran,Safe,19.0,3,Eliminated Week 6
+33,1,Joey Graziadei,Safe,21.0,3,1st Place
+33,2,Tori Spelling,Eliminated,19.0,3,Eliminated Week 2
+33,2,Eric Roberts,Safe,15.0,3,Eliminated Week 3
+33,2,Reginald VelJohnson,Safe,15.0,3,Eliminated Week 3
+33,2,Chandler Kinney,Safe,24.0,3,3rd Place
+33,2,Dwight Howard ,Safe,22.0,3,Eliminated Week 7
+33,2,Danny Amendola,Safe,21.0,3,5th Place
+33,2,Stephen Nedoroscik,Safe,22.0,3,4th Place
+33,2,Ilona Maher,Safe,21.0,3,2nd Place
+33,2,Anna Delvey,Eliminated,17.0,3,Eliminated Week 2
+33,2,Brooks Nader,Safe,20.0,3,Eliminated Week 4
+33,2,Phaedra Parks,Safe,21.0,3,Eliminated Week 5
+33,2,Jenn Tran,Safe,19.0,3,Eliminated Week 6
+33,2,Joey Graziadei,Safe,22.0,3,1st Place
+33,3,Eric Roberts,Eliminated,23.0,4,Eliminated Week 3
+33,3,Reginald VelJohnson,Eliminated,21.0,4,Eliminated Week 3
+33,3,Chandler Kinney,Safe,34.5,4,3rd Place
+33,3,Dwight Howard ,Safe,26.0,4,Eliminated Week 7
+33,3,Danny Amendola,Safe,30.0,4,5th Place
+33,3,Stephen Nedoroscik,Safe,31.0,4,4th Place
+33,3,Ilona Maher,Safe,28.0,4,2nd Place
+33,3,Brooks Nader,Safe,30.5,4,Eliminated Week 4
+33,3,Phaedra Parks,Safe,28.0,4,Eliminated Week 5
+33,3,Jenn Tran,Safe,31.0,4,Eliminated Week 6
+33,3,Joey Graziadei,Safe,35.0,4,1st Place
+33,4,Chandler Kinney,Safe,32.0,4,3rd Place
+33,4,Dwight Howard ,Safe,29.0,4,Eliminated Week 7
+33,4,Danny Amendola,Safe,36.0,4,5th Place
+33,4,Stephen Nedoroscik,Safe,33.0,4,4th Place
+33,4,Ilona Maher,Safe,32.0,4,2nd Place
+33,4,Brooks Nader,Eliminated,32.0,4,Eliminated Week 4
+33,4,Phaedra Parks,Safe,32.0,4,Eliminated Week 5
+33,4,Jenn Tran,Safe,32.0,4,Eliminated Week 6
+33,4,Joey Graziadei,Safe,36.0,4,1st Place
+33,5,Chandler Kinney,Safe,27.0,3,3rd Place
+33,5,Dwight Howard ,Safe,24.0,3,Eliminated Week 7
+33,5,Danny Amendola,Safe,25.5,3,5th Place
+33,5,Stephen Nedoroscik,Safe,24.0,3,4th Place
+33,5,Ilona Maher,Safe,26.0,3,2nd Place
+33,5,Phaedra Parks,Eliminated,24.0,3,Eliminated Week 5
+33,5,Jenn Tran,Safe,25.5,3,Eliminated Week 6
+33,5,Joey Graziadei,Safe,26.0,3,1st Place
+33,6,Chandler Kinney,Safe,32.0,3,3rd Place
+33,6,Dwight Howard ,Safe,31.0,3,Eliminated Week 7
+33,6,Danny Amendola,Safe,28.0,3,5th Place
+33,6,Stephen Nedoroscik,Safe,28.0,3,4th Place
+33,6,Ilona Maher,Safe,24.0,3,2nd Place
+33,6,Jenn Tran,Eliminated,31.0,3,Eliminated Week 6
+33,6,Joey Graziadei,Safe,32.0,3,1st Place
+33,7,Chandler Kinney,Safe,30.0,3,3rd Place
+33,7,Dwight Howard ,Eliminated,24.0,3,Eliminated Week 7
+33,7,Danny Amendola,Safe,25.5,3,5th Place
+33,7,Stephen Nedoroscik,Safe,27.0,3,4th Place
+33,7,Ilona Maher,Safe,26.0,3,2nd Place
+33,7,Joey Graziadei,Safe,27.5,3,1st Place
+33,8,Chandler Kinney,Safe,29.0,3,3rd Place
+33,8,Danny Amendola,Safe,27.0,3,5th Place
+33,8,Stephen Nedoroscik,Safe,26.5,3,4th Place
+33,8,Ilona Maher,Safe,28.5,3,2nd Place
+33,8,Joey Graziadei,Safe,29.0,3,1st Place
+33,9,Chandler Kinney,Safe,30.0,3,3rd Place
+33,9,Danny Amendola,Safe,28.0,3,5th Place
+33,9,Stephen Nedoroscik,Safe,29.5,3,4th Place
+33,9,Ilona Maher,Safe,28.5,3,2nd Place
+33,9,Joey Graziadei,Safe,29.5,3,1st Place
+34,1,Corey Feldman,Safe,9.0,2,Eliminated Week 2
+34,1,Danielle Fishel,Safe,12.0,2,Eliminated Week 8
+34,1,Elaine Hendrix,Safe,12.0,2,5th Place
+34,1,Baron Davis,Safe,10.0,2,Eliminated Week 2
+34,1,Jordan Chiles,Safe,10.0,2,3rd Place
+34,1,Andy Richter,Safe,9.0,2,Eliminated Week 9
+34,1,Robert Irwin,Safe,15.0,2,1st Place
+34,1,Hilaria Baldwin,Safe,14.0,2,Eliminated Week 4
+34,1,Lauren Jauregui,Safe,13.0,2,Eliminated Week 3
+34,1,Scott Hoying,Safe,10.0,2,Eliminated Week 6
+34,1,Alix Earle,Safe,13.0,2,2nd Place
+34,1,Jen Affleck,Safe,12.0,2,Eliminated Week 7
+34,1,Whitney Leavitt,Safe,15.0,2,Eliminated Week 10
+34,1,Dylan Efron,Safe,10.0,2,4th Place
+34,2,Corey Feldman,Eliminated,15.0,3,Eliminated Week 2
+34,2,Danielle Fishel,Safe,19.0,3,Eliminated Week 8
+34,2,Elaine Hendrix,Safe,21.0,3,5th Place
+34,2,Baron Davis,Eliminated,18.0,3,Eliminated Week 2
+34,2,Jordan Chiles,Safe,22.0,3,3rd Place
+34,2,Andy Richter,Safe,16.0,3,Eliminated Week 9
+34,2,Robert Irwin,Safe,22.0,3,1st Place
+34,2,Hilaria Baldwin,Safe,21.0,3,Eliminated Week 4
+34,2,Lauren Jauregui,Safe,21.0,3,Eliminated Week 3
+34,2,Scott Hoying,Safe,18.0,3,Eliminated Week 6
+34,2,Alix Earle,Safe,21.0,3,2nd Place
+34,2,Jen Affleck,Safe,22.0,3,Eliminated Week 7
+34,2,Whitney Leavitt,Safe,22.0,3,Eliminated Week 10
+34,2,Dylan Efron,Safe,20.0,3,4th Place
+34,3,Danielle Fishel,Safe,21.0,3,Eliminated Week 8
+34,3,Elaine Hendrix,Safe,21.0,3,5th Place
+34,3,Jordan Chiles,Safe,24.0,3,3rd Place
+34,3,Andy Richter,Safe,18.0,3,Eliminated Week 9
+34,3,Robert Irwin,Safe,22.0,3,1st Place
+34,3,Hilaria Baldwin,Safe,22.0,3,Eliminated Week 4
+34,3,Lauren Jauregui,Eliminated,18.0,3,Eliminated Week 3
+34,3,Scott Hoying,Safe,22.0,3,Eliminated Week 6
+34,3,Alix Earle,Safe,23.0,3,2nd Place
+34,3,Jen Affleck,Safe,19.0,3,Eliminated Week 7
+34,3,Whitney Leavitt,Safe,24.0,3,Eliminated Week 10
+34,3,Dylan Efron,Safe,23.0,3,4th Place
+34,4,Danielle Fishel,Safe,21.0,3,Eliminated Week 8
+34,4,Elaine Hendrix,Safe,24.0,3,5th Place
+34,4,Jordan Chiles,Safe,24.0,3,3rd Place
+34,4,Andy Richter,Safe,18.0,3,Eliminated Week 9
+34,4,Robert Irwin,Safe,22.0,3,1st Place
+34,4,Hilaria Baldwin,Eliminated,23.0,3,Eliminated Week 4
+34,4,Scott Hoying,Safe,21.0,3,Eliminated Week 6
+34,4,Alix Earle,Safe,24.0,3,2nd Place
+34,4,Jen Affleck,Safe,23.0,3,Eliminated Week 7
+34,4,Whitney Leavitt,Safe,25.0,3,Eliminated Week 10
+34,4,Dylan Efron,Safe,23.0,3,4th Place
+34,5,Danielle Fishel,Safe,29.0,4,Eliminated Week 8
+34,5,Elaine Hendrix,Safe,30.0,4,5th Place
+34,5,Jordan Chiles,Safe,32.0,4,3rd Place
+34,5,Andy Richter,Safe,24.0,4,Eliminated Week 9
+34,5,Robert Irwin,Safe,35.0,4,1st Place
+34,5,Scott Hoying,Safe,30.0,4,Eliminated Week 6
+34,5,Alix Earle,Safe,35.0,4,2nd Place
+34,5,Jen Affleck,Safe,29.0,4,Eliminated Week 7
+34,5,Whitney Leavitt,Safe,33.0,4,Eliminated Week 10
+34,5,Dylan Efron,Safe,36.0,4,4th Place
+34,6,Danielle Fishel,Safe,36.0,4,Eliminated Week 8
+34,6,Elaine Hendrix,Safe,36.0,4,5th Place
+34,6,Jordan Chiles,Safe,39.0,4,3rd Place
+34,6,Andy Richter,Safe,27.0,4,Eliminated Week 9
+34,6,Robert Irwin,Safe,36.0,4,1st Place
+34,6,Scott Hoying,Eliminated,28.0,4,Eliminated Week 6
+34,6,Alix Earle,Safe,35.0,4,2nd Place
+34,6,Jen Affleck,Safe,32.0,4,Eliminated Week 7
+34,6,Whitney Leavitt,Safe,39.0,4,Eliminated Week 10
+34,6,Dylan Efron,Safe,32.0,4,4th Place
+34,7,Danielle Fishel,Safe,35.0,4,Eliminated Week 8
+34,7,Elaine Hendrix,Safe,32.0,4,5th Place
+34,7,Jordan Chiles,Safe,38.0,4,3rd Place
+34,7,Andy Richter,Safe,29.0,4,Eliminated Week 9
+34,7,Robert Irwin,Safe,41.0,4,1st Place
+34,7,Alix Earle,Safe,43.0,4,2nd Place
+34,7,Jen Affleck,Eliminated,34.0,4,Eliminated Week 7
+34,7,Whitney Leavitt,Safe,42.0,4,Eliminated Week 10
+34,7,Dylan Efron,Safe,38.0,4,4th Place
+34,8,Danielle Fishel,Eliminated,37.0,4,Eliminated Week 8
+34,8,Elaine Hendrix,Safe,37.5,4,5th Place
+34,8,Jordan Chiles,Safe,39.0,4,3rd Place
+34,8,Andy Richter,Safe,34.0,4,Eliminated Week 9
+34,8,Robert Irwin,Safe,38.0,4,1st Place
+34,8,Alix Earle,Safe,38.5,4,2nd Place
+34,8,Whitney Leavitt,Safe,39.5,4,Eliminated Week 10
+34,8,Dylan Efron,Safe,38.0,4,4th Place
+34,9,Elaine Hendrix,Safe,36.0,4,5th Place
+34,9,Jordan Chiles,Safe,39.0,4,3rd Place
+34,9,Andy Richter,Eliminated,29.0,4,Eliminated Week 9
+34,9,Robert Irwin,Safe,42.0,4,1st Place
+34,9,Alix Earle,Safe,40.0,4,2nd Place
+34,9,Whitney Leavitt,Safe,42.0,4,Eliminated Week 10
+34,9,Dylan Efron,Safe,42.0,4,4th Place
+34,10,Elaine Hendrix,Safe,28.5,3,5th Place
+34,10,Jordan Chiles,Safe,28.5,3,3rd Place
+34,10,Robert Irwin,Safe,29.5,3,1st Place
+34,10,Alix Earle,Safe,29.0,3,2nd Place
+34,10,Whitney Leavitt,Eliminated,29.0,3,Eliminated Week 10
+34,10,Dylan Efron,Safe,27.5,3,4th Place
+34,11,Elaine Hendrix,Safe,28.9998,3,5th Place
+34,11,Jordan Chiles,Safe,29.666600000000003,3,3rd Place
+34,11,Robert Irwin,Safe,29.666600000000003,3,1st Place
+34,11,Alix Earle,Safe,30.0,3,2nd Place
+34,11,Dylan Efron,Safe,29.3332,3,4th Place

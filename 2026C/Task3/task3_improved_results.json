@@ -1,0 +1,42 @@
+{
+  "feature_selection": {
+    "candidates": [
+      "celebrity_age_during_season",
+      "teaching_index",
+      "overall_dancer_score",
+      "industry_code",
+      "wiki_popularity_score",
+      "is_us"
+    ],
+    "selected": [
+      "celebrity_age_during_season",
+      "teaching_index",
+      "overall_dancer_score",
+      "industry_code",
+      "wiki_popularity_score"
+    ],
+    "excluded": [
+      "is_us"
+    ],
+    "exclusion_reason": "Low correlation, unbalanced distribution"
+  },
+  "model_performance": {
+    "ols_judge_r2": 0.36807334187390284,
+    "ols_vote_r2": 0.1691582369777942,
+    "fe_r2": 0.13550358981470856
+  },
+  "mediation": {
+    "total_effect": 0.09359470901524236,
+    "direct_effect": 0.030609893031788838,
+    "indirect_effect": 0.06298481598345351,
+    "mediation_ratio": 0.6729527410913381
+  },
+  "key_findings": {
+    "age_effect_judge": -0.5668268182699563,
+    "age_effect_vote": -1.1620290329521228,
+    "teaching_effect_judge": 0.28747842310197286,
+    "teaching_effect_vote": 1.3074692690207408,
+    "top_dancer": "Derek Hough",
+    "top_dancer_effect": 1.72643242954915
+  }
+}

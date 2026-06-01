@@ -1,0 +1,422 @@
+celebrity_name,season,wiki_daily_avg,wiki_total,wiki_peak,wiki_article,scraped
+John O'Hurley,1,1121.01912568306,410293.0,4936.0,John_O'Hurley,real
+Kelly Monaco,1,818.0191256830601,299395.0,2678.0,Kelly_Monaco,real
+Evander Holyfield,1,4173.543715846995,1527517.0,59624.0,Evander_Holyfield,real
+Rachel Hunter,1,1660.120218579235,607604.0,6840.0,Rachel_Hunter,real
+Joey McIntyre,1,777.1120218579235,284423.0,3636.0,Joey_McIntyre,real
+Trista Sutter,1,541.5136612021857,198194.0,7416.0,Trista_Sutter,real
+Tatum O'Neal,2,2417.1994535519125,884695.0,21599.0,Tatum_O'Neal,real
+Tia Carrere,2,2233.598360655738,817497.0,8116.0,Tia_Carrere,real
+George Hamilton,2,56.486338797814206,20674.0,2437.0,George_Hamilton,real
+Lisa Rinna,2,1911.4207650273224,699580.0,8552.0,Lisa_Rinna,real
+Stacy Keibler,2,2001.3360655737704,732489.0,4438.0,Stacy_Keibler,real
+Jerry Rice,2,3023.3879781420765,1106560.0,34347.0,Jerry_Rice,real
+Giselle Fernandez,2,21.114754098360656,7728.0,68.0,Giselle_Fernandez,real
+Master P,2,3089.3224043715845,1130692.0,15867.0,Master_P,real
+Drew Lachey,2,528.4289617486339,193405.0,4342.0,Drew_Lachey,real
+Kenny Mayne,2,192.0792349726776,70301.0,4425.0,Kenny_Mayne,real
+Harry Hamlin,3,1899.1994535519125,695107.0,11139.0,Harry_Hamlin,real
+Vivica A. Fox,3,2710.248633879781,991951.0,34407.0,Vivica_A._Fox,real
+Monique Coleman,3,576.2103825136612,210893.0,7992.0,Monique_Coleman,real
+Joey Lawrence,3,2944.1092896174864,1077544.0,79582.0,Joey_Lawrence,real
+Mario Lopez,3,2541.7049180327867,930264.0,29276.0,Mario_Lopez,real
+Emmitt Smith,3,1921.9972677595629,703451.0,25630.0,Emmitt_Smith,real
+Shanna Moakler,3,1124.48087431694,411560.0,8267.0,Shanna_Moakler,real
+Willa Ford,3,529.8469945355191,193924.0,27137.0,Willa_Ford,real
+Sara Evans,3,696.3770491803278,254874.0,4271.0,Sara_Evans,real
+Jerry Springer,3,1814.2431693989072,664013.0,7463.0,Jerry_Springer,real
+Tucker Carlson,3,832.4125683060109,304663.0,6761.0,Tucker_Carlson,real
+John Ratzenberger,4,1709.0928961748634,625528.0,4643.0,John_Ratzenberger,real
+Ian Ziering,4,1143.3251366120219,418457.0,22319.0,Ian_Ziering,real
+Clyde Drexler,4,1198.9262295081967,438807.0,12671.0,Clyde_Drexler,real
+Laila Ali,4,4027.5081967213114,1474068.0,249012.0,Laila_Ali,real
+Apolo Anton Ohno,4,137.10382513661202,50180.0,1066.0,Apolo_Anton_Ohno,real
+Shandi Finnessey,4,209.59562841530055,76712.0,1448.0,Shandi_Finnessey,real
+Paulina Porizkova,4,718.0136612021857,262793.0,3185.0,Paulina_Porizkova,real
+Heather Mills,4,1146.7021857923498,419693.0,14820.0,Heather_Mills,real
+Billy Ray Cyrus,4,2560.1338797814205,937009.0,21075.0,Billy_Ray_Cyrus,real
+Joey Fatone,4,1920.3497267759562,702848.0,14523.0,Joey_Fatone,real
+Leeza Gibbons,4,450.3688524590164,164835.0,2448.0,Leeza_Gibbons,real
+Cameron Mathison,5,415.4918032786885,152070.0,2620.0,Cameron_Mathison,real
+Jane Seymour,5,3230.775956284153,1182464.0,51625.0,Jane_Seymour,real
+Sabrina Bryan,5,733.9426229508197,268623.0,9442.0,Sabrina_Bryan,real
+Jennie Garth,5,2134.9781420765025,781402.0,15823.0,Jennie_Garth,real
+Floyd Mayweather Jr. ,5,,,,,not_found
+Josie Maran,5,663.327868852459,242778.0,3172.0,Josie_Maran,real
+Albert Reed,5,24.1448087431694,8837.0,80.0,Albert_Reed,real
+Helio Castroneves,5,33.28142076502732,12181.0,391.0,Helio_Castroneves,real
+Mel B,5,5189.5327868852455,1899369.0,35444.0,Mel_B,real
+Wayne Newton,5,1552.879781420765,568354.0,14738.0,Wayne_Newton,real
+Marie Osmond,5,2044.0874316939892,748136.0,12582.0,Marie_Osmond,real
+Mark Cuban,5,9231.27868852459,3378648.0,77125.0,Mark_Cuban,real
+Cristian de la Fuente,6,55.82513661202186,20432.0,648.0,Cristian_de_la_Fuente,real
+Steve Guttenberg,6,1616.8360655737704,591762.0,8698.0,Steve_Guttenberg,real
+Priscilla Presley,6,5804.065573770492,2124288.0,94833.0,Priscilla_Presley,real
+Marlee Matlin,6,2050.0081967213114,750303.0,41192.0,Marlee_Matlin,real
+Shannon Elizabeth,6,2936.6393442622953,1074810.0,11298.0,Shannon_Elizabeth,real
+Marissa Jaret Winokur,6,274.38524590163934,100425.0,1820.0,Marissa_Jaret_Winokur,real
+Jason Taylor,6,16.97814207650273,6214.0,70.0,Jason_Taylor,real
+Kristi Yamaguchi,6,612.6120218579235,224216.0,3163.0,Kristi_Yamaguchi,real
+Monica Seles,6,1864.1939890710382,682295.0,30619.0,Monica_Seles,real
+Penn Jillette,6,2016.016393442623,737862.0,27470.0,Penn_Jillette,real
+Adam Carolla,6,1117.3142076502731,408937.0,2911.0,Adam_Carolla,real
+Mario,6,2910.622950819672,1065288.0,9575.0,Mario,real
+Ted McGinley,7,1164.5300546448088,426218.0,5516.0,Ted_McGinley,real
+Cloris Leachman,7,2561.8852459016393,937650.0,34594.0,Cloris_Leachman,real
+Susan Lucci,7,1390.431693989071,508898.0,16875.0,Susan_Lucci,real
+Cody Linley,7,554.8770491803278,203085.0,4076.0,Cody_Linley,real
+Misty May-Treanor,7,602.6803278688525,220581.0,7652.0,Misty_May-Treanor,real
+Maurice Greene,7,28.151515151515152,10219.0,139.0,Maurice_Greene,real
+Warren Sapp,7,829.9016393442623,303744.0,4065.0,Warren_Sapp,real
+Jeffrey Ross,7,92.6584699453552,33913.0,1201.0,Jeffrey_Ross,real
+Toni Braxton,7,5004.631147540984,1831695.0,277730.0,Toni_Braxton,real
+Lance Bass,7,1881.2349726775956,688532.0,17101.0,Lance_Bass,real
+Kim Kardashian,7,24878.158469945356,9105406.0,58474.0,Kim_Kardashian,real
+Rocco DiSpirito,7,335.120218579235,122654.0,4442.0,Rocco_DiSpirito,real
+Brooke Burke,7,1298.035519125683,475081.0,10770.0,Brooke_Burke,real
+Gilles Marini,8,657.1284153005464,240509.0,1869.0,Gilles_Marini,real
+Denise Richards,8,4519.792349726776,1654244.0,91594.0,Denise_Richards,real
+David Alan Grier,8,1181.6803278688524,432495.0,42184.0,David_Alan_Grier,real
+Lawrence Taylor,8,1925.2622950819673,704646.0,15705.0,Lawrence_Taylor,real
+Ty Murray,8,435.1475409836066,159264.0,3980.0,Ty_Murray,real
+Shawn Johnson,8,1562.8251366120219,571994.0,49991.0,Shawn_Johnson,real
+Steve Wozniak,8,6839.265027322404,2503171.0,23383.0,Steve_Wozniak,real
+Belinda Carlisle,8,1768.8196721311476,647388.0,52741.0,Belinda_Carlisle,real
+Chuck Wicks,8,336.77868852459017,123261.0,4494.0,Chuck_Wicks,real
+Lil' Kim,8,3002.653005464481,1098971.0,33890.0,Lil'_Kim,real
+Steve-O,8,3247.101092896175,1188439.0,19214.0,Steve-O,real
+Holly Madison,8,2726.251366120219,997808.0,11682.0,Holly_Madison,real
+Melissa Rycroft,8,743.8469945355191,272248.0,8316.0,Melissa_Rycroft,real
+Ashley Hamiliton,9,,,,,not_found
+Debi Mazar,9,1775.8005464480875,649943.0,8390.0,Debi_Mazar,real
+Melissa Joan Hart,9,3758.8333333333335,1375733.0,16972.0,Melissa_Joan_Hart,real
+Mark Dacascos,9,1098.0573770491803,401889.0,2990.0,Mark_Dacascos,real
+Chuck Liddell,9,2066.48087431694,756332.0,8899.0,Chuck_Liddell,real
+Natalie Coughlin,9,388.1256830601093,142054.0,5061.0,Natalie_Coughlin,real
+Louie Vito,9,53.61748633879781,19624.0,391.0,Louie_Vito,real
+Michael Irvin,9,1498.5983606557377,548487.0,31337.0,Michael_Irvin,real
+Joanna Krupa,9,821.5382513661202,300683.0,3476.0,Joanna_Krupa,real
+Kathy Ireland,9,712.8469945355191,260902.0,4977.0,Kathy_Ireland,real
+Tom DeLay,9,509.8661202185792,186611.0,9612.0,Tom_DeLay,real
+Macy Gray,9,1517.51912568306,555412.0,39667.0,Macy_Gray,real
+Aaron Carter,9,2601.754098360656,952242.0,26023.0,Aaron_Carter,real
+Mya,9,155.34426229508196,56856.0,1245.0,Mya,real
+Donny Osmond,9,1434.7677595628415,525125.0,7633.0,Donny_Osmond,real
+Kelly Osbourne,9,1360.844262295082,498069.0,11335.0,Kelly_Osbourne,real
+Aiden Turner,10,314.2896174863388,115030.0,2423.0,Aiden_Turner,real
+Shannen Doherty,10,3319.912568306011,1215088.0,41414.0,Shannen_Doherty,real
+Niecy Nash,10,1005.8087431693989,368126.0,15670.0,Niecy_Nash,real
+Buzz Aldrin,10,3261.55737704918,1193730.0,41969.0,Buzz_Aldrin,real
+Chad Ochocinco,10,238.43169398907105,87266.0,1011.0,Chad_Ochocinco,real
+Evan Lysacek,10,211.10928961748633,77266.0,2653.0,Evan_Lysacek,real
+Pamela Anderson,10,6026.265027322404,2205613.0,34773.0,Pamela_Anderson,real
+Nicole Scherzinger,10,5673.1775956284155,2076383.0,33453.0,Nicole_Scherzinger,real
+Erin Andrews,10,4622.153005464481,1691708.0,191784.0,Erin_Andrews,real
+Kate Gosselin,10,1608.1748633879781,588592.0,11935.0,Kate_Gosselin,real
+Jake Pavelka,10,974.1912568306011,356554.0,95601.0,Jake_Pavelka,real
+David Hasselhoff,11,3870.379781420765,1416559.0,33675.0,David_Hasselhoff,real
+Florence Henderson,11,1106.4043715846994,404944.0,12828.0,Florence_Henderson,real
+Kyle Massey,11,1006.0928961748634,368230.0,7710.0,Kyle_Massey,real
+Jennifer Grey,11,4425.349726775957,1619678.0,33953.0,Jennifer_Grey,real
+Rick Fox,11,2614.3934426229507,956868.0,18105.0,Rick_Fox,real
+Kurt Warner,11,2360.0819672131147,863790.0,20658.0,Kurt_Warner,real
+Margaret Cho,11,1993.551912568306,729640.0,21551.0,Margaret_Cho,real
+Michael Bolton,11,1573.7568306010928,575995.0,5916.0,Michael_Bolton,real
+Brandy,11,3223.5218579234975,1179809.0,49073.0,Brandy,real
+The Situation,11,12.710382513661202,4652.0,62.0,The_Situation,real
+Audrina Patridge,11,1378.3852459016393,504489.0,6341.0,Audrina_Patridge,real
+Bristol Palin,11,2259.562841530055,827000.0,34007.0,Bristol_Palin,real
+Ralph Macchio,12,3008.6721311475408,1101174.0,16003.0,Ralph_Macchio,real
+Chelsea Kane,12,1618.5874316939892,592403.0,4562.0,Chelsea_Kane,real
+Kirstie Alley,12,2232.437158469945,817072.0,11380.0,Kirstie_Alley,real
+Hines Ward,12,1253.655737704918,458838.0,21164.0,Hines_Ward,real
+Sugar Ray Leonard,12,2215.9918032786886,811053.0,16122.0,Sugar_Ray_Leonard,real
+Chris Jericho,12,4519.983606557377,1654314.0,40368.0,Chris_Jericho,real
+Petra Nemcova,12,41.86065573770492,15321.0,142.0,Petra_Nemcova,real
+Mike Catherwood,12,90.71311475409836,33201.0,443.0,Mike_Catherwood,real
+Romeo,12,448.3524590163934,164097.0,844.0,Romeo,real
+Wendy Williams,12,3392.2677595628415,1241570.0,16363.0,Wendy_Williams,real
+Kendra Wilkinson,12,3335.9508196721313,1220958.0,12575.0,Kendra_Wilkinson,real
+Elisabetta Canalis,13,497.7049180327869,182160.0,1301.0,Elisabetta_Canalis,real
+David Arquette,13,3878.4945355191257,1419529.0,16756.0,David_Arquette,real
+Ricki Lake,13,993.6530054644809,363677.0,9701.0,Ricki_Lake,real
+J.R. Martinez,13,96.4207650273224,35290.0,746.0,J.R._Martinez,real
+Metta World Peace (Ron),13,,,,,not_found
+Hope Solo,13,3896.8333333333335,1426241.0,435098.0,Hope_Solo,real
+Chynna Phillips,13,1670.2103825136612,611297.0,7407.0,Chynna_Phillips,real
+Kristin Cavallari,13,2854.532786885246,1044759.0,81916.0,Kristin_Cavallari,real
+Carson Kressley,13,397.3606557377049,145434.0,10555.0,Carson_Kressley,real
+Chaz Bono,13,2290.0956284153003,838175.0,20628.0,Chaz_Bono,real
+Nancy Grace,13,1341.9453551912568,491152.0,14618.0,Nancy_Grace,real
+Rob Kardashian,13,8083.237704918033,2958465.0,34461.0,Rob_Kardashian,real
+William Levy,14,50.28142076502732,18403.0,266.0,William_Levy,real
+Jack Wagner,14,39.887978142076506,14599.0,230.0,Jack_Wagner,real
+Sherri Sheperd,14,,,,,not_found
+Jaleel White,14,1807.377049180328,661500.0,5848.0,Jaleel_White,real
+Roshon Fegan,14,347.54918032786884,127203.0,1140.0,Roshon_Fegan,real
+Melissa Gilbert,14,2904.431693989071,1063022.0,52783.0,Melissa_Gilbert,real
+Martina Navratilova,14,2068.1092896174864,756928.0,51412.0,Martina_Navratilova,real
+Donald Driver,14,467.3387978142076,171046.0,9217.0,Donald_Driver,real
+Gavin DeGraw,14,839.4754098360655,307248.0,3826.0,Gavin_DeGraw,real
+Gladys Knight,14,1183.1748633879781,433042.0,8906.0,Gladys_Knight,real
+Katherine Jenkins,14,940.4289617486339,344197.0,15361.0,Katherine_Jenkins,real
+Maria Menounos,14,2329.1420765027324,852466.0,38003.0,Maria_Menounos,real
+Gilles Marini,15,657.1284153005464,240509.0,1869.0,Gilles_Marini,real
+Sabrina Bryan,15,733.9426229508197,268623.0,9442.0,Sabrina_Bryan,real
+Kirstie Alley,15,2232.437158469945,817072.0,11380.0,Kirstie_Alley,real
+Kelly Monaco,15,818.0191256830601,299395.0,2678.0,Kelly_Monaco,real
+Apolo Anton Ohno,15,137.10382513661202,50180.0,1066.0,Apolo_Anton_Ohno,real
+Emmitt Smith,15,1921.9972677595629,703451.0,25630.0,Emmitt_Smith,real
+Shawn Johnson,15,1562.8251366120219,571994.0,49991.0,Shawn_Johnson,real
+Pamela Anderson,15,6026.265027322404,2205613.0,34773.0,Pamela_Anderson,real
+Helio Castroneves,15,33.28142076502732,12181.0,391.0,Helio_Castroneves,real
+Joey Fatone,15,1920.3497267759562,702848.0,14523.0,Joey_Fatone,real
+Drew Lachey,15,528.4289617486339,193405.0,4342.0,Drew_Lachey,real
+Bristol Palin,15,2259.562841530055,827000.0,34007.0,Bristol_Palin,real
+Melissa Rycroft,15,743.8469945355191,272248.0,8316.0,Melissa_Rycroft,real
+Ingo Rademacher,16,109.72404371584699,40159.0,1107.0,Ingo_Rademacher,real
+Zendaya,16,7168.609289617486,2623711.0,59374.0,Zendaya,real
+Dorothy Hamill,16,711.6475409836065,260463.0,5396.0,Dorothy_Hamill,real
+Victor Ortiz,16,1593.7896174863388,583327.0,22907.0,Victor_Ortiz,real
+Alexandra Raisman,16,42.275956284153004,15473.0,960.0,Alexandra_Raisman,real
+Jacoby Jones,16,580.4699453551913,212452.0,11872.0,Jacoby_Jones,real
+D. L. Hughley,16,653.8497267759562,239309.0,15563.0,D._L._Hughley,real
+Andy Dick,16,2287.3606557377047,837174.0,54540.0,Andy_Dick,real
+Wynonna Judd,16,979.9180327868852,358650.0,32295.0,Wynonna_Judd,real
+Kellie Pickler,16,1928.0737704918033,705675.0,35599.0,Kellie_Pickler,real
+Lisa Vanderpump,16,2921.3524590163934,1069215.0,14783.0,Lisa_Vanderpump,real
+Sean Lowe,16,11.714285714285714,4264.0,174.0,Sean_Lowe,real
+Valerie Harper,17,1423.4699453551912,520990.0,22186.0,Valerie_Harper,real
+Brant Daugherty,17,533.6174863387978,195304.0,2659.0,Brant_Daugherty,real
+Elizabeth Berkley Lauren,17,14.39344262295082,5268.0,233.0,Elizabeth_Berkley_Lauren,real
+Leah Remini,17,5189.846994535519,1899484.0,66144.0,Leah_Remini,real
+Corbin Bleu,17,1708.707650273224,625387.0,14840.0,Corbin_Bleu,real
+Amber Riley,17,954.8879781420765,349489.0,22468.0,Amber_Riley,real
+Keyshawn Johnson,17,749.8524590163935,274446.0,6935.0,Keyshawn_Johnson,real
+Bill Engvall,17,618.0054644808744,226190.0,14541.0,Bill_Engvall,real
+Christina Milian,17,4396.650273224043,1609174.0,23361.0,Christina_Milian,real
+"Nicole ""Snooki"" Polizzi",17,7.027322404371585,2572.0,22.0,"Nicole_""Snooki""_Polizzi",real
+Jack Osbourne,17,966.0792349726776,353585.0,10202.0,Jack_Osbourne,real
+Bill Nye,17,5202.131147540984,1903980.0,151483.0,Bill_Nye,real
+Billy Dee Williams,18,2487.8688524590166,910560.0,17028.0,Billy_Dee_Williams,real
+Danica McKellar,18,2964.967213114754,1085178.0,19637.0,Danica_McKellar,real
+James Maslow,18,1403.120218579235,513542.0,5097.0,James_Maslow,real
+Candace Cameron Bure,18,9832.874316939891,3598832.0,224882.0,Candace_Cameron_Bure,real
+Sean Avery,18,575.1584699453551,210508.0,4794.0,Sean_Avery,real
+Diana Nyad,18,404.77868852459017,148149.0,2578.0,Diana_Nyad,real
+Charlie White,18,5.248603351955308,1879.0,31.0,Charlie_White,real
+Amy Purdy,18,542.9945355191256,198736.0,13278.0,Amy_Purdy,real
+Meryl Davis,18,596.5874316939891,218351.0,3067.0,Meryl_Davis,real
+Drew Carey,18,2479.497267759563,907496.0,15575.0,Drew_Carey,real
+Cody Simpson,18,2689.8169398907103,984473.0,9103.0,Cody_Simpson,real
+NeNe Leakes,18,1388.948087431694,508355.0,24217.0,NeNe_Leakes,real
+Antonio Sabato Jr.,19,42.568306010928964,15580.0,98.0,Antonio_Sabato_Jr.,real
+Jonathan Bennett,19,39.33879781420765,14398.0,146.0,Jonathan_Bennett,real
+Lea Thompson,19,3335.0437158469945,1220626.0,63848.0,Lea_Thompson,real
+Janel Parrish,19,1332.7568306010928,487789.0,6564.0,Janel_Parrish,real
+Alfonso Ribeiro,19,2828.2704918032787,1035147.0,10950.0,Alfonso_Ribeiro,real
+Lolo Jones,19,859.8469945355191,314704.0,21342.0,Lolo_Jones,real
+Randy Couture,19,2643.5054644808743,967523.0,12916.0,Randy_Couture,real
+Tommy Chong,19,3558.3251366120217,1302347.0,19194.0,Tommy_Chong,real
+Betsey Johnson,19,331.3360655737705,121269.0,1201.0,Betsey_Johnson,real
+Michael Waltrip,19,447.1475409836066,163656.0,8945.0,Michael_Waltrip,real
+Tavis Smiley,19,532.9535519125683,195061.0,3960.0,Tavis_Smiley,real
+Bethany Mota,19,993.7295081967213,363705.0,9686.0,Bethany_Mota,real
+Sadie Robertson,19,1207.224043715847,441844.0,9982.0,Sadie_Robertson,real
+Suzanne Somers,20,1306.9863387978141,478357.0,3881.0,Suzanne_Somers,real
+Willow Shields,20,1034.5601092896175,378649.0,7735.0,Willow_Shields,real
+Riker Lynch,20,657.4754098360655,240636.0,2804.0,Riker_Lynch,real
+Rumer Willis,20,2264.1120218579235,828665.0,8645.0,Rumer_Willis,real
+Nastia Liukin,20,879.9153005464481,322049.0,16353.0,Nastia_Liukin,real
+Michael Sam,20,1417.4289617486338,518779.0,18985.0,Michael_Sam,real
+Robert Herjavec,20,3468.4535519125684,1269454.0,29380.0,Robert_Herjavec,real
+Charlotte McKinney,20,2322.437158469945,850012.0,13970.0,Charlotte_McKinney,real
+Noah Galloway,20,460.9398907103825,168704.0,10024.0,Noah_Galloway,real
+Redfoo,20,2325.9754098360654,851307.0,11478.0,Redfoo,real
+Patti LaBelle,20,1654.01912568306,605371.0,14222.0,Patti_LaBelle,real
+Chris Soules,20,654.3989071038251,239510.0,8788.0,Chris_Soules,real
+Gary Busey,21,2947.983870967742,182775.0,7451.0,Gary_Busey,real
+Alexa PenaVega,21,448.03225806451616,27778.0,2392.0,Alexa_PenaVega,real
+Carlos PenaVega,21,166.6451612903226,10332.0,1091.0,Carlos_PenaVega,real
+Victor Espinoza,21,605.6935483870968,37553.0,4825.0,Victor_Espinoza,real
+Alek Skarlatos,21,,,,,not_found
+Chaka Khan,21,1897.532258064516,117647.0,6749.0,Chaka_Khan,real
+Andy Grammer,21,3414.3387096774195,211689.0,16134.0,Andy_Grammer,real
+Tamar Braxton,21,2499.516129032258,154970.0,4372.0,Tamar_Braxton,real
+Nick Carter,21,71.19354838709677,4414.0,220.0,Nick_Carter,real
+Hayes Grier,21,1.0,2.0,1.0,Hayes_Grier,real
+Bindi Irwin,21,2993.4032258064517,185591.0,17888.0,Bindi_Irwin,real
+Kim Zolciak-Biermann,21,,,,,not_found
+Paula Deen,21,1486.5483870967741,92166.0,6549.0,Paula_Deen,real
+Mischa Barton,22,2322.495901639344,566689.0,11797.0,Mischa_Barton,real
+Kim Fields,22,3285.22131147541,801594.0,45248.0,Kim_Fields,real
+Jodie Sweetin,22,8669.66393442623,2115398.0,360747.0,Jodie_Sweetin,real
+Doug Flutie,22,2340.6434426229507,571117.0,87400.0,Doug_Flutie,real
+Von Miller,22,5334.704918032787,1301668.0,568048.0,Von_Miller,real
+Antonio Brown,22,2909.844262295082,710002.0,35209.0,Antonio_Brown,real
+Paige VanZant,22,2552.8032786885246,622884.0,54235.0,Paige_VanZant,real
+Geraldo Rivera,22,2138.815573770492,521871.0,53488.0,Geraldo_Rivera,real
+Nyle DiMarco,22,2607.916230366492,498112.0,28793.0,Nyle_DiMarco,real
+Ginger Zee,22,1131.155737704918,276002.0,9459.0,Ginger_Zee,real
+Wanya Morris,22,489.0655737704918,119332.0,7798.0,Wanya_Morris,real
+Marla Maples,22,8734.95081967213,2131328.0,44361.0,Marla_Maples,real
+Jake T. Austin,23,2738.1284153005463,1002155.0,38656.0,Jake_T._Austin,real
+Maureen McCormick,23,2371.8251366120217,868088.0,18135.0,Maureen_McCormick,real
+Marilu Henner,23,1162.379781420765,425431.0,26591.0,Marilu_Henner,real
+Ryan Lochte,23,7041.180327868852,2577072.0,252812.0,Ryan_Lochte,real
+Calvin Johnson Jr.,23,4.426282051282051,1381.0,19.0,Calvin_Johnson_Jr.,real
+Laurie Hernandez,23,3037.2349726775956,1111628.0,205789.0,Laurie_Hernandez,real
+Amber Rose,23,10824.407103825137,3961733.0,137435.0,Amber_Rose,real
+Rick Perry,23,1494.3879781420765,546946.0,12973.0,Rick_Perry,real
+James Hinchcliffe,23,283.0245901639344,103587.0,8549.0,James_Hinchcliffe,real
+Babyface,23,114.05191256830601,41743.0,1467.0,Babyface,real
+Vanilla Ice,23,3168.6420765027324,1159723.0,15696.0,Vanilla_Ice,real
+Jana Kramer,23,2331.53825136612,853343.0,23584.0,Jana_Kramer,real
+Terra Jole,23,1.0,1.0,1.0,Terra_Jole,real
+Charo,24,1421.7185792349726,520349.0,8172.0,Charo,real
+Mr. T,24,4280.571038251366,1566689.0,151956.0,Mr._T,real
+Heather Morris,24,812.6748633879781,297439.0,3360.0,Heather_Morris,real
+Nancy Kerrigan,24,2600.412568306011,951751.0,45769.0,Nancy_Kerrigan,real
+Bonner Bolton,24,,,,,not_found
+Simone Biles,24,12941.021857923497,4736414.0,588495.0,Simone_Biles,real
+David Ross,24,54.96174863387978,20116.0,4041.0,David_Ross,real
+Rashad Jennings,24,353.8415300546448,129506.0,4705.0,Rashad_Jennings,real
+Chris Kattan,24,958.9781420765028,350986.0,2382.0,Chris_Kattan,real
+Erika Jayne,24,2545.3688524590166,931605.0,20138.0,Erika_Jayne,real
+Normani,24,1.5373831775700935,329.0,5.0,Normani,real
+Nick Viall,24,,,,,not_found
+Sasha Pieterse,25,3068.4890710382515,1123067.0,55701.0,Sasha_Pieterse,real
+Frankie Muniz,25,2674.5273224043717,978877.0,5433.0,Frankie_Muniz,real
+Jordan Fisher,25,1091.860655737705,399621.0,7164.0,Jordan_Fisher,real
+Derek Fisher,25,1252.4098360655737,458382.0,16631.0,Derek_Fisher,real
+Nikki Bella,25,8539.4043715847,3125422.0,296543.0,Nikki_Bella,real
+Terrell Owens,25,2682.9562841530055,981962.0,57978.0,Terrell_Owens,real
+Victoria Arlen,25,67.09016393442623,24555.0,5235.0,Victoria_Arlen,real
+Barbara Corcoran,25,2481.8907103825136,908372.0,27571.0,Barbara_Corcoran,real
+Lindsey Stirling,25,2396.6612021857923,877178.0,9636.0,Lindsey_Stirling,real
+Debbie Gibson,25,1409.0054644808743,515696.0,15965.0,Debbie_Gibson,real
+Nick Lachey,25,2064.598360655738,755643.0,19322.0,Nick_Lachey,real
+Drew Scott,25,1938.0710382513662,709334.0,7643.0,Drew_Scott,real
+Vanessa Lachey,25,1447.0819672131147,529632.0,28725.0,Vanessa_Lachey,real
+Jamie Anderson,26,30.42622950819672,11136.0,2176.0,Jamie_Anderson,real
+Johnny Damon,26,689.0710382513661,252200.0,6059.0,Johnny_Damon,real
+Kareem Abdul-Jabbar,26,7812.401639344263,2859339.0,93895.0,Kareem_Abdul-Jabbar,real
+Arike Ogunbowale,26,,,,,not_found
+Jennie Finch Daigle,26,,,,,not_found
+Chris Mazdzer,26,353.7917808219178,129134.0,57112.0,Chris_Mazdzer,real
+Mirai Nagasu,26,1874.0874316939892,685916.0,240759.0,Mirai_Nagasu,real
+Tonya Harding,26,22089.743169398906,8084846.0,414031.0,Tonya_Harding,real
+Josh Norman,26,378.7978142076503,138640.0,13396.0,Josh_Norman,real
+Adam Rippon,26,2591.9863387978144,948667.0,260918.0,Adam_Rippon,real
+Juan Pablo Di Pace,27,822.5573770491803,301056.0,6712.0,Juan_Pablo_Di_Pace,real
+Evanna Lynch,27,1919.0464480874316,702371.0,10089.0,Evanna_Lynch,real
+Nancy McKeon,27,1628.7459016393443,596121.0,33252.0,Nancy_McKeon,real
+John Schneider,27,76.8688524590164,28134.0,1886.0,John_Schneider,real
+Milo Manheim,27,1650.3567567567568,305316.0,7339.0,Milo_Manheim,real
+Danelle Umstead,27,26.9013698630137,9819.0,3921.0,Danelle_Umstead,real
+Mary Lou Retton,27,683.5546448087432,250181.0,4049.0,Mary_Lou_Retton,real
+DeMarcus Ware,27,664.6420765027323,243259.0,7895.0,DeMarcus_Ware,real
+Nikki Glaser,27,1390.4918032786886,508920.0,51877.0,Nikki_Glaser,real
+Bobby Bones,27,1130.983606557377,413940.0,73067.0,Bobby_Bones,real
+Tinashe,27,2664.1092896174864,975064.0,16674.0,Tinashe,real
+Alexis Ren,27,2031.7349726775956,743615.0,7498.0,Alexis_Ren,real
+Joe Amabile,27,,,,,not_found
+Kate Flannery,28,1050.4535519125684,384466.0,3927.0,Kate_Flannery,real
+James Van Der Beek,28,2065.2295081967213,755874.0,11736.0,James_Van_Der_Beek,real
+Kel Mitchell,28,1627.27868852459,595584.0,6039.0,Kel_Mitchell,real
+Ray Lewis,28,2963.412568306011,1084609.0,128534.0,Ray_Lewis,real
+Lamar Odom,28,2976.0273224043717,1089226.0,16006.0,Lamar_Odom,real
+Sailor Brinkley-Cook,28,,,,,not_found
+Sean Spicer,28,1317.8032786885246,482316.0,8443.0,Sean_Spicer,real
+Mary Wilson,28,23.80054644808743,8711.0,757.0,Mary_Wilson,real
+Lauren Alaina,28,1409.5819672131147,515907.0,74321.0,Lauren_Alaina,real
+Ally Brooke,28,1371.8415300546449,502094.0,7270.0,Ally_Brooke,real
+Karamo Brown,28,3951.72131147541,1446330.0,28912.0,Karamo_Brown,real
+Hannah Brown,28,,,,,not_found
+Anne Heche,29,3018.7049180327867,1104846.0,14569.0,Anne_Heche,real
+Jesse Metcalfe,29,1553.8169398907103,568697.0,6581.0,Jesse_Metcalfe,real
+Chrishell Stause,29,2060.281420765027,754063.0,24238.0,Chrishell_Stause,real
+Skai Jackson,29,1782.1584699453551,652270.0,61730.0,Skai_Jackson,real
+Justina Machado,29,1526.827868852459,558819.0,12304.0,Justina_Machado,real
+Charles Oakley,29,493.1912568306011,180508.0,2506.0,Charles_Oakley,real
+Veron Davis,29,,,,,not_found
+Johnny Weir,29,717.827868852459,262725.0,20967.0,Johnny_Weir,real
+Nev Schulman,29,1289.863387978142,472090.0,4313.0,Nev_Schulman,real
+AJ McLean,29,2260.3005464480875,827270.0,41235.0,AJ_McLean,real
+Nelly,29,2424.846994535519,887494.0,6190.0,Nelly,real
+Kaitlyn Bristowe,29,780.8060109289618,285775.0,6185.0,Kaitlyn_Bristowe,real
+Carole Baskin,29,,,,,not_found
+Monica Aldama,29,,,,,not_found
+Jeannie Mai,29,2086.756830601093,763753.0,23722.0,Jeannie_Mai,real
+Martin Kove,30,1760.6448087431695,644396.0,44954.0,Martin_Kove,real
+Brian Austin Green,30,4930.871584699454,1804699.0,44921.0,Brian_Austin_Green,real
+Melora Hardin,30,3036.598360655738,1111395.0,19157.0,Melora_Hardin,real
+Matt James,30,14.234463276836157,5039.0,1126.0,Matt_James,real
+"Mike ""The Miz"" Mizanin",30,3.106508875739645,1050.0,11.0,"Mike_""The_Miz""_Mizanin",real
+Suni Lee,30,,,,,not_found
+Iman Shumpert,30,1629.1338797814208,596263.0,13681.0,Iman_Shumpert,real
+Cody Rigsby,30,,,,,not_found
+Melanie C,30,2503.1475409836066,916152.0,42862.0,Melanie_C,real
+Jimmie Allen,30,429.77868852459017,157299.0,7990.0,Jimmie_Allen,real
+Olivia Jade,30,1603.688524590164,586950.0,20949.0,Olivia_Jade,real
+JoJo Siwa,30,10699.327868852459,3915954.0,126523.0,JoJo_Siwa,real
+Christine Chiu,30,,,,,not_found
+Kenya Moore,30,1308.327868852459,478848.0,7205.0,Kenya_Moore,real
+Amanda Kloots,30,,,,,not_found
+Jason Lewis,31,7.282191780821917,2658.0,81.0,Jason_Lewis,real
+Cheryl Ladd,31,1601.6284153005465,586196.0,14714.0,Cheryl_Ladd,real
+Selma Blair,31,5968.084699453552,2184319.0,40580.0,Selma_Blair,real
+Joseph Baena,31,48.51639344262295,17757.0,1148.0,Joseph_Baena,real
+Trevor Donovan,31,674.6530054644809,246923.0,7742.0,Trevor_Donovan,real
+Daniel Durant,31,1433.1448087431695,524531.0,59390.0,Daniel_Durant,real
+Wayne Brady,31,2059.3224043715845,753712.0,9908.0,Wayne_Brady,real
+Sam Champion,31,285.0245901639344,104319.0,2507.0,Sam_Champion,real
+Jessie James Decker,31,1442.6120218579235,527996.0,25322.0,Jessie_James_Decker,real
+Jordin Sparks,31,1672.188524590164,612021.0,18744.0,Jordin_Sparks,real
+Heidi D'Amelio,31,465.3333333333333,1396.0,519.0,Heidi_D'Amelio,real
+Charli D'Amelio,31,6192.081967213115,2266302.0,23231.0,Charli_D'Amelio,real
+Teresa Giudice,31,1671.0464480874316,611603.0,20253.0,Teresa_Giudice,real
+Vinny Guadagnino,31,740.4781420765028,271015.0,2097.0,Vinny_Guadagnino,real
+Shangela,31,451.59016393442624,165282.0,2276.0,Shangela,real
+Gabby Windey,31,823.2840909090909,144898.0,13393.0,Gabby_Windey,real
+Jamie Lynn Spears,32,4006.77868852459,1466481.0,25253.0,Jamie_Lynn_Spears,real
+Mira Sorvino,32,4079.2868852459014,1493019.0,34238.0,Mira_Sorvino,real
+Barry Williams,32,9.6775956284153,3542.0,106.0,Barry_Williams,real
+Alyson Hannigan,32,4077.3306010928964,1492303.0,7940.0,Alyson_Hannigan,real
+Xochitl Gomez,32,1638.9453551912568,599854.0,14509.0,Xochitl_Gomez,real
+Adrian Peterson,32,2203.256830601093,806392.0,24002.0,Adrian_Peterson,real
+Matt Walsh,32,22.98087431693989,8411.0,150.0,Matt_Walsh,real
+Tyson Beckford,32,726.0054644808744,265718.0,5270.0,Tyson_Beckford,real
+Jason Mraz,32,1556.1147540983607,569538.0,8197.0,Jason_Mraz,real
+Lele Pons,32,1841.122950819672,673851.0,44726.0,Lele_Pons,real
+Harry Jowsey,32,,,,,not_found
+Mauricio Umansky,32,,,,,not_found
+Charity Lawson,32,71.30201342281879,10624.0,1347.0,Charity_Lawson,real
+Ariana Madix,32,1606.549180327869,587997.0,21496.0,Ariana_Madix,real
+Tori Spelling,33,2697.4535519125684,987268.0,20498.0,Tori_Spelling,real
+Eric Roberts,33,6168.811475409836,2257785.0,27671.0,Eric_Roberts,real
+Reginald VelJohnson,33,1846.9043715846994,675967.0,15668.0,Reginald_VelJohnson,real
+Chandler Kinney,33,,,,,not_found
+Dwight Howard ,33,,,,,not_found
+Danny Amendola,33,1946.6857923497269,712487.0,16455.0,Danny_Amendola,real
+Stephen Nedoroscik,33,2677.7704918032787,980064.0,272753.0,Stephen_Nedoroscik,real
+Ilona Maher,33,2716.7650273224044,994336.0,93348.0,Ilona_Maher,real
+Anna Delvey,33,33.86612021857923,12395.0,778.0,Anna_Delvey,real
+Brooks Nader,33,354.655737704918,129804.0,10221.0,Brooks_Nader,real
+Phaedra Parks,33,1148.3688524590164,420303.0,7849.0,Phaedra_Parks,real
+Jenn Tran,33,1180.9662162162163,174783.0,26157.0,Jenn_Tran,real
+Joey Graziadei,33,2210.089965397924,638716.0,45237.0,Joey_Graziadei,real
+Corey Feldman,34,5597.079234972678,2048531.0,71808.0,Corey_Feldman,real
+Danielle Fishel,34,1821.795081967213,666777.0,6906.0,Danielle_Fishel,real
+Elaine Hendrix,34,762.0792349726776,278921.0,4231.0,Elaine_Hendrix,real
+Baron Davis,34,1238.9617486338798,453460.0,28068.0,Baron_Davis,real
+Jordan Chiles,34,19.336986301369862,7058.0,163.0,Jordan_Chiles,real
+Andy Richter,34,975.9153005464481,357185.0,2814.0,Andy_Richter,real
+Robert Irwin,34,15.73224043715847,5758.0,185.0,Robert_Irwin,real
+Hilaria Baldwin,34,996.7085427135678,198345.0,5638.0,Hilaria_Baldwin,real
+Lauren Jauregui,34,154.27868852459017,56466.0,4905.0,Lauren_Jauregui,real
+Scott Hoying,34,44.4207650273224,16258.0,1027.0,Scott_Hoying,real
+Alix Earle,34,,,,,not_found
+Jen Affleck,34,,,,,not_found
+Whitney Leavitt,34,,,,,not_found
+Dylan Efron,34,,,,,not_found

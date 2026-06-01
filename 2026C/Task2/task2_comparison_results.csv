@@ -1,0 +1,222 @@
+Season,Week,Original_Method,Actual_Eliminated,Ranking_Pred_Idx,Percentage_Pred_Idx,Actual_Elim_Idx,Ranking_Correct,Percentage_Correct,Methods_Agree,Ranking_Pred_Name,Percentage_Pred_Name
+1,2,ranking,Trista Sutter,1,5,5,False,True,False,Kelly Monaco,Trista Sutter
+1,3,ranking,Evander Holyfield,2,2,2,True,True,True,Evander Holyfield,Evander Holyfield
+1,4,ranking,Rachel Hunter,0,2,2,False,True,False,John O'Hurley,Rachel Hunter
+1,5,ranking,Joey McIntyre,2,2,2,True,True,True,Joey McIntyre,Joey McIntyre
+2,1,ranking,Kenny Mayne,7,9,9,False,True,False,Master P,Kenny Mayne
+2,2,ranking,Tatum O'Neal,0,0,0,True,True,True,Tatum O'Neal,Tatum O'Neal
+2,3,ranking,Giselle Fernandez,5,5,5,True,True,True,Giselle Fernandez,Giselle Fernandez
+2,4,ranking,Master P,5,5,5,True,True,True,Master P,Master P
+2,5,ranking,Tia Carrere,0,0,0,True,True,True,Tia Carrere,Tia Carrere
+2,6,ranking,George Hamilton,0,0,0,True,True,True,George Hamilton,George Hamilton
+2,7,ranking,Lisa Rinna,0,0,0,True,True,True,Lisa Rinna,Lisa Rinna
+3,1,percentage,Tucker Carlson,10,10,10,True,True,True,Tucker Carlson,Tucker Carlson
+3,2,percentage,Shanna Moakler,9,6,6,False,True,False,Jerry Springer,Shanna Moakler
+3,3,percentage,Harry Hamlin,5,0,0,False,True,False,Emmitt Smith,Harry Hamlin
+3,4,percentage,Vivica A. Fox,6,0,0,False,True,False,Sara Evans,Vivica A. Fox
+3,7,percentage,Jerry Springer,4,4,4,True,True,True,Jerry Springer,Jerry Springer
+3,8,percentage,Monique Coleman,0,0,0,True,True,True,Monique Coleman,Monique Coleman
+3,9,percentage,Joey Lawrence,0,0,0,True,True,True,Joey Lawrence,Joey Lawrence
+4,2,percentage,Paulina Porizkova,2,6,6,False,True,False,Clyde Drexler,Paulina Porizkova
+4,3,percentage,Shandi Finnessey,2,5,5,False,True,False,Clyde Drexler,Shandi Finnessey
+4,4,percentage,Leeza Gibbons,2,8,8,False,True,False,Clyde Drexler,Leeza Gibbons
+4,5,percentage,Clyde Drexler,2,2,2,True,True,True,Clyde Drexler,Clyde Drexler
+4,6,percentage,Heather Mills,0,4,4,False,True,False,John Ratzenberger,Heather Mills
+4,7,percentage,John Ratzenberger,0,0,0,True,True,True,John Ratzenberger,John Ratzenberger
+4,8,percentage,Billy Ray Cyrus,3,3,3,True,True,True,Billy Ray Cyrus,Billy Ray Cyrus
+4,9,percentage,Ian Ziering,0,0,0,True,True,True,Ian Ziering,Ian Ziering
+5,1,percentage,Josie Maran,5,5,5,True,True,True,Josie Maran,Josie Maran
+5,2,percentage,Albert Reed,8,5,5,False,True,False,Wayne Newton,Albert Reed
+5,3,percentage,Wayne Newton,7,7,7,True,True,True,Wayne Newton,Wayne Newton
+5,4,percentage,Floyd Mayweather Jr. ,4,4,4,True,True,True,Floyd Mayweather Jr. ,Floyd Mayweather Jr. 
+5,5,percentage,Mark Cuban,7,7,7,True,True,True,Mark Cuban,Mark Cuban
+5,6,percentage,Sabrina Bryan,1,2,2,False,True,False,Jane Seymour,Sabrina Bryan
+5,7,percentage,Jane Seymour,1,1,1,True,True,True,Jane Seymour,Jane Seymour
+5,8,percentage,Cameron Mathison,4,0,0,False,True,False,Marie Osmond,Cameron Mathison
+5,9,percentage,Jennie Garth,0,0,0,True,True,True,Jennie Garth,Jennie Garth
+6,3,percentage,Steve Guttenberg,5,1,1,False,True,False,Marissa Jaret Winokur,Steve Guttenberg
+6,4,percentage,Adam Carolla,7,7,7,True,True,True,Adam Carolla,Adam Carolla
+6,5,percentage,Priscilla Presley,1,1,1,True,True,True,Priscilla Presley,Priscilla Presley
+6,6,percentage,Marlee Matlin,1,1,1,True,True,True,Marlee Matlin,Marlee Matlin
+6,7,percentage,Shannon Elizabeth,0,1,1,False,True,False,Cristian de la Fuente,Shannon Elizabeth
+6,8,percentage,Mario,1,4,4,False,True,False,Marissa Jaret Winokur,Mario
+6,9,percentage,Marissa Jaret Winokur,1,1,1,True,True,True,Marissa Jaret Winokur,Marissa Jaret Winokur
+7,4,percentage,Rocco DiSpirito,7,7,7,True,True,True,Rocco DiSpirito,Rocco DiSpirito
+7,5,percentage,Toni Braxton,6,5,5,False,True,False,Lance Bass,Toni Braxton
+7,6,percentage,Cloris Leachman,0,0,0,True,True,True,Cloris Leachman,Cloris Leachman
+7,7,percentage,Susan Lucci,3,0,0,False,True,False,Warren Sapp,Susan Lucci
+7,8,percentage,Maurice Greene,1,1,1,True,True,True,Maurice Greene,Maurice Greene
+7,9,percentage,Cody Linley,0,0,0,True,True,True,Cody Linley,Cody Linley
+8,2,percentage,Belinda Carlisle,2,7,7,False,True,False,David Alan Grier,Belinda Carlisle
+8,3,percentage,Denise Richards,1,1,1,True,True,True,Denise Richards,Denise Richards
+8,5,percentage,David Alan Grier,7,1,1,False,True,False,Steve-O,David Alan Grier
+8,6,percentage,Steve-O,6,6,6,True,True,True,Steve-O,Steve-O
+8,7,percentage,Lawrence Taylor,1,1,1,True,True,True,Lawrence Taylor,Lawrence Taylor
+8,8,percentage,Chuck Wicks,3,3,3,True,True,True,Chuck Wicks,Chuck Wicks
+8,9,percentage,Lil' Kim,1,3,3,False,True,False,Ty Murray,Lil' Kim
+8,10,percentage,Ty Murray,1,1,1,True,True,True,Ty Murray,Ty Murray
+9,2,percentage,Kathy Ireland,8,8,8,True,True,True,Kathy Ireland,Kathy Ireland
+9,4,percentage,Chuck Liddell,2,2,2,True,True,True,Chuck Liddell,Chuck Liddell
+9,5,percentage,Natalie Coughlin,4,2,2,False,True,False,Michael Irvin,Natalie Coughlin
+9,8,percentage,Aaron Carter,1,1,1,True,True,True,Aaron Carter,Aaron Carter
+9,9,percentage,Joanna Krupa,2,0,0,False,True,False,Donny Osmond,Joanna Krupa
+10,2,percentage,Shannen Doherty,0,1,1,False,True,False,Aiden Turner,Shannen Doherty
+10,3,percentage,Buzz Aldrin,2,2,2,True,True,True,Buzz Aldrin,Buzz Aldrin
+10,4,percentage,Aiden Turner,0,0,0,True,True,True,Aiden Turner,Aiden Turner
+10,5,percentage,Kate Gosselin,6,6,6,True,True,True,Kate Gosselin,Kate Gosselin
+10,6,percentage,Jake Pavelka,6,6,6,True,True,True,Jake Pavelka,Jake Pavelka
+10,7,percentage,Pamela Anderson,0,3,3,False,True,False,Niecy Nash,Pamela Anderson
+10,8,percentage,Niecy Nash,0,0,0,True,True,True,Niecy Nash,Niecy Nash
+10,9,percentage,Chad Ochocinco,0,0,0,True,True,True,Chad Ochocinco,Chad Ochocinco
+11,1,percentage,David Hasselhoff,0,0,0,True,True,True,David Hasselhoff,David Hasselhoff
+11,2,percentage,Michael Bolton,6,6,6,True,True,True,Michael Bolton,Michael Bolton
+11,3,percentage,Margaret Cho,5,5,5,True,True,True,Margaret Cho,Margaret Cho
+11,4,percentage,The Situation,6,6,6,True,True,True,The Situation,The Situation
+11,5,percentage,Florence Henderson,7,0,0,False,True,False,Bristol Palin,Florence Henderson
+11,6,percentage,Audrina Patridge,3,5,5,False,True,False,Kurt Warner,Audrina Patridge
+11,7,percentage,Rick Fox,5,2,2,False,True,False,Bristol Palin,Rick Fox
+11,8,percentage,Kurt Warner,2,2,2,True,True,True,Kurt Warner,Kurt Warner
+11,9,percentage,Brandy,2,2,2,True,True,True,Brandy,Brandy
+12,2,percentage,Mike Catherwood,7,7,7,True,True,True,Mike Catherwood,Mike Catherwood
+12,3,percentage,Wendy Williams,8,8,8,True,True,True,Wendy Williams,Wendy Williams
+12,4,percentage,Sugar Ray Leonard,4,4,4,True,True,True,Sugar Ray Leonard,Sugar Ray Leonard
+12,5,percentage,Petra Nemcova,5,5,5,True,True,True,Petra Nemcova,Petra Nemcova
+12,6,percentage,Chris Jericho,4,4,4,True,True,True,Chris Jericho,Chris Jericho
+12,7,percentage,Kendra Wilkinson,2,5,5,False,True,False,Kirstie Alley,Kendra Wilkinson
+12,8,percentage,Romeo,0,4,4,False,True,False,Ralph Macchio,Romeo
+12,9,percentage,Ralph Macchio,0,0,0,True,True,True,Ralph Macchio,Ralph Macchio
+13,1,percentage,Metta World Peace (Ron),4,4,4,True,True,True,Metta World Peace (Ron),Metta World Peace (Ron)
+13,2,percentage,Elisabetta Canalis,8,0,0,False,True,False,Chaz Bono,Elisabetta Canalis
+13,3,percentage,Kristin Cavallari,7,5,5,False,True,False,Chaz Bono,Kristin Cavallari
+13,4,percentage,Chynna Phillips,5,4,4,False,True,False,Carson Kressley,Chynna Phillips
+13,5,percentage,Carson Kressley,4,4,4,True,True,True,Carson Kressley,Carson Kressley
+13,6,percentage,Chaz Bono,4,4,4,True,True,True,Chaz Bono,Chaz Bono
+13,7,percentage,David Arquette,0,0,0,True,True,True,David Arquette,David Arquette
+13,8,percentage,Nancy Grace,3,3,3,True,True,True,Nancy Grace,Nancy Grace
+13,9,percentage,Hope Solo,2,2,2,True,True,True,Hope Solo,Hope Solo
+14,2,percentage,Martina Navratilova,6,6,6,True,True,True,Martina Navratilova,Martina Navratilova
+14,3,percentage,Jack Wagner,1,1,1,True,True,True,Jack Wagner,Jack Wagner
+14,4,percentage,Sherri Sheperd,1,1,1,True,True,True,Sherri Sheperd,Sherri Sheperd
+14,5,percentage,Gavin DeGraw,5,5,5,True,True,True,Gavin DeGraw,Gavin DeGraw
+14,6,percentage,Gladys Knight,5,5,5,True,True,True,Gladys Knight,Gladys Knight
+14,7,percentage,Jaleel White,1,1,1,True,True,True,Jaleel White,Jaleel White
+14,9,percentage,Maria Menounos,2,3,3,False,True,False,Katherine Jenkins,Maria Menounos
+15,1,percentage,Pamela Anderson,7,7,7,True,True,True,Pamela Anderson,Pamela Anderson
+15,2,percentage,Joey Fatone,10,8,8,False,True,False,Bristol Palin,Joey Fatone
+15,4,percentage,Bristol Palin,2,7,7,False,True,False,Kirstie Alley,Bristol Palin
+15,6,percentage,Sabrina Bryan,3,1,1,False,True,False,Kelly Monaco,Sabrina Bryan
+16,2,percentage,Dorothy Hamill,2,2,2,True,True,True,Dorothy Hamill,Dorothy Hamill
+16,3,percentage,Wynonna Judd,7,7,7,True,True,True,Wynonna Judd,Wynonna Judd
+16,4,percentage,Lisa Vanderpump,8,8,8,True,True,True,Lisa Vanderpump,Lisa Vanderpump
+16,5,percentage,D. L. Hughley,5,5,5,True,True,True,D. L. Hughley,D. L. Hughley
+16,6,percentage,Victor Ortiz,2,2,2,True,True,True,Victor Ortiz,Victor Ortiz
+16,7,percentage,Andy Dick,4,4,4,True,True,True,Andy Dick,Andy Dick
+16,8,percentage,Sean Lowe,5,5,5,True,True,True,Sean Lowe,Sean Lowe
+16,9,percentage,Ingo Rademacher,0,0,0,True,True,True,Ingo Rademacher,Ingo Rademacher
+17,2,percentage,Keyshawn Johnson,6,6,6,True,True,True,Keyshawn Johnson,Keyshawn Johnson
+17,3,percentage,Bill Nye,10,10,10,True,True,True,Bill Nye,Bill Nye
+17,4,percentage,Valerie Harper,0,0,0,True,True,True,Valerie Harper,Valerie Harper
+17,5,percentage,Christina Milian,2,6,6,False,True,False,Leah Remini,Christina Milian
+17,7,percentage,"Nicole ""Snooki"" Polizzi",5,6,6,False,True,False,Bill Engvall,"Nicole ""Snooki"" Polizzi"
+17,8,percentage,Brant Daugherty,5,0,0,False,True,False,Bill Engvall,Brant Daugherty
+17,9,percentage,Elizabeth Berkley Lauren,4,0,0,False,True,False,Bill Engvall,Elizabeth Berkley Lauren
+17,10,percentage,Leah Remini,0,0,0,True,True,True,Leah Remini,Leah Remini
+18,1,percentage,Diana Nyad,0,5,5,False,True,False,Billy Dee Williams,Diana Nyad
+18,5,percentage,Cody Simpson,6,7,7,False,True,False,Drew Carey,Cody Simpson
+18,6,percentage,Drew Carey,6,6,6,True,True,True,Drew Carey,Drew Carey
+18,7,percentage,NeNe Leakes,6,6,6,True,True,True,NeNe Leakes,NeNe Leakes
+18,8,percentage,Danica McKellar,0,0,0,True,True,True,Danica McKellar,Danica McKellar
+18,9,percentage,Charlie White,1,2,2,False,True,False,Candace Cameron Bure,Charlie White
+19,1,percentage,Lolo Jones,5,5,5,True,True,True,Lolo Jones,Lolo Jones
+19,2,percentage,Tavis Smiley,8,9,9,False,True,False,Michael Waltrip,Tavis Smiley
+19,3,percentage,Randy Couture,5,5,5,True,True,True,Randy Couture,Randy Couture
+19,4,percentage,Betsey Johnson,1,6,6,False,True,False,Jonathan Bennett,Betsey Johnson
+19,6,percentage,Jonathan Bennett,5,1,1,False,True,False,Tommy Chong,Jonathan Bennett
+19,7,percentage,Antonio Sabato Jr.,0,0,0,True,True,True,Antonio Sabato Jr.,Antonio Sabato Jr.
+19,8,percentage,Michael Waltrip,4,4,4,True,True,True,Michael Waltrip,Michael Waltrip
+19,9,percentage,Lea Thompson,0,0,0,True,True,True,Lea Thompson,Lea Thompson
+19,10,percentage,Tommy Chong,2,2,2,True,True,True,Tommy Chong,Tommy Chong
+20,2,percentage,Redfoo,7,9,9,False,True,False,Charlotte McKinney,Redfoo
+20,3,percentage,Charlotte McKinney,7,7,7,True,True,True,Charlotte McKinney,Charlotte McKinney
+20,4,percentage,Michael Sam,0,5,5,False,True,False,Suzanne Somers,Michael Sam
+20,5,percentage,Suzanne Somers,5,0,0,False,True,False,Robert Herjavec,Suzanne Somers
+20,6,percentage,Patti LaBelle,4,6,6,False,True,False,Robert Herjavec,Patti LaBelle
+20,7,percentage,Willow Shields,6,0,0,False,True,False,Chris Soules,Willow Shields
+20,9,percentage,Nastia Liukin,3,2,2,False,True,False,Noah Galloway,Nastia Liukin
+21,4,percentage,Gary Busey,0,0,0,True,True,True,Gary Busey,Gary Busey
+21,6,percentage,Paula Deen,8,8,8,True,True,True,Paula Deen,Paula Deen
+21,7,percentage,Hayes Grier,2,6,6,False,True,False,Alek Skarlatos,Hayes Grier
+21,8,percentage,Andy Grammer,3,3,3,True,True,True,Andy Grammer,Andy Grammer
+22,2,percentage,Geraldo Rivera,7,7,7,True,True,True,Geraldo Rivera,Geraldo Rivera
+22,3,percentage,Mischa Barton,0,0,0,True,True,True,Mischa Barton,Mischa Barton
+22,4,percentage,Marla Maples,2,9,9,False,True,False,Doug Flutie,Marla Maples
+22,6,percentage,Doug Flutie,2,2,2,True,True,True,Doug Flutie,Doug Flutie
+22,8,percentage,Jodie Sweetin,5,0,0,False,True,False,Wanya Morris,Jodie Sweetin
+23,2,percentage,Jake T. Austin,7,0,0,False,True,False,Rick Perry,Jake T. Austin
+23,3,percentage,Rick Perry,6,6,6,True,True,True,Rick Perry,Rick Perry
+23,6,percentage,Amber Rose,5,5,5,True,True,True,Amber Rose,Amber Rose
+23,7,percentage,Maureen McCormick,1,0,0,False,True,False,Marilu Henner,Maureen McCormick
+23,8,percentage,Ryan Lochte,0,1,1,False,True,False,Marilu Henner,Ryan Lochte
+23,9,percentage,Marilu Henner,0,0,0,True,True,True,Marilu Henner,Marilu Henner
+23,10,percentage,Terra Jole,0,4,4,False,True,False,Calvin Johnson Jr.,Terra Jole
+24,2,percentage,Chris Kattan,8,8,8,True,True,True,Chris Kattan,Chris Kattan
+24,3,percentage,Charo,0,0,0,True,True,True,Charo,Charo
+24,4,percentage,Mr. T,0,0,0,True,True,True,Mr. T,Mr. T
+24,5,percentage,Erika Jayne,4,6,6,False,True,False,David Ross,Erika Jayne
+24,6,percentage,Heather Morris,7,0,0,False,True,False,Nick Viall,Heather Morris
+24,8,percentage,Bonner Bolton,0,0,0,True,True,True,Bonner Bolton,Bonner Bolton
+24,9,percentage,Simone Biles,1,0,0,False,True,False,David Ross,Simone Biles
+25,4,percentage,Derek Fisher,3,3,3,True,True,True,Derek Fisher,Derek Fisher
+25,5,percentage,Sasha Pieterse,7,0,0,False,True,False,Nick Lachey,Sasha Pieterse
+25,6,percentage,Nick Lachey,6,6,6,True,True,True,Nick Lachey,Nick Lachey
+25,8,percentage,Terrell Owens,5,2,2,False,True,False,Drew Scott,Terrell Owens
+25,9,percentage,Victoria Arlen,4,2,2,False,True,False,Drew Scott,Victoria Arlen
+27,1,percentage,Nikki Glaser,8,8,8,True,True,True,Nikki Glaser,Nikki Glaser
+27,2,percentage,Danelle Umstead,5,5,5,True,True,True,Danelle Umstead,Danelle Umstead
+27,3,percentage,Nancy McKeon,10,2,2,False,True,False,Joe Amabile,Nancy McKeon
+27,4,percentage,Tinashe,2,7,7,False,True,False,John Schneider,Tinashe
+27,6,percentage,Mary Lou Retton,2,4,4,False,True,False,John Schneider,Mary Lou Retton
+28,4,ranking,Lamar Odom,3,3,3,True,True,True,Lamar Odom,Lamar Odom
+28,6,ranking,Sailor Brinkley-Cook,4,4,3,False,False,True,Sean Spicer,Sean Spicer
+28,7,ranking,Karamo Brown,3,6,6,False,True,False,Sean Spicer,Karamo Brown
+28,8,ranking,Kate Flannery,3,0,0,False,True,False,Sean Spicer,Kate Flannery
+28,9,ranking,Sean Spicer,2,2,2,True,True,True,Sean Spicer,Sean Spicer
+28,10,ranking,James Van Der Beek,0,0,0,True,True,True,James Van Der Beek,James Van Der Beek
+29,2,ranking,Charles Oakley,5,5,5,True,True,True,Charles Oakley,Charles Oakley
+29,3,ranking,Carole Baskin,11,11,11,True,True,True,Carole Baskin,Carole Baskin
+29,4,ranking,Anne Heche,0,0,0,True,True,True,Anne Heche,Anne Heche
+29,5,ranking,Jesse Metcalfe,0,0,0,True,True,True,Jesse Metcalfe,Jesse Metcalfe
+29,6,ranking,Veron Davis,1,3,3,False,True,False,Skai Jackson,Veron Davis
+29,8,ranking,Chrishell Stause,6,0,0,False,True,False,Nelly,Chrishell Stause
+29,9,ranking,AJ McLean,4,4,4,True,True,True,AJ McLean,AJ McLean
+30,2,ranking,Martin Kove,0,0,0,True,True,True,Martin Kove,Martin Kove
+30,3,ranking,Christine Chiu,6,11,11,False,True,False,Cody Rigsby,Christine Chiu
+30,5,ranking,Melanie C,3,5,5,False,True,False,Iman Shumpert,Melanie C
+30,6,ranking,Kenya Moore,8,8,8,True,True,True,Kenya Moore,Kenya Moore
+30,7,ranking,"Mike ""The Miz"" Mizanin",1,1,1,True,True,True,"Mike ""The Miz"" Mizanin","Mike ""The Miz"" Mizanin"
+31,1,ranking,Jason Lewis,0,0,0,True,True,True,Jason Lewis,Jason Lewis
+31,2,ranking,Teresa Giudice,0,11,11,False,True,False,Cheryl Ladd,Teresa Giudice
+31,3,ranking,Cheryl Ladd,0,0,0,True,True,True,Cheryl Ladd,Cheryl Ladd
+31,4,ranking,Sam Champion,5,5,5,True,True,True,Sam Champion,Sam Champion
+31,6,ranking,Jessie James Decker,3,3,3,True,True,True,Jessie James Decker,Jessie James Decker
+31,7,ranking,Jordin Sparks,3,3,3,True,True,True,Jordin Sparks,Jordin Sparks
+32,1,ranking,Matt Walsh,6,6,6,True,True,True,Matt Walsh,Matt Walsh
+32,2,ranking,Jamie Lynn Spears,10,0,0,False,True,False,Mauricio Umansky,Jamie Lynn Spears
+32,3,ranking,Tyson Beckford,5,5,5,True,True,True,Tyson Beckford,Tyson Beckford
+32,4,ranking,Adrian Peterson,2,4,4,False,True,False,Alyson Hannigan,Adrian Peterson
+32,5,ranking,Mira Sorvino,6,0,0,False,True,False,Harry Jowsey,Mira Sorvino
+32,6,ranking,Mauricio Umansky,5,6,6,False,True,False,Harry Jowsey,Mauricio Umansky
+32,7,ranking,Lele Pons,5,4,4,False,True,False,Harry Jowsey,Lele Pons
+32,8,ranking,Barry Williams,4,0,0,False,True,False,Harry Jowsey,Barry Williams
+32,9,ranking,Harry Jowsey,3,3,3,True,True,True,Harry Jowsey,Harry Jowsey
+33,4,ranking,Brooks Nader,1,5,5,False,True,False,Dwight Howard ,Brooks Nader
+33,5,ranking,Phaedra Parks,5,5,5,True,True,True,Phaedra Parks,Phaedra Parks
+33,6,ranking,Jenn Tran,4,5,5,False,True,False,Ilona Maher,Jenn Tran
+33,7,ranking,Dwight Howard ,1,1,1,True,True,True,Dwight Howard ,Dwight Howard 
+34,3,ranking,Lauren Jauregui,6,6,6,True,True,True,Lauren Jauregui,Lauren Jauregui
+34,4,ranking,Hilaria Baldwin,3,5,5,False,True,False,Andy Richter,Hilaria Baldwin
+34,6,ranking,Scott Hoying,3,5,5,False,True,False,Andy Richter,Scott Hoying
+34,7,ranking,Jen Affleck,3,6,6,False,True,False,Andy Richter,Jen Affleck
+34,8,ranking,Danielle Fishel,0,0,0,True,True,True,Danielle Fishel,Danielle Fishel
+34,9,ranking,Andy Richter,2,2,2,True,True,True,Andy Richter,Andy Richter
+34,10,ranking,Whitney Leavitt,5,4,4,False,True,False,Dylan Efron,Whitney Leavitt

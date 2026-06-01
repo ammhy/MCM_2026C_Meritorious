@@ -1,0 +1,182 @@
+Season,Week,Bottom1,Bottom2,Bottom1_Judge,Bottom2_Judge,Actual_Eliminated,Would_Save,Saved_Player,Eliminated_Instead,Result_Changed
+1,2,Evander Holyfield,Trista Sutter,14.0,19.0,Trista Sutter,False,,,False
+1,3,Evander Holyfield,Joey McIntyre,13.0,22.0,Evander Holyfield,False,,,False
+1,4,Joey McIntyre,Rachel Hunter,20.0,25.0,Rachel Hunter,False,,,False
+1,5,Joey McIntyre,Kelly Monaco,22.5,23.5,Joey McIntyre,False,,,False
+2,2,Tatum O'Neal,Master P,17.0,16.0,Tatum O'Neal,True,Tatum O'Neal,Master P,True
+2,3,Master P,Giselle Fernandez,14.0,22.0,Giselle Fernandez,False,,,False
+2,4,Master P,Tia Carrere,8.0,25.0,Master P,False,,,False
+2,5,Tia Carrere,George Hamilton,22.0,24.0,Tia Carrere,False,,,False
+2,6,George Hamilton,Lisa Rinna,23.0,27.0,George Hamilton,False,,,False
+2,7,Jerry Rice,Lisa Rinna,20.5,26.5,Lisa Rinna,False,,,False
+3,2,Shanna Moakler,Harry Hamlin,22.0,21.0,Shanna Moakler,True,Shanna Moakler,Harry Hamlin,True
+3,3,Harry Hamlin,Willa Ford,22.0,22.0,Harry Hamlin,False,,,False
+3,4,Vivica A. Fox,Sara Evans,24.0,20.0,Vivica A. Fox,True,Vivica A. Fox,Sara Evans,True
+3,5,Sara Evans,Willa Ford,24.0,27.0,Willa Ford,False,,,False
+3,7,Jerry Springer,Monique Coleman,23.0,27.0,Jerry Springer,False,,,False
+4,2,Paulina Porizkova,Shandi Finnessey,21.0,20.0,Paulina Porizkova,True,Paulina Porizkova,Shandi Finnessey,True
+4,3,Shandi Finnessey,Clyde Drexler,21.0,16.0,Shandi Finnessey,True,Shandi Finnessey,Clyde Drexler,True
+4,4,Leeza Gibbons,Clyde Drexler,16.0,15.0,Leeza Gibbons,True,Leeza Gibbons,Clyde Drexler,True
+4,5,Clyde Drexler,Heather Mills,13.0,21.0,Clyde Drexler,False,,,False
+4,6,Heather Mills,John Ratzenberger,23.0,19.0,Heather Mills,False,,,False
+4,7,John Ratzenberger,Billy Ray Cyrus,22.5,19.0,John Ratzenberger,False,,,False
+5,2,Albert Reed,Wayne Newton,21.0,15.0,Albert Reed,True,Albert Reed,Wayne Newton,True
+5,3,Wayne Newton,Floyd Mayweather Jr. ,18.0,21.0,Wayne Newton,False,,,False
+5,4,Floyd Mayweather Jr. ,Mark Cuban,23.0,22.0,Floyd Mayweather Jr. ,True,Floyd Mayweather Jr. ,Mark Cuban,True
+5,5,Mark Cuban,Jane Seymour,21.0,26.0,Mark Cuban,False,,,False
+5,6,Sabrina Bryan,Jane Seymour,25.0,22.0,Sabrina Bryan,True,Sabrina Bryan,Jane Seymour,True
+5,7,Jane Seymour,Cameron Mathison,25.0,25.5,Jane Seymour,False,,,False
+6,2,Monica Seles,Penn Jillette,15.0,17.0,Monica Seles,False,,,False
+6,3,Steve Guttenberg,Adam Carolla,21.0,21.0,Steve Guttenberg,False,,,False
+6,4,Adam Carolla,Priscilla Presley,19.0,22.0,Adam Carolla,False,,,False
+6,5,Priscilla Presley,Marlee Matlin,21.0,22.0,Priscilla Presley,False,,,False
+6,6,Marlee Matlin,Shannon Elizabeth,21.0,24.0,Marlee Matlin,False,,,False
+6,7,Shannon Elizabeth,Mario,25.5,25.5,Shannon Elizabeth,False,,,False
+7,2,Kim Kardashian,Misty May-Treanor,17.0,21.0,Misty May-Treanor,False,,,False
+7,4,Rocco DiSpirito,Toni Braxton,18.0,22.0,Rocco DiSpirito,False,,,False
+7,5,Toni Braxton,Susan Lucci,22.0,22.0,Toni Braxton,False,,,False
+7,6,Cloris Leachman,Susan Lucci,15.0,23.0,Cloris Leachman,False,,,False
+7,7,Susan Lucci,Cody Linley,24.0,22.0,Susan Lucci,True,Susan Lucci,Cody Linley,True
+8,2,Belinda Carlisle,David Alan Grier,18.0,17.0,Belinda Carlisle,True,Belinda Carlisle,David Alan Grier,True
+8,3,Denise Richards,Steve Wozniak,16.0,10.0,Denise Richards,True,Denise Richards,Steve Wozniak,True
+8,4,Steve Wozniak,Holly Madison,12.0,16.0,Holly Madison,False,,,False
+8,5,David Alan Grier,Steve-O,22.0,18.0,David Alan Grier,True,David Alan Grier,Steve-O,True
+8,6,Steve-O,Chuck Wicks,16.0,23.0,Steve-O,False,,,False
+8,7,Lawrence Taylor,Chuck Wicks,21.0,27.0,Lawrence Taylor,False,,,False
+9,2,Kathy Ireland,Tom DeLay,18.0,18.0,Kathy Ireland,False,,,False
+9,3,Tom DeLay,Debi Mazar,15.0,17.0,Debi Mazar,False,,,False
+9,4,Chuck Liddell,Louie Vito,17.0,16.0,Chuck Liddell,True,Chuck Liddell,Louie Vito,True
+9,5,Natalie Coughlin,Louie Vito,22.0,22.0,Natalie Coughlin,False,,,False
+9,6,Melissa Joan Hart,Louie Vito,23.9999,24.0,Melissa Joan Hart,False,,,False
+9,7,Mark Dacascos,Michael Irvin,21.5,23.5,Michael Irvin,False,,,False
+10,2,Shannen Doherty,Buzz Aldrin,20.0,12.0,Shannen Doherty,True,Shannen Doherty,Buzz Aldrin,True
+10,3,Buzz Aldrin,Kate Gosselin,13.0,15.0,Buzz Aldrin,False,,,False
+10,4,Aiden Turner,Kate Gosselin,16.5,16.0,Aiden Turner,True,Aiden Turner,Kate Gosselin,True
+10,5,Kate Gosselin,Pamela Anderson,15.0,21.0,Kate Gosselin,False,,,False
+10,6,Jake Pavelka,Pamela Anderson,24.9999,29.9998,Jake Pavelka,False,,,False
+10,7,Pamela Anderson,Niecy Nash,25.5,24.5,Pamela Anderson,True,Pamela Anderson,Niecy Nash,True
+11,2,Michael Bolton,Margaret Cho,12.0,18.0,Michael Bolton,False,,,False
+11,3,Margaret Cho,Florence Henderson,18.0,20.0,Margaret Cho,False,,,False
+11,4,The Situation,Florence Henderson,14.0,17.5,The Situation,False,,,False
+11,5,Florence Henderson,Audrina Patridge,21.0,23.0,Florence Henderson,False,,,False
+11,6,Audrina Patridge,Kurt Warner,31.9998,21.9999,Audrina Patridge,True,Audrina Patridge,Kurt Warner,True
+11,7,Rick Fox,Kurt Warner,34.5,35.0,Rick Fox,False,,,False
+12,2,Mike Catherwood,Sugar Ray Leonard,17.0,17.0,Mike Catherwood,False,,,False
+12,3,Wendy Williams,Sugar Ray Leonard,15.0,20.0,Wendy Williams,False,,,False
+12,4,Sugar Ray Leonard,Kendra Wilkinson,21.0,18.0,Sugar Ray Leonard,True,Sugar Ray Leonard,Kendra Wilkinson,True
+12,5,Petra Nemcova,Kendra Wilkinson,22.0,22.0,Petra Nemcova,False,,,False
+12,6,Chris Jericho,Kendra Wilkinson,22.0,25.0,Chris Jericho,False,,,False
+12,7,Kendra Wilkinson,Romeo,30.5,30.0,Kendra Wilkinson,True,Kendra Wilkinson,Romeo,True
+13,2,Elisabetta Canalis,Carson Kressley,21.0,18.0,Elisabetta Canalis,True,Elisabetta Canalis,Carson Kressley,True
+13,3,Kristin Cavallari,Chaz Bono,24.0,18.0,Kristin Cavallari,True,Kristin Cavallari,Chaz Bono,True
+13,4,Chynna Phillips,Carson Kressley,21.0,20.0,Chynna Phillips,True,Chynna Phillips,Carson Kressley,True
+13,5,Carson Kressley,Chaz Bono,19.0,21.0,Carson Kressley,False,,,False
+13,6,Chaz Bono,Hope Solo,19.0,20.0,Chaz Bono,False,,,False
+13,7,David Arquette,Nancy Grace,23.5,22.0,David Arquette,False,,,False
+14,2,Martina Navratilova,Sherri Sheperd,17.0,23.0,Martina Navratilova,False,,,False
+14,3,Jack Wagner,Sherri Sheperd,24.0,24.0,Jack Wagner,False,,,False
+14,4,Sherri Sheperd,Gladys Knight,21.0,20.0,Sherri Sheperd,True,Sherri Sheperd,Gladys Knight,True
+14,5,Gavin DeGraw,Gladys Knight,19.0,22.0,Gavin DeGraw,False,,,False
+14,6,Gladys Knight,Roshon Fegan,24.0,27.9998,Gladys Knight,False,,,False
+14,7,Jaleel White,Roshon Fegan,25.5,26.0,Jaleel White,False,,,False
+15,2,Joey Fatone,Bristol Palin,22.5,18.0,Joey Fatone,True,Joey Fatone,Bristol Palin,True
+15,3,Drew Lachey,Helio Castroneves,24.0,25.5,Helio Castroneves,False,,,False
+15,4,Bristol Palin,Kirstie Alley,32.0,30.0,Bristol Palin,True,Bristol Palin,Kirstie Alley,True
+15,6,Sabrina Bryan,Gilles Marini,30.0,27.5,Sabrina Bryan,True,Sabrina Bryan,Gilles Marini,True
+16,2,Dorothy Hamill,Lisa Vanderpump,15.0,18.0,Dorothy Hamill,False,,,False
+16,3,Wynonna Judd,Lisa Vanderpump,15.0,21.0,Wynonna Judd,False,,,False
+16,4,Lisa Vanderpump,Victor Ortiz,18.0,18.0,Lisa Vanderpump,False,,,False
+16,5,D. L. Hughley,Victor Ortiz,18.0,21.0,D. L. Hughley,False,,,False
+16,6,Victor Ortiz,Andy Dick,20.0,21.5,Victor Ortiz,False,,,False
+16,7,Andy Dick,Sean Lowe,17.0,24.0,Andy Dick,False,,,False
+17,2,Keyshawn Johnson,Valerie Harper,18.0,19.0,Keyshawn Johnson,False,,,False
+17,3,Bill Nye,Valerie Harper,16.0,16.0,Bill Nye,False,,,False
+17,4,Valerie Harper,Christina Milian,18.0,24.0,Valerie Harper,False,,,False
+17,5,Christina Milian,"Nicole ""Snooki"" Polizzi",28.0,27.0,Christina Milian,True,Christina Milian,"Nicole ""Snooki"" Polizzi",True
+17,7,"Nicole ""Snooki"" Polizzi",Elizabeth Berkley Lauren,27.0,27.0,"Nicole ""Snooki"" Polizzi",False,,,False
+18,2,Billy Dee Williams,Sean Avery,15.0,21.0,Billy Dee Williams,False,,,False
+18,5,Cody Simpson,Drew Carey,34.0,28.0,Cody Simpson,True,Cody Simpson,Drew Carey,True
+18,6,Drew Carey,NeNe Leakes,32.0,33.0,Drew Carey,False,,,False
+18,7,NeNe Leakes,Danica McKellar,33.0,36.0,NeNe Leakes,False,,,False
+19,2,Tavis Smiley,Randy Couture,28.0,28.0,Tavis Smiley,False,,,False
+19,3,Randy Couture,Betsey Johnson,26.0,29.0,Randy Couture,False,,,False
+19,4,Betsey Johnson,Jonathan Bennett,29.0,24.0,Betsey Johnson,True,Betsey Johnson,Jonathan Bennett,True
+19,6,Jonathan Bennett,Antonio Sabato Jr.,32.0,28.0,Jonathan Bennett,True,Jonathan Bennett,Antonio Sabato Jr.,True
+19,7,Antonio Sabato Jr.,Michael Waltrip,29.5,28.0,Antonio Sabato Jr.,True,Antonio Sabato Jr.,Michael Waltrip,True
+20,2,Redfoo,Michael Sam,31.0,28.0,Redfoo,True,Redfoo,Michael Sam,True
+20,3,Charlotte McKinney,Michael Sam,22.0,24.0,Charlotte McKinney,False,,,False
+20,4,Michael Sam,Suzanne Somers,30.0,28.0,Michael Sam,True,Michael Sam,Suzanne Somers,True
+20,5,Suzanne Somers,Robert Herjavec,28.0,24.0,Suzanne Somers,True,Suzanne Somers,Robert Herjavec,True
+20,6,Patti LaBelle,Robert Herjavec,34.0,33.5,Patti LaBelle,False,,,False
+20,7,Willow Shields,Chris Soules,39.0,31.0,Willow Shields,False,,,False
+21,2,Chaka Khan,Victor Espinoza,15.0,18.5,Victor Espinoza,False,,,False
+21,4,Gary Busey,Paula Deen,16.0,18.0,Gary Busey,False,,,False
+21,6,Paula Deen,Hayes Grier,24.0,32.0,Paula Deen,False,,,False
+21,7,Hayes Grier,Andy Grammer,28.0,28.0,Hayes Grier,False,,,False
+22,2,Geraldo Rivera,Mischa Barton,13.0,15.0,Geraldo Rivera,False,,,False
+22,3,Mischa Barton,Marla Maples,18.0,21.0,Mischa Barton,False,,,False
+22,4,Marla Maples,Doug Flutie,28.0,24.0,Marla Maples,True,Marla Maples,Doug Flutie,True
+22,6,Doug Flutie,Kim Fields,21.0,24.0,Doug Flutie,False,,,False
+22,7,Kim Fields,Von Miller,26.0,26.0,Kim Fields,False,,,False
+23,2,Jake T. Austin,Vanilla Ice,24.0,26.0,Jake T. Austin,False,,,False
+23,3,Rick Perry,Vanilla Ice,23.0,23.0,Rick Perry,False,,,False
+23,4,Babyface,Vanilla Ice,18.0,23.0,Babyface,False,,,False
+23,6,Amber Rose,Maureen McCormick,28.0,31.0,Amber Rose,False,,,False
+23,7,Maureen McCormick,Marilu Henner,33.0,32.0,Maureen McCormick,True,Maureen McCormick,Marilu Henner,True
+24,2,Chris Kattan,Mr. T,22.0,22.0,Chris Kattan,False,,,False
+24,3,Charo,Mr. T,24.0,24.0,Charo,False,,,False
+24,4,Mr. T,Erika Jayne,28.0,30.0,Mr. T,False,,,False
+24,5,Erika Jayne,Heather Morris,32.0,34.0,Erika Jayne,False,,,False
+24,6,Heather Morris,Nick Viall,37.0,30.5,Heather Morris,True,Heather Morris,Nick Viall,True
+24,7,Nancy Kerrigan,Nick Viall,36.0,34.0,Nancy Kerrigan,True,Nancy Kerrigan,Nick Viall,True
+25,2,Barbara Corcoran,Debbie Gibson,17.0,20.5,Debbie Gibson,False,,,False
+25,4,Derek Fisher,Sasha Pieterse,23.0,24.0,Derek Fisher,False,,,False
+25,5,Sasha Pieterse,Nick Lachey,24.0,22.0,Sasha Pieterse,True,Sasha Pieterse,Nick Lachey,True
+25,6,Nick Lachey,Nikki Bella,26.0,36.0,Nick Lachey,False,,,False
+25,7,Nikki Bella,Vanessa Lachey,24.0,27.0,Vanessa Lachey,False,,,False
+26,2,Kareem Abdul-Jabbar,Arike Ogunbowale,29.5,35.0,Kareem Abdul-Jabbar,False,,,False
+26,3,Jennie Finch Daigle,Chris Mazdzer,29.0,33.0,Chris Mazdzer,False,,,False
+27,2,Danelle Umstead,Nancy McKeon,18.5,20.5,Danelle Umstead,False,,,False
+27,3,Nancy McKeon,John Schneider,22.0,21.0,Nancy McKeon,True,Nancy McKeon,John Schneider,True
+27,4,Tinashe,Joe Amabile,26.0,15.0,Tinashe,True,Tinashe,Joe Amabile,True
+27,6,Mary Lou Retton,John Schneider,24.0,19.0,Mary Lou Retton,True,Mary Lou Retton,John Schneider,True
+27,7,DeMarcus Ware,John Schneider,26.5,27.0,John Schneider,False,,,False
+28,2,Ray Lewis,Mary Wilson,15.0,15.0,Mary Wilson,False,,,False
+28,4,Lamar Odom,Kate Flannery,20.0,26.0,Lamar Odom,False,,,False
+28,6,Sailor Brinkley-Cook,Sean Spicer,27.0,21.0,Sailor Brinkley-Cook,True,Sailor Brinkley-Cook,Sean Spicer,True
+28,7,Karamo Brown,Sean Spicer,24.5,21.0,Karamo Brown,True,Karamo Brown,Sean Spicer,True
+29,2,Monica Aldama,Charles Oakley,16.0,15.0,Charles Oakley,True,Monica Aldama,Charles Oakley,False
+29,3,Carole Baskin,Monica Aldama,12.0,21.0,Carole Baskin,False,,,False
+29,4,Anne Heche,Monica Aldama,21.0,24.0,Anne Heche,False,,,False
+29,5,Jesse Metcalfe,Veron Davis,19.0,21.0,Jesse Metcalfe,False,,,False
+29,6,Veron Davis,Skai Jackson,21.0,18.0,Veron Davis,True,Veron Davis,Skai Jackson,True
+29,7,Monica Aldama,Jeannie Mai,22.0,25.0,Monica Aldama,False,,,False
+30,2,Martin Kove,Kenya Moore,15.0,24.0,Martin Kove,False,,,False
+30,3,Christine Chiu,Brian Austin Green,21.0,19.0,Christine Chiu,True,Christine Chiu,Brian Austin Green,True
+30,4,Brian Austin Green,Kenya Moore,26.0,29.5,Brian Austin Green,False,,,False
+30,5,Melanie C,"Mike ""The Miz"" Mizanin",36.0,32.0,Melanie C,True,Melanie C,"Mike ""The Miz"" Mizanin",True
+30,6,Kenya Moore,"Mike ""The Miz"" Mizanin",32.0,34.0,Kenya Moore,False,,,False
+30,7,"Mike ""The Miz"" Mizanin",Suni Lee,32.0,34.0,"Mike ""The Miz"" Mizanin",False,,,False
+31,2,Teresa Giudice,Jessie James Decker,23.0,25.0,Teresa Giudice,False,,,False
+31,3,Sam Champion,Jessie James Decker,25.0,26.0,Cheryl Ladd,False,,,False
+31,4,Sam Champion,Joseph Baena,25.0,28.0,Sam Champion,False,,,False
+31,5,Joseph Baena,Selma Blair,35.0,40.0,Joseph Baena,False,,,False
+31,6,Jessie James Decker,Jordin Sparks,32.0,34.0,Jessie James Decker,False,,,False
+31,7,Jordin Sparks,Heidi D'Amelio,34.5,35.0,Jordin Sparks,False,,,False
+32,2,Jamie Lynn Spears,Mauricio Umansky,16.0,12.0,Jamie Lynn Spears,True,Jamie Lynn Spears,Mauricio Umansky,True
+32,3,Tyson Beckford,Mira Sorvino,20.0,26.0,Tyson Beckford,False,,,False
+32,4,Adrian Peterson,Lele Pons,21.0,22.0,Adrian Peterson,False,,,False
+32,5,Mira Sorvino,Lele Pons,22.0,24.0,Mira Sorvino,False,,,False
+32,6,Mauricio Umansky,Lele Pons,33.0,37.0,Mauricio Umansky,False,,,False
+32,7,Lele Pons,Harry Jowsey,36.5,32.0,Lele Pons,True,Lele Pons,Harry Jowsey,True
+33,2,Anna Delvey,Tori Spelling,17.0,19.0,Tori Spelling,False,,,False
+33,3,Reginald VelJohnson,Eric Roberts,21.0,23.0,Eric Roberts,False,,,False
+33,4,Brooks Nader,Chandler Kinney,32.0,32.0,Brooks Nader,False,,,False
+33,5,Phaedra Parks,Jenn Tran,24.0,25.5,Phaedra Parks,False,,,False
+33,6,Jenn Tran,Chandler Kinney,31.0,32.0,Jenn Tran,False,,,False
+33,7,Danny Amendola,Joey Graziadei,25.5,27.5,Dwight Howard ,False,,,False
+34,2,Baron Davis,Corey Feldman,18.0,15.0,Corey Feldman,True,Baron Davis,Corey Feldman,False
+34,3,Lauren Jauregui,Jen Affleck,18.0,19.0,Lauren Jauregui,False,,,False
+34,4,Hilaria Baldwin,Danielle Fishel,23.0,21.0,Hilaria Baldwin,True,Hilaria Baldwin,Danielle Fishel,True
+34,6,Scott Hoying,Jen Affleck,28.0,32.0,Scott Hoying,False,,,False
+34,7,Jen Affleck,Danielle Fishel,34.0,35.0,Jen Affleck,False,,,False

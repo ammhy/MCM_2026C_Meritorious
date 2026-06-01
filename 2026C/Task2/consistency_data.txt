@@ -1,0 +1,10 @@
+Method Consistency Analysis Results
+==================================================
+
+Total elimination weeks analyzed: 261
+
+Ranking vs Pure Vote: 62.8%
+Percentage vs Pure Vote: 75.5%
+Ranking vs Percentage: 77.8%
+
+Difference weeks: 58

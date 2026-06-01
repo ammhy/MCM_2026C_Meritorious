@@ -1,0 +1,12 @@
+CONTROVERSY INDEX - OPTIMAL PARAMETERS
+==================================================
+
+alpha = 0.3
+beta  = 0.5
+gamma = 0.3
+delta = 0.1
+Placement Boost = {1: 1.5, 2: 1.8, 3: 1.8, 5: 2.5}
+Designated Boost = 2.0
+
+Designated Ranks: [3, 9, 2, 1]
+Rank Sum: 15

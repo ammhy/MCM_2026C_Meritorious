@@ -1,0 +1,32 @@
+﻿# Python/runtime clutter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# IDE/editor files
+.idea/
+.vscode/
+*.iml
+.windsurfrules
+
+# Archives and temporary outputs
+*.zip
+*.log
+cleanup_removed_*.txt
+temp/
+tmp/
+backup*/
+*_backup*/
+
+# Local/private documents and Office metadata
+*.docx
+~$*
+
+# External reference material with uncertain redistribution rights
+2022C/资料/
+
+# Keep generated images/results only when intentionally added.
+# If the repository becomes code-only, uncomment the next lines.
+# *.png
+# *.svg
+# *.pdf
